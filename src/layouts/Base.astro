@@ -1,0 +1,68 @@
+---
+// Plantilla de todas las páginas (rediseño 2026-11, skill design-taste-frontend, kind software).
+// Marca: sistema de diseño de miPOS (mango, sol, crema, carbón; Poppins + Inter). Kit de diseño en /kit.
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { pagina, esquema } from '../data/seo';
+import { WA_DEMO, img } from '../data/sitio';
+
+interface Props { clave: string; titulo?: string; descripcion?: string; precargar?: string[] }
+const { clave, titulo, descripcion, precargar = [] } = Astro.props;
+const p = pagina(clave);
+const title = titulo ?? p.title;
+const description = descripcion ?? p.description;
+const canonical = new URL(p.path, Astro.site).href.replace(/\/$/, p.path === '/' ? '/' : '');
+const ld = JSON.stringify(esquema(clave));
+---
+<!doctype html>
+<html lang="es-CR" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="canonical" href={canonical}>
+  <meta name="site-kind" content="software">
+  <meta name="page-type" content="software">
+  <meta property="og:locale" content="es_CR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="miPOS">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonical}>
+  <meta property="og:image" content={img('brand/social.jpg')}>
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <meta name="theme-color" content="#fff8ee">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.mipos.co.cr">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/kit/system.css">
+  <link rel="stylesheet" href="/kit/ui/cards.css">
+  <link rel="stylesheet" href="/kit/motion/motion.css">
+  <link rel="stylesheet" href="/kit/backgrounds/backgrounds.css">
+  <link rel="stylesheet" href="/kit/layout/layout.css">
+  <link rel="stylesheet" href="/kit/icons/icon.css">
+  <link rel="stylesheet" href="/kit/ui/base.css">
+  <link rel="stylesheet" href="/kit/diagrams/diagram.css">
+  <link rel="stylesheet" href="/css/marca.css">
+  <link rel="stylesheet" href="/css/sitio.css">
+  <script src="/js/boot.js" is:inline></script>
+  <script src="/kit/backgrounds/backgrounds.js" is:inline></script>
+  <link rel="modulepreload" href="/kit/moments/moments.js">
+  <link rel="modulepreload" href="/kit/moments/lib.js">
+  {precargar.map((m) => <link rel="modulepreload" href={`/kit/moments/${m}/moment.js`}>)}
+  <script type="application/ld+json" set:html={ld} />
+</head>
+<body>
+  <Header actual={p.path} />
+  <main id="top"><slot /></main>
+  <Footer />
+  <nav class="actionbar" aria-label="Acciones rápidas"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración</a></nav>
+  <script type="module" src="/kit/system.js" is:inline></script>
+  <script type="module" src="/kit/motion/motion.js" is:inline></script>
+  <script type="module" src="/kit/layout/layout.js" is:inline></script>
+  <script type="module" src="/kit/diagrams/mount.js" is:inline></script>
+</body>
+</html>

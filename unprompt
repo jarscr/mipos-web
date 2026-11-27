@@ -1,0 +1,9 @@
+el complemento de woocommerce, el plugin es gratis, pero sube 3950 tambien como complemento.
+
+  De paso hay que desarrollar un buen plugin para woocomerce, que funcione como el pos-retail, que use el tema de importar el
+  inventario a woocommerce si se desea, que cargue las fotos, categorias y atributos, logicamente el stock tambien, que le de
+  la opcion de que el comprador seleccionar si desea factura electronica, que en la configuracion coloque el dato para la
+  conexion, osea que v5 deberia tener una seccion en configuracion para woocomerce si fuera el caso, aunque podría usar
+  terminales para eso. Que en Wordpress el plugin tenga un listado de las facturas/tiquetes emitidos, que en configuracion de
+  wordpress puedan marcar que sincronice todas las ventas o solo facturas, en wordpress que tenga la opcion de descargar desde
+  wordpress esa factura xml o algo que le permita al usuario final tener eso a la mano

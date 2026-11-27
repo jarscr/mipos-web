@@ -1,0 +1,40 @@
+---
+import { WA_DEMO, img } from '../data/sitio';
+const { actual = '/' } = Astro.props;
+const marca = (ruta: string) => (actual === ruta || actual.startsWith(ruta + '/') ? { 'aria-current': 'page' } : {});
+const tarjetas = [
+  { url: '/producto/punto-de-venta', img: 'producto/caja-escritorio.webp', alt: 'La caja de miPOS con una venta de cuatro productos', titulo: 'Punto de venta', linea: 'Cobra con escáner, tiquete o factura' },
+  { url: '/producto/facturacion-electronica', img: 'producto/facturacion-escritorio.webp', alt: 'La lista de facturas aceptadas por Hacienda', titulo: 'Facturación electrónica', linea: 'Comprobantes 4.4 enviados a Hacienda' },
+  { url: '/producto/inventario', img: 'producto/productos-escritorio.webp', alt: 'La lista de productos con su inventario', titulo: 'Inventario', linea: 'Existencias por sucursal al día' },
+];
+---
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Saltar al contenido</a>
+    <a class="nav__logo" href="/" aria-label="miPOS, inicio"><img class="brand-logo" src={img('brand/mipos-logo-2026.png')} alt="" width="408" height="104"></a>
+    <nav class="nav__links" aria-label="Principal">
+      <div class="nav__item">
+        <a class="nav__link" href="/producto" {...marca('/producto')}>Producto <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            {tarjetas.map((t) => (
+              <a class="menu-card span-4" href={t.url}>
+                <div class="panel"><img class="frame__img shot-img" src={img(t.img)} alt={t.alt} loading="lazy"></div>
+                <span class="t-card">{t.titulo}</span>
+                <span class="t-small muted">{t.linea}</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="/soluciones" {...marca('/soluciones')}>Soluciones</a></div>
+      <div class="nav__item"><a class="nav__link" href="/integraciones" {...(actual === '/shopify' ? { 'aria-current': 'page' } : marca('/integraciones'))}>Integraciones</a></div>
+      <div class="nav__item"><a class="nav__link" href="/precios" {...marca('/precios')}>Precios</a></div>
+      <div class="nav__item"><a class="nav__link" href="/ayuda" {...marca('/ayuda')}>Ayuda</a></div>
+    </nav>
+    <div class="nav__actions"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración</a></div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menú">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>

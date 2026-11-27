@@ -1,0 +1,140 @@
+---
+// Portada. deal: hero collage, nav nav-cards, close close-word, footer footer-dark, rhythm dark-band, buttons pill;
+// marca y tipografía del cliente; moments: word-highlight (#resumen) y line-carries-colour (#tienda-en-linea).
+import Base from '../layouts/Base.astro';
+import { WA_DEMO, PLANES, colones, waPlan, img } from '../data/sitio';
+---
+<Base clave="home" precargar={['word-highlight', 'line-carries-colour']}>
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Caja y facturación para comercios de Costa Rica</h1>
+      <p class="hero__lead">Cobre en la caja, emita el tiquete o la factura electrónica 4.4 y vea cuánto vendió hoy, desde la computadora, la tablet o el teléfono. Desde ₡3,950 al mes.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="{WA_DEMO}">Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/precios">Ver los precios</a></div>
+      <p class="hero__proof">Comprobantes 4.4 de Hacienda. Soporte por WhatsApp desde Costa Rica.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="El resumen de ventas de miPOS y un tiquete aceptado por Hacienda">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img("producto/inicio-hero.webp")} alt="" width="1280" height="1100" fetchpriority="high">
+      </div>
+      <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
+        <div class="note__row"><h5>Tiquete 0000000017</h5><span class="note__chip" data-step data-step-at="4">Aceptado</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Venta de <b>₡29,216.15</b> cobrada</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Enviado a Hacienda</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Enviado al correo del cliente</span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="caja" aria-labelledby="caja-h">
+  <div class="wrap">
+    <div class="grid">
+      <h2 class="span-5" id="caja-h">La caja de miPOS. <span class="muted">Una venta de principio a fin.</span></h2>
+      <p class="span-6 start-7 muted-lead">Escanee el código o busque por nombre, aplique el descuento y elija tiquete o factura. Al cobrar, el comprobante sale para Hacienda y la venta rebaja el inventario. <a class="link" href="/producto/punto-de-venta">Ver el punto de venta</a></p>
+    </div>
+    <div class="app-shot fill" role="img" aria-label="La caja de miPOS con cuatro productos de ferretería, el total y el botón Cobrar">
+      <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+      <img class="shot__img" src={img("producto/caja-escritorio.webp")} alt="" width="1440" height="900" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section g2" id="funciones" aria-labelledby="funciones-h">
+  <div class="wrap">
+    <div class="group">
+      <div class="section-head">
+        <h2 id="funciones-h">Facturas, ventas e inventario en miPOS. <span class="muted">Lo que hace por usted cada día.</span></h2>
+      </div>
+      <div class="grid">
+        <a class="card card--row card--open span-6" href="/producto/facturacion-electronica">
+          <h3>Facturas y tiquetes 4.4 ante Hacienda</h3>
+          <p>Cada comprobante sale para Hacienda; usted ve si quedó aceptado y lo reenvía al cliente con un clic.</p>
+          <div class="panel panel--shot"><img class="frame__img shot-img" src={img("producto/facturacion-escritorio.webp")} alt="La lista de facturas y tiquetes, todos aceptados por Hacienda" loading="lazy"></div>
+        </a>
+        <a class="card card--row card--open span-6" href="/producto/reportes">
+          <h3>Resumen de ventas en el teléfono</h3>
+          <p>Ventas, IVA, cuentas por cobrar y el tipo de cambio del día, también desde el teléfono.</p>
+          <div class="panel panel--shot panel--phone"><img class="shot-phone" src={img("producto/inicio-movil.webp")} alt="El resumen de ventas de miPOS en un teléfono" loading="lazy"></div>
+        </a>
+      </div>
+    </div>
+    <div class="grid">
+      <a class="card card--row card--open span-6" href="/producto/inventario">
+        <h3>Inventario al día en cada sucursal</h3>
+        <p>Cada venta y cada compra mueven las existencias; importe sus productos desde Excel en un paso.</p>
+        <div class="panel panel--shot"><img class="frame__img shot-img" src={img("producto/productos-escritorio.webp")} alt="La lista de productos con su categoría, existencias y precio" loading="lazy"></div>
+      </a>
+      <a class="card card--row card--open span-6" href="/producto/punto-de-venta">
+        <h3>La caja en la tablet o el teléfono</h3>
+        <p>La caja se acomoda a la pantalla: en la tablet o el teléfono cada producto se ve como una tarjeta.</p>
+        <div class="panel panel--shot panel--phone"><img class="shot-phone" src={img("producto/caja-movil.webp")} alt="La caja de miPOS en un teléfono, con los productos como tarjetas" loading="lazy"></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section statement" id="resumen" data-moment="word-highlight" aria-label="Qué hace miPOS">
+  <div class="wrap">
+    <p class="t-label">miPOS en una frase</p>
+    <p class="mo-wh__text">Usted cobra. miPOS envía el comprobante a Hacienda, rebaja el inventario, le avisa lo que está por cobrar y le deja el cierre de caja listo para <strong>el contador</strong>.</p>
+  </div>
+</section>
+
+<section class="section ground-inverse" id="tienda-en-linea" data-moment="line-carries-colour" data-moment-opts='{"from":"base"}' aria-labelledby="tienda-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="tienda-h">Pedidos de Shopify y WooCommerce, facturados solos</h2>
+        <p>Cada pedido pagado en Shopify o WooCommerce se emite como tiquete o factura electrónica, rebaja el inventario y llega al correo de su cliente. Complemento por ₡3,950 al mes.</p>
+        <a class="link" href="/shopify">Ver miPOS para Shopify</a>
+      </div>
+      <div class="panel panel--diagram span-6 start-7">
+        <div class="dg" data-icon-base="/kit/icons/marks" data-diagram><script type="application/json" is:inline>{"layout": "bowtie", "alt": "Los pedidos de Shopify, WooCommerce y la caja pasan por miPOS, que envía el comprobante a Hacienda, el correo al cliente y rebaja el inventario.", "sources": [{"label": "Shopify", "icon": "shopify", "sub": "Pedidos pagados"}, {"label": "WooCommerce", "icon": "woocommerce", "sub": "Pedidos"}, {"label": "Caja", "icon": "ui:store", "sub": "Ventas"}], "core": {"label": "miPOS", "icon": "ui:receipt"}, "targets": [{"label": "Hacienda", "icon": "ui:landmark", "sub": "Comprobante 4.4"}, {"label": "Cliente", "icon": "ui:mail", "sub": "Correo con PDF y XML"}, {"label": "Inventario", "icon": "ui:package", "sub": "Existencias"}]}</script></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="precios" aria-labelledby="precios-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="precios-h">Precios por mes. <span class="muted">Complementos aparte.</span></h2>
+    </div>
+    <div class="grid plans">
+      {PLANES.map((pl) => (
+        <article class={`card card--plan span-4${pl.destacado ? ' is-featured' : ''}`}>
+          <img class="plan__icon" data-icon={pl.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${pl.icono}.svg`} alt="" width="32" height="32">
+          <h3>{pl.nombre}{pl.destacado && <span class="badge">{pl.destacado}</span>}</h3>
+          <p class="muted">{pl.para}</p>
+          <p class="price"><span class="t-stat">{colones(pl.precio)}</span><span class="muted">al mes</span></p>
+          <a class="btn btn--secondary" href={waPlan(pl.nombre)}>Elegir {pl.nombre}</a>
+          <ul class="checks">{pl.incluye.map((i) => <li>{i}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+    <p class="addons-line"><a class="link" href="/precios#complementos">Complementos: Shopify y WooCommerce ₡3,950, CRLoyalty $50 al mes</a></p>
+  </div>
+</section>
+
+<section class="section" id="preguntas" style="--hm: 2" aria-labelledby="preguntas-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="preguntas-h">Preguntas frecuentes</h2>
+        <p class="muted">Lo que nos preguntan antes de empezar.</p>
+        <a class="link" href="/preguntas-frecuentes">Ver todas las preguntas</a>
+        <div class="panel panel--shot panel--faq"><img class="frame__img shot-img" src={img("producto/caja-tablet.webp")} alt="La caja de miPOS en una tablet, con la venta y el total a cobrar" loading="lazy"></div>
+      </div>
+      <div class="faq span-6 start-7">
+        <div class="faq__item"><h3>¿miPOS emite la factura electrónica 4.4?</h3><p>Sí. Emite tiquetes, facturas, notas de crédito y de débito y facturas de compra en la versión 4.4 de Hacienda.</p></div>
+        <div class="faq__item"><h3>¿Necesito instalar algo?</h3><p>No. miPOS funciona en el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes se instala un programa pequeño en la computadora de la caja.</p></div>
+        <div class="faq__item"><h3>¿Sirve para varias sucursales?</h3><p>Sí. Cada sucursal tiene su caja, su inventario y su consecutivo, y el resumen se ve por sucursal o junto.</p></div>
+        <div class="faq__item"><h3>¿Puedo pasar mis productos desde Excel?</h3><p>Sí. Se importan desde una hoja de Excel con su código, precio, impuesto y existencias.</p></div>
+        <div class="faq__item"><h3>¿Puedo facturar los pedidos de mi tienda en línea?</h3><p>Sí. Con el complemento de Shopify o WooCommerce, por ₡3,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+</Base>

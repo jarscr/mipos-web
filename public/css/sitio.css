@@ -1,0 +1,75 @@
+/* miPOS sitio 2026-11: lo que va dentro de los visuales (capturas reales de v5) y la marca; el resto es el kit. */
+.nav__logo img.brand-logo { height: 30px; width: auto; }
+.closing .nav__logo img.brand-logo { height: 40px; }
+h1 { font-weight: 800; }
+
+/* Ventana con una captura de v5: barra propia y la imagen a su ancho */
+.shot { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(20, 18, 16, .35); border: 1px solid rgba(20, 18, 16, .08); }
+.shot__bar, .app-shot .shot__bar { display: flex; align-items: center; gap: 12px; height: 36px; padding: 0 14px; background: #f3eee6; border-bottom: 1px solid rgba(20, 18, 16, .08); font: 500 13px/1 var(--font-text); color: #5e554d; }
+.shot__dots { display: inline-flex; gap: 6px; }
+.shot__dots i { width: 10px; height: 10px; border-radius: 50%; background: #d9cfc1; }
+.shot__img { display: block; width: 100%; height: auto; }
+.hero__art { background: #ffe7c2; }
+
+/* La tarjeta pequeña del hero: el tiquete aceptado */
+.note { width: 300px; left: var(--s-6); bottom: var(--s-6); background: #fff; color: #141210; border-radius: 12px; padding: 14px 16px; font: 400 14px/1.45 var(--font-text); box-shadow: 0 18px 40px -18px rgba(20, 18, 16, .45); }
+.note__row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+.note h5 { margin: 0; font: 600 14px/1.3 var(--font-text); }
+.note__chip { display: inline-flex; align-items: center; gap: 5px; height: 22px; padding: 0 8px; border-radius: 99px; font-size: 13px; font-weight: 500; background: #e3f3ea; color: #157345; }
+.note__line { display: flex; gap: 8px; align-items: baseline; padding: 3px 0; color: #5e554d; }
+.note__line i { font-style: normal; color: #157345; font-weight: 600; }
+.note__line b { color: #141210; font-weight: 500; }
+
+/* La caja grande: una ventana sobre la línea del .wrap */
+.app-shot { margin-top: var(--s-7); background: #fff; border: 1px solid rgba(20, 18, 16, .1); border-radius: var(--r-lg); overflow: hidden; box-shadow: 0 30px 60px -30px rgba(20, 18, 16, .35); display: flex; flex-direction: column; }
+.app-shot .shot__img { flex: 1; min-height: 0; object-fit: cover; object-position: top left; }
+.muted-lead { color: var(--muted); font-size: var(--t-lead); line-height: 1.5; }
+
+/* Tarjetas con captura: el panel muestra la parte de arriba de la pantalla */
+#funciones .panel { --p-h: 300px; }
+.panel--shot { overflow: hidden; background: #f3eee6; }
+.panel--shot .shot-img { object-fit: cover; object-position: top left; }
+.panel--phone { display: flex; justify-content: center; align-items: flex-start; padding-top: var(--s-6); background: #ffe7c2; }
+.shot-phone { width: 220px; height: auto; border-radius: 22px 22px 0 0; box-shadow: 0 18px 40px -18px rgba(20, 18, 16, .45); }
+.menu-card .panel { --p-h: 200px; overflow: hidden; }
+.menu-card .shot-img { object-fit: cover; object-position: top left; }
+
+/* Franja oscura: el diagrama en su panel */
+.panel--diagram { --p-h: 600px; background: var(--p-inv-surface); border-radius: var(--r-lg); }
+.addons-line { margin-top: var(--s-6); }
+
+@media (max-width: 639px) {
+  #funciones .panel { --p-h: 220px; }
+  .shot-phone { width: 170px; }
+  .panel--diagram { --p-h: 340px; }
+}
+
+.footer__lede { font: 400 var(--t-body)/1.6 var(--font-text); letter-spacing: 0; }
+
+/* Poppins 800 es ancha: el h1 del hero baja para quedar en tres líneas como máximo */
+.hero--collage h1 { font-size: clamp(32px, 3.6vw, 52px); }
+@media (min-width: 640px) and (max-width: 1023px) { .hero--collage h1 { font-size: 44px; } }
+/* La franja oscura: el diagrama ocupa su lugar en la pantalla */
+.panel--diagram { height: 600px; }
+@media (max-width: 1023px) { .panel--diagram { height: 440px; } }
+/* Funciones: dos pantallas en cada ancho */
+@media (min-width: 1024px) and (max-width: 1279px) { #funciones .panel { --p-h: 200px; } }
+@media (max-width: 639px) { #funciones .panel { --p-h: 150px; } #funciones .panel--phone { padding-top: var(--s-4); } #funciones .shot-phone { width: 130px; } }
+/* Precios: dos pantallas en la tablet */
+@media (min-width: 640px) and (max-width: 1023px) { #precios { --h: 2; } }
+/* El panel con captura nunca crece por su imagen */
+.panel--shot { height: var(--p-h); }
+@media (min-width: 640px) and (max-width: 1023px) { .panel--diagram { height: 560px; } }
+@media (min-width: 800px) and (max-width: 1023px) and (min-height: 1100px) { .panel--diagram { height: 680px; } }
+@media (max-width: 639px) { #precios .card--plan { padding: var(--s-5); gap: var(--s-3); } }
+/* Foco: el mango sobre crema queda en 2.5:1; el anillo va en carbón (17:1), igual de grueso */
+:focus-visible { outline: 2px solid var(--p-ink); outline-offset: 2px; }
+.ground-inverse :focus-visible, .closing :focus-visible { outline-color: var(--p-inv-ink); }
+.muted-lead { color: var(--p-ink); }
+.close__word { line-height: 1.15; padding-top: .08em; }
+.plan__icon { width: 32px; height: 32px; }
+#precios .card--plan { gap: var(--s-3); }
+/* Preguntas: la caja en la tablet bajo el título */
+.panel--faq { --p-h: 360px; margin-top: var(--s-6); }
+@media (max-width: 1023px) { .panel--faq { --p-h: 280px; } }
+@media (max-width: 639px) { .panel--faq { --p-h: 200px; } #precios .plan__icon { width: 24px; height: 24px; } #precios .card--plan > p.muted { display: none; } }

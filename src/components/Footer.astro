@@ -1,0 +1,33 @@
+---
+import { WA_DEMO } from '../data/sitio';
+const anio = new Date().getFullYear();
+const columnas = [
+  { titulo: 'Producto', links: [['Punto de venta', '/producto/punto-de-venta'], ['Facturación', '/producto/facturacion-electronica'], ['Inventario', '/producto/inventario'], ['Reportes', '/producto/reportes']] },
+  { titulo: 'Negocios', links: [['Soluciones', '/soluciones'], ['Integraciones', '/integraciones'], ['Shopify', '/shopify'], ['Precios', '/precios']] },
+  { titulo: 'Ayuda', links: [['Guías', '/ayuda'], ['Preguntas', '/preguntas-frecuentes'], ['Documentación API', 'https://docs.mipos.co.cr/']] },
+  { titulo: 'Empresa', links: [['Contacto', '/contacto'], ['Privacidad', '/privacidad']] },
+];
+---
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Una demostración de miPOS con sus productos</h2><p class="t-lead">Le mostramos miPOS por videollamada o en su local, con su inventario de ejemplo.</p></div>
+        <a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">miPOS</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4"><p class="footer__lede">Punto de venta, factura electrónica e inventario para comercios de Costa Rica. Un producto de JARS Costa Rica.</p></div>
+        {columnas.map((c) => (
+          <div class="span-2 footer__col"><h3>{c.titulo}</h3><ul>{c.links.map(([t, u]) => <li><a href={u}>{t}</a></li>)}</ul></div>
+        ))}
+      </div>
+      <div class="footer__legal">
+        <span>&copy; {anio} miPOS &nbsp; <a href="/privacidad">Privacidad</a></span>
+        <span>Shopify y WooCommerce son marcas de sus dueños.</span>
+      </div>
+    </div>
+  </div>
+</footer>

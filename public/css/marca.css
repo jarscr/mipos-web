@@ -1,0 +1,14 @@
+/* Tokens de la marca miPOS (start.mjs brand con los colores del sistema de diseño); la tipografía es la de la marca. */
+:root {
+  --p-bg: #fff8ee; --p-surface: #ffe7c2; --p-ink: #141210; --p-muted: #5e554d;
+  --p-accent: #fc7a00; --p-accent-ink: #141210; --p-action: #fc7a00; --p-action-ink: #141210;
+  --p-inv-bg: #141210; --p-inv-surface: #211f1c; --p-inv-ink: #fff8ee; --p-inv-muted: #b3a898;
+  --p-inv-accent: #fc7a00; --p-inv-accent-ink: #141210; --p-inv-action: #fc7a00; --p-inv-action-ink: #141210;
+  --font-display: "Poppins", system-ui, sans-serif;
+  --font-text: "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 700;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --ly-scale: 0.97;
+}
