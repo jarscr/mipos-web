@@ -49,29 +49,71 @@
   },
   "integraciones": {
     "path": "/integraciones",
-    "title": "Integraciones WooCommerce, Shopify y API | miPOS",
-    "description": "Conectá tu tienda Shopify, WooCommerce o tus propios sistemas con miPOS. Shopify factura tus pedidos en línea por ₡3,950 al mes.",
+    "title": "Integraciones de miPOS: Shopify, WooCommerce, CRLoyalty y API",
+    "description": "Facture los pedidos de Shopify y WooCommerce, sume puntos con CRLoyalty o conecte su propio sistema con Flexo API.",
     "template": "marketing/integraciones.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuestan las integraciones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty $50 al mes y Flexo API ₡2.50 por documento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué necesito para conectar Shopify?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un plan de miPOS, el complemento y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
+        }
+      }
+    ]
   },
   "ayuda": {
     "path": "/ayuda",
-    "title": "Ayuda y contacto de miPOS | Costa Rica",
-    "description": "Consultá las preguntas frecuentes de miPOS o contactá al equipo por WhatsApp para orientación sobre tu negocio y sus funciones.",
+    "title": "Ayuda de miPOS: guías y soporte en Costa Rica",
+    "description": "Guías para empezar con la facturación, la caja, el inventario, los clientes y las integraciones de miPOS, y soporte por WhatsApp.",
     "template": "marketing/ayuda.html",
     "faqs": []
   },
   "soluciones": {
     "path": "/soluciones",
-    "title": "miPOS para tiendas, restaurantes y profesionales | Costa Rica",
-    "description": "Facturación y punto de venta para tiendas, ferreterías, cafés, restaurantes, profesionales y comercio electrónico en Costa Rica.",
+    "title": "miPOS para tiendas, restaurantes y profesionales en Costa Rica",
+    "description": "Cómo usan miPOS las tiendas y ferreterías, los cafés y restaurantes, los profesionales independientes y las tiendas en línea.",
     "template": "marketing/soluciones.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Sirve para restaurantes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Tiene mesas, comandas que se imprimen en la cocina o la barra, reservas y el cargo de servicio."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve si solo facturo servicios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. El plan Facto, desde ₡3,950 al mes, emite facturas sin límite y lleva las cuentas por cobrar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Sirve para ropa y calzado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Maneja tallas y colores como variantes, cada una con su existencia, y apartados con abonos."
+        }
+      }
+    ]
   },
   "preguntas-frecuentes": {
     "path": "/preguntas-frecuentes",
-    "title": "Preguntas frecuentes de miPOS | Precios, facturación y POS",
-    "description": "Respuestas directas sobre miPOS en Costa Rica: precios, facturación electrónica 4.4, POS, inventario, WooCommerce, Shopify y API.",
+    "title": "Preguntas frecuentes sobre miPOS: precios, facturación y caja",
+    "description": "Respuestas sobre precios, facturación electrónica 4.4, punto de venta, tiendas en línea y la API de miPOS.",
     "template": "marketing/preguntas-frecuentes.html",
     "faqs": [
       {
@@ -79,7 +121,7 @@
         "name": "¿Qué es miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS es una plataforma para negocios de Costa Rica que reúne facturación electrónica, punto de venta, inventario, clientes, cuentas por cobrar, compras y reportes. Las funciones incluidas dependen del plan contratado."
+          "text": "Un sistema para comercios de Costa Rica que reúne facturación electrónica, punto de venta, inventario, clientes, cuentas por cobrar, compras y reportes. Las funciones dependen del plan."
         }
       },
       {
@@ -87,77 +129,102 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Los planes publicados son Facto por ₡3,950 al mes, Invoix por ₡9,950 al mes y Brillio por ₡19,950 al mes. Flexo API tiene un precio de ₡2.50 por documento. Consultá las condiciones comerciales, impuestos y el alcance de las integraciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.50 por documento. Consulte impuestos y condiciones antes de contratar."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Incluye facturación electrónica 4.4 para Costa Rica?",
+        "name": "¿Incluye facturación electrónica 4.4?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. miPOS contempla la emisión y organización de comprobantes electrónicos en versión 4.4 para Costa Rica dentro del flujo de la operación."
+          "text": "Sí. Emite facturas, tiquetes, notas de crédito y de débito, facturas de exportación y de compra en la versión 4.4 y las envía a Hacienda."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Cuál plan incluye punto de venta e inventario?",
+        "name": "¿Qué plan trae punto de venta e inventario?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "El plan Brillio incluye módulo POS, gestión de inventario e impresión de recibos, además de las funciones de Invoix. Su precio publicado es ₡19,950 al mes."
+          "text": "Brillio: suma la caja, el inventario y la impresión de tiquetes a todo lo de Invoix, por ₡19,950 al mes."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Puedo conectar mi tienda WooCommerce o Shopify?",
+        "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS contempla integraciones con WooCommerce y Shopify. Antes de implementar, el equipo confirma el alcance, los procesos que se conectarán y las condiciones para cada negocio."
+          "text": "Sí. Con el complemento de Shopify o de WooCommerce, por ₡3,950 al mes cada uno, los pedidos pagados se emiten como tiquete o factura electrónica."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Hay una API para integrar mis propios sistemas?",
+        "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. La propuesta Flexo API incluye API REST documentada y webhooks. El precio publicado es ₡2.50 por documento. El alcance técnico se confirma según los endpoints y permisos disponibles."
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.50 por documento."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Para qué tipos de negocio sirve miPOS?",
+        "name": "¿Para qué negocios sirve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS contempla tiendas, ferreterías, cafés, restaurantes, servicios profesionales y comercio electrónico. Una conversación con el equipo permite confirmar las funciones que necesita cada operación."
+          "text": "Tiendas, ferreterías, boutiques, cafés, restaurantes, profesionales independientes y tiendas en línea. Le ayudamos a ver qué funciones necesita el suyo."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Cómo solicito una demostración o ayuda?",
+        "name": "¿Cómo pido una demostración o ayuda?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Contactá al equipo de miPOS por WhatsApp desde los enlaces de este sitio. Podés consultar planes, solicitar una demostración o pedir orientación sobre tu operación."
+          "text": "Escríbanos por WhatsApp desde cualquier botón de este sitio: le mostramos miPOS y le ayudamos a elegir el plan."
         }
       }
     ]
   },
   "privacidad": {
     "path": "/privacidad",
-    "title": "Privacidad del sitio miPOS | JARS Costa Rica",
-    "description": "Información sobre el contacto por WhatsApp y el uso de datos en el sitio comercial de miPOS.",
+    "title": "Privacidad del sitio de miPOS",
+    "description": "Qué información recibe miPOS cuando usted nos escribe y cómo consultar por ella.",
     "template": "marketing/privacidad.html",
     "faqs": []
   },
   "producto": {
     "path": "/producto",
-    "title": "Software de facturación, POS e inventario | miPOS Costa Rica",
-    "description": "Conocé las funciones de miPOS: facturación electrónica, punto de venta, inventario, clientes, cuentas por cobrar, compras y reportes.",
+    "title": "El producto miPOS: caja, facturación e inventario",
+    "description": "Punto de venta, facturación electrónica 4.4, inventario, clientes, compras y reportes para comercios de Costa Rica, en un solo sistema.",
     "template": "marketing/producto.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Necesito instalar algo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. miPOS funciona en el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes se instala un programa pequeño en la computadora de la caja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Las partes del sistema se hablan entre sí?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La venta en la caja emite el comprobante, rebaja el inventario y, si es a crédito, queda en cuentas por cobrar; todo usa los mismos productos y clientes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo tener varias sucursales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Cada sucursal tiene su caja, su inventario y su consecutivo, y los reportes se ven por sucursal o juntos."
+        }
+      }
+    ]
   },
   "contacto": {
     "path": "/contacto",
-    "title": "Solicitá una demo de miPOS | Contacto en Costa Rica",
-    "description": "Contactá a miPOS por WhatsApp. Solicitá una demostración, consultá planes o conversá sobre facturación electrónica, POS e integraciones.",
+    "title": "Contacto de miPOS: pida una demostración en Costa Rica",
+    "description": "Escríbanos por WhatsApp para pedir una demostración de miPOS, consultar los planes o conectar su tienda en línea.",
     "template": "marketing/contacto.html",
     "faqs": []
   },
@@ -203,50 +270,176 @@
   },
   "producto-facturacion-electronica": {
     "path": "/producto/facturacion-electronica",
-    "title": "Facturación electrónica para negocios | miPOS Costa Rica",
-    "description": "Emisión de comprobantes electrónicos 4.4 para Costa Rica, conectada con tus ventas y clientes.",
+    "title": "Facturación electrónica 4.4 en Costa Rica | miPOS",
+    "description": "Facturas, tiquetes, notas de crédito y de débito, exportación y factura de compra en la versión 4.4, enviadas a Hacienda por miPOS.",
     "template": "marketing/producto-facturacion-electronica.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué comprobantes emite miPOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Factura y tiquete electrónicos, notas de crédito y de débito, factura de exportación, factura de compra y recibos electrónicos de pago, en la versión 4.4."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo sé si Hacienda aceptó la factura?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La lista de facturas muestra el estado de cada una: aceptada, pendiente o rechazada, con el motivo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿El cliente recibe la factura por correo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Al quedar aceptada se le envía con su PDF y su XML."
+        }
+      }
+    ]
   },
   "producto-compras-y-proveedores": {
     "path": "/producto/compras-y-proveedores",
-    "title": "Compras y proveedores para negocios | miPOS Costa Rica",
-    "description": "Organizá compras y proveedores y relacioná el abastecimiento con tu inventario.",
+    "title": "Compras, proveedores y cuentas por pagar | miPOS",
+    "description": "Buzón que recibe las facturas de sus proveedores, aceptación ante Hacienda, factura de compra y cuentas por pagar.",
     "template": "marketing/producto-compras-y-proveedores.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Cómo llegan las facturas de mis proveedores?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A un buzón de correo propio de miPOS; cada XML se carga solo y queda listo para aceptarlo ante Hacienda."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué es la factura de compra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "El comprobante que usted emite cuando compra a alguien del régimen simplificado que no factura."
+        }
+      }
+    ]
   },
   "producto-reportes": {
     "path": "/producto/reportes",
-    "title": "Reportes para negocios | miPOS Costa Rica",
-    "description": "Consultá la información de ventas, inventario y clientes para entender la actividad de tu negocio.",
+    "title": "Reportes de ventas, IVA y D-150 | miPOS",
+    "description": "Cierres de caja, ventas detalladas por tarifa de IVA, D-150, compras, estado de cuenta e inventario valorizado, en Excel.",
     "template": "marketing/producto-reportes.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿En qué formato salen los reportes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En Excel, en pantalla o por correo, por empresa o por sucursal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿miPOS prepara la D-150?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Prepara las ventas y compras por tarifa que se necesitan para llenarla."
+        }
+      }
+    ]
   },
   "producto-punto-de-venta": {
     "path": "/producto/punto-de-venta",
-    "title": "Punto de venta para negocios | miPOS Costa Rica",
-    "description": "Registrá ventas desde un punto de venta conectado con la facturación y la operación de tu negocio.",
+    "title": "Punto de venta para comercios de Costa Rica | miPOS",
+    "description": "Caja con escáner, tiquete o factura electrónica, apartados y cierre de caja, en la computadora, la tablet o el teléfono.",
     "template": "marketing/producto-punto-de-venta.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿En qué equipos funciona la caja?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes se instala un programa pequeño en la computadora de la caja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué medios de pago registra?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Efectivo, tarjeta y SINPE, y el cierre de caja los cuadra por cajero."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué plan trae la caja?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Brillio, junto con el inventario y la impresión de tiquetes."
+        }
+      }
+    ]
   },
   "producto-inventario": {
     "path": "/producto/inventario",
-    "title": "Inventario para negocios | miPOS Costa Rica",
-    "description": "Consultá existencias y movimientos de productos para relacionar tu inventario con ventas y compras.",
+    "title": "Inventario por sucursal y bodega | miPOS",
+    "description": "Existencias por bodega, conteos, ajustes, variantes por talla y color, punto de reorden e importación desde Excel.",
     "template": "marketing/producto-inventario.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Puedo importar mis productos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, desde una hoja de Excel con el código, el precio, el impuesto y las existencias."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Maneja tallas y colores?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, con variantes y atributos; cada variante lleva su propia existencia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué plan trae el inventario?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Brillio."
+        }
+      }
+    ]
   },
   "producto-clientes-y-cuentas-por-cobrar": {
     "path": "/producto/clientes-y-cuentas-por-cobrar",
-    "title": "Clientes y cuentas por cobrar para negocios | miPOS Costa Rica",
-    "description": "Centralizá la información de tus clientes y el seguimiento de cuentas por cobrar y pagos.",
+    "title": "Clientes y cuentas por cobrar | miPOS",
+    "description": "Clientes con su cédula y saldo, vencimientos por tramo, abonos desde la caja y estados de cuenta.",
     "template": "marketing/producto-clientes-y-cuentas-por-cobrar.html",
-    "faqs": []
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿miPOS busca los datos del cliente en Hacienda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Al escribir la cédula consulta el nombre y la actividad económica del cliente."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo cobro una factura a crédito?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Desde Cuentas por cobrar o desde la caja, en efectivo, tarjeta o SINPE."
+        }
+      }
+    ]
   },
   "shopify": {
     "path": "/shopify",
-    "title": "miPOS para Shopify | Facturá tus pedidos en línea automáticamente",
-    "description": "Cada pedido pagado en tu tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡3,950 al mes.",
+    "title": "miPOS para Shopify: facture sus pedidos en línea automáticamente",
+    "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡3,950 al mes.",
     "template": "marketing/shopify.html",
     "faqs": [
       {
@@ -254,7 +447,7 @@
         "name": "¿Qué necesito para usar Shopify con miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un plan de miPOS, el complemento Shopify (₡3,950 al mes) y una app personalizada en tu tienda Shopify con permiso para leer pedidos, clientes, ubicaciones y productos. Te ayudamos a crearla."
+          "text": "Un plan de miPOS, el complemento Shopify (₡3,950 al mes) y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
         }
       },
       {
@@ -262,7 +455,7 @@
         "name": "¿Cada cuánto se facturan los pedidos?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS revisa tu tienda cada 5 minutos y emite los pedidos pagados. Los pedidos anteriores a la activación no se facturan."
+          "text": "miPOS revisa su tienda cada 5 minutos y emite los pedidos pagados. Los pedidos anteriores a la activación no se facturan."
         }
       },
       {
@@ -270,7 +463,7 @@
         "name": "¿Qué pasa si un producto de Shopify no existe en miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Elegís cómo resolverlo: crear el producto con un CAByS por defecto, buscar un CAByS parecido en el catálogo de Hacienda o asignarlo a mano. Lo asignado queda guardado para los siguientes pedidos."
+          "text": "Usted elige: crearlo con un CAByS por defecto, buscar un CAByS parecido en el catálogo de Hacienda o asignarlo a mano. Lo asignado queda guardado para los siguientes pedidos."
         }
       },
       {
@@ -278,9 +471,44 @@
         "name": "¿Se emite tiquete o factura electrónica?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Si el cliente indica su cédula en el pedido se emite factura electrónica a su nombre; si no, tiquete electrónico. El comprobante se envía al correo del pedido."
+          "text": "Si el cliente indica su cédula en el pedido se emite factura electrónica a su nombre; si no, tiquete electrónico. El comprobante llega al correo del pedido."
         }
       }
     ]
+  },
+  "guia-facturacion-electronica": {
+    "path": "/ayuda/facturacion-electronica",
+    "title": "Emitir su primera factura electrónica | Ayuda de miPOS",
+    "description": "Lo que debe tener listo antes de facturar y cómo saber si Hacienda aceptó el comprobante.",
+    "template": "",
+    "faqs": []
+  },
+  "guia-punto-de-venta": {
+    "path": "/ayuda/punto-de-venta",
+    "title": "Vender en la caja | Ayuda de miPOS",
+    "description": "Abrir la caja, cobrar una venta y cerrar el turno con el efectivo cuadrado.",
+    "template": "",
+    "faqs": []
+  },
+  "guia-inventario": {
+    "path": "/ayuda/inventario",
+    "title": "Cargar y mantener el inventario | Ayuda de miPOS",
+    "description": "Importar los productos, contar la mercadería y ajustar las diferencias.",
+    "template": "",
+    "faqs": []
+  },
+  "guia-clientes-y-cobros": {
+    "path": "/ayuda/clientes-y-cobros",
+    "title": "Clientes y cobros a crédito | Ayuda de miPOS",
+    "description": "Registrar al cliente con su cédula, venderle a crédito y cobrarle los abonos.",
+    "template": "",
+    "faqs": []
+  },
+  "guia-integraciones": {
+    "path": "/ayuda/integraciones",
+    "title": "Conectar su tienda en línea | Ayuda de miPOS",
+    "description": "Lo que necesita para facturar los pedidos de Shopify o WooCommerce con miPOS.",
+    "template": "",
+    "faqs": []
   }
 }

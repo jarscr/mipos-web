@@ -1,0 +1,37 @@
+---
+// Una guía del centro de ayuda: cuatro pasos y la pantalla donde se hacen.
+import Base from '../../layouts/Base.astro';
+import { GUIAS } from '../../data/guias';
+import { img, waTexto } from '../../data/sitio';
+export function getStaticPaths() { return GUIAS.map((g) => ({ params: { slug: g.slug }, props: { g } })); }
+const { g } = Astro.props;
+const WA_SOPORTE = waTexto(`Hola, necesito ayuda con miPOS: ${g.titulo}.`);
+---
+<Base clave={`guia-${g.slug}`}>
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">{g.titulo}</h1>
+      <p class="hero__lead">{g.resumen}</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_SOPORTE}>Escribir a soporte<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pasos">Ver los pasos</a></div>
+      <p class="hero__proof"><a class="link" href="/ayuda">Todas las guías</a></p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label={g.alt}>
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img(g.img)} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="pasos" style="--hm: 2" aria-labelledby="pasos-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="pasos-h">Los pasos. <span class="muted">En el orden en que se hacen.</span></h2></div>
+    <ol class="pasos pasos--claro">
+      {g.pasos.map((p) => <li><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}
+    </ol>
+    <div class="panel panel--shot panel--pasos"><img class="frame__img shot-img" src={img(g.img2)} alt={g.alt2} loading="lazy"></div>
+  </div>
+</section>
+</Base>

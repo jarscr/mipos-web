@@ -1,0 +1,61 @@
+---
+// miPOS para Shopify (página de la campaña). deal: hero collage con un pedido facturado en la tarjeta.
+import Base from '../layouts/Base.astro';
+import Funciones from '../components/Funciones.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { img, waTexto } from '../data/sitio';
+const WA_SHOPIFY = waTexto('Hola, tengo una tienda Shopify y quiero facturarla con miPOS.');
+const funciones = [
+  { titulo: 'Factura sin digitar', texto: 'miPOS revisa su tienda cada 5 minutos y emite los pedidos pagados. Los cancelados antes de facturar se omiten.', icono: 'ui-receipt' },
+  { titulo: 'Tiquete o factura según el cliente', texto: 'Con cédula en el pedido sale factura electrónica a su nombre; sin cédula, tiquete electrónico.', icono: 'ui-user-check' },
+  { titulo: 'CAByS resuelto', texto: 'Un producto nuevo se crea con su CAByS por defecto, con uno parecido de Hacienda o se asigna a mano, una sola vez.', icono: 'ui-tag' },
+  { titulo: 'Inventario y pago al día', texto: 'La venta rebaja el inventario de miPOS y queda pagada. Envío, descuentos, colones y dólares incluidos.', icono: 'ui-package' },
+];
+const pasos = [
+  ['Contrate el complemento', 'Se suma a su plan de miPOS por ₡3,950 al mes.'],
+  ['Cree la app en Shopify', 'Una app personalizada de su tienda con permiso para leer pedidos, clientes, ubicaciones y productos.'],
+  ['Pegue el token en miPOS', 'En Configuración › Shopify elija la empresa que emite y qué hacer con los productos nuevos.'],
+  ['Listo', 'Desde ese momento cada pedido pagado se factura solo. Los anteriores no se facturan.'],
+];
+---
+<Base clave="shopify" precargar={['line-carries-colour']}>
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Factura electrónica para su tienda Shopify</h1>
+      <p class="hero__lead">Cada pedido pagado en Shopify se emite como tiquete o factura electrónica de Hacienda y llega al correo de su cliente. Sin digitar pedidos. ₡3,950 al mes.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pasos">Ver los cuatro pasos</a></div>
+      <p class="hero__proof">Se suma a cualquier plan de miPOS.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="La configuración de Shopify en miPOS y un pedido facturado">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/configuracion-shopify.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+      <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
+        <div class="note__row"><h5>Pedido #1042 de Shopify</h5><span class="note__chip" data-step data-step-at="4">Facturado</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Pago recibido en Shopify</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Tiquete enviado a Hacienda</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Inventario rebajado en miPOS</span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<Funciones id="como" hm={2} titulo="Shopify con miPOS." gris="Lo que pasa con cada pedido." funciones={funciones} />
+
+<section class="section ground-inverse" id="pasos" style="--hm: 2" data-moment="line-carries-colour" data-moment-opts='{"from":"base"}' aria-labelledby="pasos-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="pasos-h">Cuatro pasos para conectar su tienda. <span class="muted">Le acompañamos en todos.</span></h2></div>
+    <ol class="pasos">
+      {pasos.map(([t, x]) => <li><h3>{t}</h3><p>{x}</p></li>)}
+    </ol>
+    <div class="pasos__precio">
+      <p class="price"><span class="t-stat">₡3,950</span><span class="muted">al mes, sobre su plan</span></p>
+      <a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda</a>
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="shopify" titulo="Preguntas sobre Shopify" captura="producto/facturacion-escritorio.webp" alt="La lista de tiquetes y facturas aceptados por Hacienda" todas={false} />
+</Base>

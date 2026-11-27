@@ -1,0 +1,19 @@
+---
+// El resto del producto: tarjetas enlazadas a las otras páginas de /producto.
+import { PRODUCTOS } from '../data/productos';
+interface Props { actual?: string; titulo?: string }
+const { actual = '', titulo = 'El resto de miPOS' } = Astro.props;
+const otros = PRODUCTOS.filter((p) => p.slug !== actual);
+---
+<div class="otros">
+  <h3 class="otros__titulo">{titulo}</h3>
+  <div class="grid">
+    {otros.map((p) => (
+      <a class="card otro span-4" href={`/producto/${p.slug}`}>
+        <img class="otro__icon" data-icon={p.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${p.icono}.svg`} alt="" width="32" height="32">
+        <span class="t-card">{p.nombre}</span>
+        <span class="t-small muted">{p.linea}</span>
+      </a>
+    ))}
+  </div>
+</div>

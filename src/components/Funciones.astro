@@ -1,0 +1,20 @@
+---
+// Cuatro funciones con su ícono (un card por función, en dos filas de dos).
+import type { Funcion } from '../data/productos';
+interface Props { titulo: string; gris: string; funciones: Funcion[]; id?: string; hm?: number }
+const { titulo, gris, funciones, id = 'funciones', hm } = Astro.props;
+---
+<section class="section" id={id} style={hm ? `--hm: ${hm}` : undefined} aria-labelledby={`${id}-h`}>
+  <div class="wrap">
+    <div class="section-head"><h2 id={`${id}-h`}>{titulo} <span class="muted">{gris}</span></h2></div>
+    <div class="grid fn-grid">
+      {funciones.map((f) => (
+        <article class="card fn span-6">
+          <img class="fn__icon" data-icon={f.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${f.icono}.svg`} alt="" width="40" height="40">
+          <h3>{f.titulo}</h3>
+          <p>{f.texto}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

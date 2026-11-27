@@ -1,0 +1,45 @@
+---
+// Contacto: WhatsApp (el canal de ventas y soporte). Sin formulario hasta que haya un CRM que lo reciba.
+import Base from '../layouts/Base.astro';
+import { WA_DEMO, img, waTexto } from '../data/sitio';
+const motivos = [
+  { titulo: 'Una demostración', texto: 'Le mostramos miPOS por videollamada o en su local.', url: WA_DEMO, icono: 'ui-store' },
+  { titulo: 'Los planes y precios', texto: 'Le ayudamos a elegir entre Facto, Invoix y Brillio.', url: waTexto('Hola, quiero consultar los planes de miPOS.'), icono: 'ui-receipt' },
+  { titulo: 'Su tienda en línea', texto: 'Shopify, WooCommerce o su propio sistema con la API.', url: waTexto('Hola, quiero conectar mi tienda en línea con miPOS.'), icono: 'ui-plug' },
+  { titulo: 'Soporte de miPOS', texto: 'Si ya usa miPOS y algo no le sale.', url: waTexto('Hola, necesito ayuda con miPOS.'), icono: 'ui-circle-question-mark' },
+];
+---
+<Base clave="contacto">
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Contacto de miPOS en Costa Rica</h1>
+      <p class="hero__lead">Escríbanos por WhatsApp al +506 7287 8285 para pedir una demostración, consultar los planes o conectar su tienda en línea.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/ayuda">Ver la ayuda</a></div>
+      <p class="hero__proof">Un producto de JARS Costa Rica.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="El resumen de ventas de miPOS">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/inicio-hero.webp')} alt="" width="1280" height="1100" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="motivos" style="--hm: 2" aria-labelledby="motivos-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="motivos-h">Contacto por WhatsApp. <span class="muted">Elija el motivo y le respondemos ahí.</span></h2></div>
+    <div class="grid fn-grid">
+      {motivos.map((m) => (
+        <a class="card fn span-6" href={m.url}>
+          <img class="fn__icon" data-icon={m.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${m.icono}.svg`} alt="" width="40" height="40">
+          <h3>{m.titulo}</h3>
+          <p>{m.texto}</p>
+        </a>
+      ))}
+    </div>
+    <div class="panel panel--shot panel--pasos"><img class="frame__img shot-img" src={img('producto/caja-tablet.webp')} alt="La caja de miPOS en una tablet, con la venta y el total a cobrar" loading="lazy"></div>
+  </div>
+</section>
+</Base>

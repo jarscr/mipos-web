@@ -1,0 +1,45 @@
+---
+// Centro de ayuda: guías cortas y soporte por WhatsApp. deal: hero centred.
+import Base from '../layouts/Base.astro';
+import { GUIAS } from '../data/guias';
+import { img, waTexto } from '../data/sitio';
+const WA_SOPORTE = waTexto('Hola, necesito ayuda con miPOS.');
+---
+<Base clave="ayuda">
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <a class="pill" href="https://docs.mipos.co.cr/"><span>Documentación de la API</span><span class="muted">Para desarrolladores</span></a>
+      <h1 id="hero-h">Ayuda para usar miPOS</h1>
+      <p class="hero__lead">Guías cortas para facturar, vender en la caja, cargar el inventario y cobrar a crédito. Si algo no le sale, escríbanos por WhatsApp.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_SOPORTE}>Escribir a soporte<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#guias">Ver las guías</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="La caja de miPOS con una venta lista para cobrar">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/caja-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="guias" style="--hm: 2" aria-labelledby="guias-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="guias-h">Guías de miPOS. <span class="muted">Cuatro pasos cada una.</span></h2></div>
+    <div class="grid guias">
+      {GUIAS.map((g) => (
+        <a class="card otro span-4" href={`/ayuda/${g.slug}`}>
+          <img class="otro__icon" data-icon={g.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${g.icono}.svg`} alt="" width="32" height="32">
+          <span class="t-card">{g.titulo}</span>
+          <span class="t-small muted">{g.resumen}</span>
+        </a>
+      ))}
+      <a class="card otro span-4" href="/preguntas-frecuentes">
+        <img class="otro__icon" data-icon="ui:circle-question-mark" src="/kit/icons/marks/ui-circle-question-mark.svg" alt="" width="32" height="32">
+        <span class="t-card">Preguntas frecuentes</span>
+        <span class="t-small muted">Precios, facturación, caja y tiendas en línea.</span>
+      </a>
+    </div>
+  </div>
+</section>
+</Base>

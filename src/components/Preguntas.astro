@@ -3,11 +3,11 @@
 // con una captura bajo el título para que la sección tenga su imagen.
 import { pagina } from '../data/seo';
 import { img } from '../data/sitio';
-interface Props { clave: string; titulo?: string; captura?: string; alt?: string; todas?: boolean }
-const { clave, titulo = 'Preguntas frecuentes', captura = 'producto/caja-tablet.webp', alt = 'La caja de miPOS en una tablet, con la venta y el total a cobrar', todas = true } = Astro.props;
+interface Props { clave: string; titulo?: string; captura?: string; alt?: string; todas?: boolean; dos?: boolean }
+const { clave, titulo = 'Preguntas frecuentes', captura = 'producto/caja-tablet.webp', alt = 'La caja de miPOS en una tablet, con la venta y el total a cobrar', todas = true, dos = false } = Astro.props;
 const faqs = pagina(clave).faqs;
 ---
-<section class="section" id="preguntas" style="--hm: 2" aria-labelledby="preguntas-h">
+<section class={`section${dos ? ' preguntas--dos' : ''}`} id="preguntas" style={dos ? '--h: 2; --hm: 2' : faqs.length >= 4 ? '--hm: 2' : undefined} aria-labelledby="preguntas-h">
   <div class="wrap">
     <div class="grid grid--top">
       <div class="span-5 stack-4">

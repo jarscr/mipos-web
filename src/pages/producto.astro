@@ -1,0 +1,52 @@
+---
+// Producto: las seis partes con su pantalla real. deal: hero centred.
+import Base from '../layouts/Base.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { PRODUCTOS } from '../data/productos';
+import { WA_DEMO, img } from '../data/sitio';
+const [g1, g2] = [PRODUCTOS.slice(0, 3), PRODUCTOS.slice(3)];
+---
+<Base clave="producto">
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <a class="pill" href="/producto/punto-de-venta"><span>Caja en tablet y teléfono</span><span class="muted">Ver el punto de venta</span></a>
+      <h1 id="hero-h">Caja, facturas e inventario en miPOS</h1>
+      <p class="hero__lead">Seis partes de un mismo sistema: la venta en la caja emite el comprobante, rebaja el inventario y, si es a crédito, queda en cuentas por cobrar.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#partes">Ver las seis partes</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="El resumen de ventas de miPOS">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/inicio-hero.webp')} alt="" width="1280" height="1100" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section g2" id="partes" aria-labelledby="partes-h">
+  <div class="wrap">
+    <div class="group">
+      <div class="section-head"><h2 id="partes-h">Las seis partes de miPOS. <span class="muted">Cada una con su pantalla.</span></h2></div>
+      <div class="grid">
+        {g1.map((p) => (
+          <a class="card card--row card--open span-4" href={`/producto/${p.slug}`}>
+            <h3>{p.nombre}</h3><p>{p.linea}.</p>
+            <div class="panel panel--shot"><img class="frame__img shot-img" src={img(p.heroImg)} alt={p.heroAlt} loading="lazy"></div>
+          </a>
+        ))}
+      </div>
+    </div>
+    <div class="grid">
+      {g2.map((p) => (
+        <a class="card card--row card--open span-4" href={`/producto/${p.slug}`}>
+          <h3>{p.nombre}</h3><p>{p.linea}.</p>
+          <div class="panel panel--shot"><img class="frame__img shot-img" src={img(p.heroImg)} alt={p.heroAlt} loading="lazy"></div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="producto" titulo="Preguntas sobre el producto" captura="producto/caja-tablet.webp" />
+</Base>

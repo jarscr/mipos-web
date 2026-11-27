@@ -1,0 +1,63 @@
+---
+// Integraciones. deal: hero centred (la configuración de Shopify en la ventana).
+import Base from '../layouts/Base.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { WA_DEMO, img, waTexto } from '../data/sitio';
+const items = [
+  { nombre: 'Shopify', icono: 'shopify', texto: 'Cada pedido pagado de su tienda se emite como tiquete o factura electrónica, sin digitarlo.', precio: '₡3,950 al mes', url: '/shopify', accion: 'Ver miPOS para Shopify' },
+  { nombre: 'WooCommerce', icono: 'woocommerce', texto: 'Los pedidos de su tienda en WordPress se facturan ante Hacienda con el plugin de miPOS.', precio: '₡3,950 al mes', url: waTexto('Hola, quiero conectar mi tienda WooCommerce con miPOS.'), accion: 'Consultar por WhatsApp' },
+  { nombre: 'CRLoyalty', icono: 'ui-star', texto: 'Puntos de lealtad en la caja: el cliente acumula con cada compra y paga con sus puntos.', precio: '$50 al mes', url: waTexto('Hola, me interesa CRLoyalty con miPOS.'), accion: 'Consultar por WhatsApp' },
+];
+---
+<Base clave="integraciones" precargar={['line-carries-colour']}>
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <a class="pill" href="/shopify"><span>Nuevo: Shopify</span><span class="muted">Ver cómo funciona</span></a>
+      <h1 id="hero-h">Facturación conectada a su tienda</h1>
+      <p class="hero__lead">Conecte Shopify, WooCommerce o su propio sistema: miPOS emite el comprobante, lo envía a Hacienda y rebaja el inventario.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#tiendas">Ver las integraciones</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="La configuración de Shopify en miPOS: tienda, token, empresa emisora y CAByS por defecto">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/configuracion-shopify.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="tiendas" style="--hm: 2" aria-labelledby="tiendas-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="tiendas-h">Integraciones de miPOS. <span class="muted">Se suman a cualquier plan.</span></h2></div>
+    <div class="grid">
+      {items.map((i) => (
+        <a class="card card--row addon span-4" href={i.url}>
+          <img class="addon__icon" data-icon={i.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${i.icono}.svg`} alt="" width="48" height="48">
+          <h3>{i.nombre}</h3>
+          <p>{i.texto}</p>
+          <p class="price"><span class="t-stat">{i.precio.split(' ')[0]}</span><span class="muted">al mes</span></p>
+          <span class="link">{i.accion}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section ground-inverse" id="api" data-moment="line-carries-colour" data-moment-opts='{"from":"base"}' aria-labelledby="api-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="api-h">Flexo API para su propio sistema</h2>
+        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le avisa por webhook. ₡2.50 por documento.</p>
+        <a class="link" href="https://docs.mipos.co.cr/">Leer la documentación de la API</a>
+      </div>
+      <div class="panel panel--diagram span-6 start-7">
+        <div class="dg" data-icon-base="/kit/icons/marks" data-diagram><script type="application/json" is:inline>{"layout": "bowtie", "alt": "Shopify, WooCommerce y su sistema envían la venta a miPOS, que emite el comprobante ante Hacienda, envía el correo al cliente y rebaja el inventario.", "sources": [{"label": "Shopify", "icon": "shopify", "sub": "Pedidos pagados"}, {"label": "WooCommerce", "icon": "woocommerce", "sub": "Pedidos"}, {"label": "Su sistema", "icon": "ui:code", "sub": "Flexo API"}], "core": {"label": "miPOS", "icon": "ui:receipt"}, "targets": [{"label": "Hacienda", "icon": "ui:landmark", "sub": "Comprobante 4.4"}, {"label": "Cliente", "icon": "ui:mail", "sub": "PDF y XML"}, {"label": "Inventario", "icon": "ui:package", "sub": "Existencias"}]}</script></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="integraciones" titulo="Preguntas sobre las integraciones" captura="producto/facturacion-escritorio.webp" alt="La lista de facturas aceptadas por Hacienda" />
+</Base>

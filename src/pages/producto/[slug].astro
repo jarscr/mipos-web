@@ -1,0 +1,53 @@
+---
+// Página de cada parte del producto. deal: hero collage (como la portada: la pantalla real cortada por su marco).
+import Base from '../../layouts/Base.astro';
+import Funciones from '../../components/Funciones.astro';
+import OtrosProductos from '../../components/OtrosProductos.astro';
+import Preguntas from '../../components/Preguntas.astro';
+import { PRODUCTOS } from '../../data/productos';
+import { WA_DEMO, img } from '../../data/sitio';
+export function getStaticPaths() { return PRODUCTOS.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props;
+---
+<Base clave={`producto-${p.slug}`}>
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">{p.h1}</h1>
+      <p class="hero__lead">{p.lead}</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/precios">Ver los precios</a></div>
+      <p class="hero__proof">{p.plan}</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label={p.heroAlt}>
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img(p.heroImg)} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="vista" aria-labelledby="vista-h">
+  <div class="wrap">
+    <div class="grid">
+      <h2 class="span-5" id="vista-h">{p.vista.h2} <span class="muted">{p.vista.gris}</span></h2>
+      <p class="span-6 start-7 muted-lead">{p.vista.texto}</p>
+    </div>
+    <div class="app-shot fill" role="img" aria-label={p.vista.alt}>
+      <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+      <img class="shot__img" src={img(p.vista.img)} alt="" width="1440" height="900" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<Funciones titulo={`${p.nombre} en miPOS.`} gris="Lo que hace por usted." funciones={p.funciones} />
+
+<section class="section" id="producto" aria-labelledby="producto-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="producto-h">Un solo sistema. <span class="muted">Cada parte usa los mismos productos y clientes.</span></h2></div>
+    <OtrosProductos actual={p.slug} titulo="Las otras partes del producto" />
+  </div>
+</section>
+
+<Preguntas clave={`producto-${p.slug}`} titulo={`Preguntas sobre ${p.nombre.toLowerCase()}`} captura={p.faqImg} alt={p.faqAlt} />
+</Base>
