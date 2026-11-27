@@ -42,7 +42,7 @@
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Con el complemento de Shopify o WooCommerce, por ₡3,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica."
+          "text": "Sí. Con el complemento de Shopify o WooCommerce, por ₡2,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica."
         }
       }
     ]
@@ -58,7 +58,7 @@
         "name": "¿Cuánto cuestan las integraciones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty $50 al mes y Flexo API ₡2.50 por documento."
+          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.50 por documento."
         }
       },
       {
@@ -255,7 +255,7 @@
         "name": "¿Qué complementos puedo agregar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce por ₡3,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por $50 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
+          "text": "Shopify y WooCommerce por ₡3,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por ₡24,950 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
         }
       },
       {

@@ -17,9 +17,9 @@ export const PLANES = [
 ];
 
 export const COMPLEMENTOS = [
-  { nombre: 'Shopify', precio: 3950, moneda: 'CRC', url: '/shopify' },
-  { nombre: 'WooCommerce', precio: 3950, moneda: 'CRC', url: '/integraciones' },
-  { nombre: 'CRLoyalty', precio: 50, moneda: 'USD', url: '/precios#complementos' },
+  { nombre: 'Shopify', precio: 2950, moneda: 'CRC', url: '/shopify' },
+  { nombre: 'WooCommerce', precio: 2950, moneda: 'CRC', url: '/integraciones' },
+  { nombre: 'CRLoyalty', precio: 24950, moneda: 'CRC', url: '/precios#complementos' },
 ];
 
 export const colones = (n: number) => '₡' + n.toLocaleString('en-US');
