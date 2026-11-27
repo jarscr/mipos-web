@@ -58,7 +58,7 @@
         "name": "¿Cuánto cuestan las integraciones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.50 por documento."
+          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.95 por documento."
         }
       },
       {
@@ -129,7 +129,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.50 por documento. Consulte impuestos y condiciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.95 por documento. Consulte impuestos y condiciones antes de contratar."
         }
       },
       {
@@ -161,7 +161,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.50 por documento."
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.95 por documento."
         }
       },
       {
@@ -231,7 +231,7 @@
   "precios": {
     "path": "/precios",
     "title": "Precios de miPOS: planes desde ₡3,950 al mes",
-    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2.50 por documento.",
+    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2.95 por documento.",
     "template": "marketing/precios.html",
     "faqs": [
       {
@@ -239,7 +239,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.50 por documento. Consulte impuestos y condiciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.95 por documento. Consulte impuestos y condiciones antes de contratar."
         }
       },
       {
@@ -263,7 +263,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.50 por documento. El alcance se confirma según los endpoints y permisos disponibles."
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.95 por documento. El alcance se confirma según los endpoints y permisos disponibles."
         }
       }
     ]
