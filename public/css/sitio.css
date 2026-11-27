@@ -56,20 +56,26 @@ h1 { font-weight: 800; }
 @media (min-width: 1024px) and (max-width: 1279px) { #funciones .panel { --p-h: 200px; } }
 @media (max-width: 639px) { #funciones .panel { --p-h: 150px; } #funciones .panel--phone { padding-top: var(--s-4); } #funciones .shot-phone { width: 130px; } }
 /* Precios: dos pantallas en la tablet */
-@media (min-width: 640px) and (max-width: 1023px) { #precios { --h: 2; } }
+@media (min-width: 640px) and (max-width: 1023px) { :is(#precios, #planes) { --h: 2; } }
 /* El panel con captura nunca crece por su imagen */
 .panel--shot { height: var(--p-h); }
 @media (min-width: 640px) and (max-width: 1023px) { .panel--diagram { height: 560px; } }
 @media (min-width: 800px) and (max-width: 1023px) and (min-height: 1100px) { .panel--diagram { height: 680px; } }
-@media (max-width: 639px) { #precios .card--plan { padding: var(--s-5); gap: var(--s-3); } }
+@media (max-width: 639px) { :is(#precios, #planes) .card--plan { padding: var(--s-5); gap: var(--s-3); } }
 /* Foco: el mango sobre crema queda en 2.5:1; el anillo va en carbón (17:1), igual de grueso */
 :focus-visible { outline: 2px solid var(--p-ink); outline-offset: 2px; }
 .ground-inverse :focus-visible, .closing :focus-visible { outline-color: var(--p-inv-ink); }
 .muted-lead { color: var(--p-ink); }
 .close__word { line-height: 1.15; padding-top: .08em; }
 .plan__icon { width: 32px; height: 32px; }
-#precios .card--plan { gap: var(--s-3); }
+:is(#precios, #planes) .card--plan { gap: var(--s-3); }
 /* Preguntas: la caja en la tablet bajo el título */
 .panel--faq { --p-h: 360px; margin-top: var(--s-6); }
 @media (max-width: 1023px) { .panel--faq { --p-h: 280px; } }
-@media (max-width: 639px) { .panel--faq { --p-h: 200px; } #precios .plan__icon { width: 24px; height: 24px; } #precios .card--plan > p.muted { display: none; } }
+@media (max-width: 639px) { .panel--faq { --p-h: 200px; } :is(#precios, #planes) .plan__icon { width: 24px; height: 24px; } :is(#precios, #planes) .card--plan > p.muted { display: none; } }
+/* Precios: complementos con su ícono real */
+.addon { gap: var(--s-3); }
+.addon__icon { width: 48px; height: 48px; }
+/* Hero centrado: la ventana con la captura */
+.hero--centred .hero__window { background: #ffe7c2; border-radius: var(--r-lg); overflow: hidden; }
+.hero--centred .hero__lead { color: var(--p-ink); }

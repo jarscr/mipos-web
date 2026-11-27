@@ -1,48 +1,48 @@
 {
   "home": {
     "path": "/",
-    "title": "miPOS | Facturación electrónica y punto de venta en Costa Rica",
-    "description": "Facturación electrónica 4.4, punto de venta e inventario en Costa Rica. Conocé miPOS, compará planes desde ₡3,950 al mes y solicitá una demo.",
+    "title": "miPOS: caja y facturación electrónica para comercios de Costa Rica",
+    "description": "Punto de venta, factura electrónica 4.4 e inventario para comercios de Costa Rica, desde ₡3,950 al mes. Pida una demostración por WhatsApp.",
     "template": "marketing/home.html",
     "faqs": [
       {
         "@type": "Question",
-        "name": "¿Qué es miPOS?",
+        "name": "¿miPOS emite la factura electrónica 4.4?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS es una plataforma para negocios de Costa Rica que reúne facturación electrónica, punto de venta, inventario, clientes, cuentas por cobrar, compras y reportes. Las funciones incluidas dependen del plan contratado."
+          "text": "Sí. Emite tiquetes, facturas, notas de crédito y de débito y facturas de compra en la versión 4.4 de Hacienda."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Cuánto cuesta miPOS?",
+        "name": "¿Necesito instalar algo?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Los planes publicados son Facto por ₡3,950 al mes, Invoix por ₡9,950 al mes y Brillio por ₡19,950 al mes. Flexo API tiene un precio de ₡2.50 por documento. Consultá las condiciones comerciales, impuestos y el alcance de las integraciones antes de contratar."
+          "text": "No. miPOS funciona en el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes se instala un programa pequeño en la computadora de la caja."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Incluye facturación electrónica 4.4 para Costa Rica?",
+        "name": "¿Sirve para varias sucursales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. miPOS contempla la emisión y organización de comprobantes electrónicos en versión 4.4 para Costa Rica dentro del flujo de la operación."
+          "text": "Sí. Cada sucursal tiene su caja, su inventario y su consecutivo, y el resumen se ve por sucursal o junto."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Cuál plan incluye punto de venta e inventario?",
+        "name": "¿Puedo pasar mis productos desde Excel?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "El plan Brillio incluye módulo POS, gestión de inventario e impresión de recibos, además de las funciones de Invoix. Su precio publicado es ₡19,950 al mes."
+          "text": "Sí. Se importan desde una hoja de Excel con su código, precio, impuesto y existencias."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Puedo conectar mi tienda WooCommerce o Shopify?",
+        "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "miPOS contempla integraciones con WooCommerce y Shopify. Antes de implementar, el equipo confirma el alcance, los procesos que se conectarán y las condiciones para cada negocio."
+          "text": "Sí. Con el complemento de Shopify o WooCommerce, por ₡3,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica."
         }
       }
     ]
@@ -163,8 +163,8 @@
   },
   "precios": {
     "path": "/precios",
-    "title": "Planes y precios de miPOS | Desde ₡3,950 al mes",
-    "description": "Compará Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica. Complementos Shopify y CRLoyalty, y Flexo API por ₡2.50 por documento.",
+    "title": "Precios de miPOS: planes desde ₡3,950 al mes",
+    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2.50 por documento.",
     "template": "marketing/precios.html",
     "faqs": [
       {
@@ -172,23 +172,15 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Los planes publicados son Facto por ₡3,950 al mes, Invoix por ₡9,950 al mes y Brillio por ₡19,950 al mes. Flexo API tiene un precio de ₡2.50 por documento. Consultá las condiciones comerciales, impuestos y el alcance de las integraciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.50 por documento. Consulte impuestos y condiciones antes de contratar."
         }
       },
       {
         "@type": "Question",
-        "name": "¿Cuál plan incluye punto de venta e inventario?",
+        "name": "¿Qué plan trae punto de venta e inventario?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "El plan Brillio incluye módulo POS, gestión de inventario e impresión de recibos, además de las funciones de Invoix. Su precio publicado es ₡19,950 al mes."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Hay una API para integrar mis propios sistemas?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí. La propuesta Flexo API incluye API REST documentada y webhooks. El precio publicado es ₡2.50 por documento. El alcance técnico se confirma según los endpoints y permisos disponibles."
+          "text": "Brillio: suma la caja, la gestión de inventario y la impresión de tiquetes a todo lo de Invoix."
         }
       },
       {
@@ -196,7 +188,15 @@
         "name": "¿Qué complementos puedo agregar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify por ₡3,950 al mes: los pedidos pagados de tu tienda se emiten como tiquete o factura electrónica. CRLoyalty por $50 al mes: puntos de lealtad en la caja. Se agregan a cualquier plan."
+          "text": "Shopify y WooCommerce por ₡3,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por $50 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Hay una API para mi propio sistema?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.50 por documento. El alcance se confirma según los endpoints y permisos disponibles."
         }
       }
     ]

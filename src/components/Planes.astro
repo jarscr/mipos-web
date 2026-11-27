@@ -1,0 +1,16 @@
+---
+// Los tres planes (precios de src/data/sitio.ts). Va dentro de una sección; la sección pone su título.
+import { PLANES, colones, waPlan } from '../data/sitio';
+---
+<div class="grid plans">
+  {PLANES.map((pl) => (
+    <article class={`card card--plan span-4${pl.destacado ? ' is-featured' : ''}`}>
+      <img class="plan__icon" data-icon={pl.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${pl.icono}.svg`} alt="" width="32" height="32">
+      <h3>{pl.nombre}{pl.destacado && <span class="badge">{pl.destacado}</span>}</h3>
+      <p class="muted">{pl.para}</p>
+      <p class="price"><span class="t-stat">{colones(pl.precio)}</span><span class="muted">al mes</span></p>
+      <a class="btn btn--secondary" href={waPlan(pl.nombre)}>Elegir {pl.nombre}</a>
+      <ul class="checks">{pl.incluye.map((i) => <li>{i}</li>)}</ul>
+    </article>
+  ))}
+</div>

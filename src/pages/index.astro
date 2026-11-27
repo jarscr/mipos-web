@@ -2,7 +2,9 @@
 // Portada. deal: hero collage, nav nav-cards, close close-word, footer footer-dark, rhythm dark-band, buttons pill;
 // marca y tipografía del cliente; moments: word-highlight (#resumen) y line-carries-colour (#tienda-en-linea).
 import Base from '../layouts/Base.astro';
-import { WA_DEMO, PLANES, colones, waPlan, img } from '../data/sitio';
+import Planes from '../components/Planes.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { WA_DEMO, img } from '../data/sitio';
 ---
 <Base clave="home" precargar={['word-highlight', 'line-carries-colour']}>
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
@@ -102,39 +104,10 @@ import { WA_DEMO, PLANES, colones, waPlan, img } from '../data/sitio';
     <div class="section-head">
       <h2 id="precios-h">Precios por mes. <span class="muted">Complementos aparte.</span></h2>
     </div>
-    <div class="grid plans">
-      {PLANES.map((pl) => (
-        <article class={`card card--plan span-4${pl.destacado ? ' is-featured' : ''}`}>
-          <img class="plan__icon" data-icon={pl.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${pl.icono}.svg`} alt="" width="32" height="32">
-          <h3>{pl.nombre}{pl.destacado && <span class="badge">{pl.destacado}</span>}</h3>
-          <p class="muted">{pl.para}</p>
-          <p class="price"><span class="t-stat">{colones(pl.precio)}</span><span class="muted">al mes</span></p>
-          <a class="btn btn--secondary" href={waPlan(pl.nombre)}>Elegir {pl.nombre}</a>
-          <ul class="checks">{pl.incluye.map((i) => <li>{i}</li>)}</ul>
-        </article>
-      ))}
-    </div>
+    <Planes />
     <p class="addons-line"><a class="link" href="/precios#complementos">Complementos: Shopify y WooCommerce ₡3,950, CRLoyalty $50 al mes</a></p>
   </div>
 </section>
 
-<section class="section" id="preguntas" style="--hm: 2" aria-labelledby="preguntas-h">
-  <div class="wrap">
-    <div class="grid grid--top">
-      <div class="span-5 stack-4">
-        <h2 id="preguntas-h">Preguntas frecuentes</h2>
-        <p class="muted">Lo que nos preguntan antes de empezar.</p>
-        <a class="link" href="/preguntas-frecuentes">Ver todas las preguntas</a>
-        <div class="panel panel--shot panel--faq"><img class="frame__img shot-img" src={img("producto/caja-tablet.webp")} alt="La caja de miPOS en una tablet, con la venta y el total a cobrar" loading="lazy"></div>
-      </div>
-      <div class="faq span-6 start-7">
-        <div class="faq__item"><h3>¿miPOS emite la factura electrónica 4.4?</h3><p>Sí. Emite tiquetes, facturas, notas de crédito y de débito y facturas de compra en la versión 4.4 de Hacienda.</p></div>
-        <div class="faq__item"><h3>¿Necesito instalar algo?</h3><p>No. miPOS funciona en el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes se instala un programa pequeño en la computadora de la caja.</p></div>
-        <div class="faq__item"><h3>¿Sirve para varias sucursales?</h3><p>Sí. Cada sucursal tiene su caja, su inventario y su consecutivo, y el resumen se ve por sucursal o junto.</p></div>
-        <div class="faq__item"><h3>¿Puedo pasar mis productos desde Excel?</h3><p>Sí. Se importan desde una hoja de Excel con su código, precio, impuesto y existencias.</p></div>
-        <div class="faq__item"><h3>¿Puedo facturar los pedidos de mi tienda en línea?</h3><p>Sí. Con el complemento de Shopify o WooCommerce, por ₡3,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
+<Preguntas clave="home" />
 </Base>

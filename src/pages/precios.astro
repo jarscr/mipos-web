@@ -1,0 +1,76 @@
+---
+// Precios. deal: hero centred; el resto como la portada (nav-cards, close-word, footer-dark, pill).
+import Base from '../layouts/Base.astro';
+import Planes from '../components/Planes.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { WA_DEMO, COMPLEMENTOS, colones, img, waTexto } from '../data/sitio';
+const icono = { Shopify: 'shopify', WooCommerce: 'woocommerce', CRLoyalty: 'ui-star' } as Record<string, string>;
+const texto = {
+  Shopify: 'Cada pedido pagado de su tienda Shopify se emite como tiquete o factura electrónica y rebaja el inventario.',
+  WooCommerce: 'Los pedidos de su tienda en WordPress se facturan ante Hacienda y llegan al correo del comprador.',
+  CRLoyalty: 'La caja muestra los puntos del cliente, cobra con puntos y suma cada venta a su tarjeta del wallet.',
+} as Record<string, string>;
+const precio = (c: { precio: number; moneda: string }) => (c.moneda === 'USD' ? `$${c.precio}` : colones(c.precio));
+---
+<Base clave="precios" precargar={['line-carries-colour']}>
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <a class="pill" href="#complementos"><span>Nuevo: Shopify y WooCommerce</span><span class="muted">Ver los complementos</span></a>
+      <h1 id="hero-h">Facturación y caja desde ₡3,950</h1>
+      <p class="hero__lead">Precios por mes. Elija según cómo vende: solo facturas, un equipo con varios usuarios o la caja con inventario. Los complementos se suman a cualquier plan.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#planes">Comparar los planes</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="La lista de facturas y tiquetes de miPOS, todos aceptados por Hacienda">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/facturacion-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="planes" style="--hm: 2" aria-labelledby="planes-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="planes-h">Tres planes por mes. <span class="muted">Consulte impuestos y condiciones antes de contratar.</span></h2>
+    </div>
+    <Planes />
+  </div>
+</section>
+
+<section class="section" id="complementos" aria-labelledby="complementos-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="complementos-h">Complementos por mes. <span class="muted">Se suman a cualquier plan.</span></h2>
+    </div>
+    <div class="grid">
+      {COMPLEMENTOS.map((c) => (
+        <a class="card card--row addon span-4" href={c.url === '/precios#complementos' ? waTexto(`Hola, me interesa ${c.nombre} con miPOS.`) : c.url}>
+          <img class="addon__icon" data-icon={icono[c.nombre].replace('ui-', 'ui:')} src={`/kit/icons/marks/${icono[c.nombre]}.svg`} alt="" width="48" height="48">
+          <h3>{c.nombre}</h3>
+          <p>{texto[c.nombre]}</p>
+          <p class="price"><span class="t-stat">{precio(c)}</span><span class="muted">al mes</span></p>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section ground-inverse" id="api" data-moment="line-carries-colour" data-moment-opts='{"from":"base"}' aria-labelledby="api-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="api-h">Flexo API para su propio sistema</h2>
+        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le avisa por webhook. ₡2.50 por documento.</p>
+        <a class="link" href="https://docs.mipos.co.cr/">Leer la documentación de la API</a>
+      </div>
+      <div class="panel panel--diagram span-6 start-7">
+        <div class="dg" data-icon-base="/kit/icons/marks" data-diagram><script type="application/json" is:inline>{"layout": "bowtie", "alt": "Su sistema, su tienda web o su app envían la venta a Flexo API, que emite el comprobante ante Hacienda, envía el correo al cliente y avisa por webhook.", "sources": [{"label": "Su sistema", "icon": "ui:code", "sub": "ERP o facturador"}, {"label": "Tienda web", "icon": "ui:globe", "sub": "Pedidos"}, {"label": "App", "icon": "ui:smartphone", "sub": "Ventas"}], "core": {"label": "Flexo API", "icon": "ui:receipt"}, "targets": [{"label": "Hacienda", "icon": "ui:landmark", "sub": "Comprobante 4.4"}, {"label": "Cliente", "icon": "ui:mail", "sub": "PDF y XML"}, {"label": "Webhook", "icon": "ui:zap", "sub": "Aceptado o rechazado"}]}</script></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="precios" captura="producto/productos-escritorio.webp" alt="La lista de productos de miPOS con su categoría, existencias y precio" />
+</Base>

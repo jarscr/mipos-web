@@ -1,0 +1,24 @@
+---
+// Preguntas frecuentes: las mismas del JSON-LD de la página (src/data/paginas.json), todas abiertas,
+// con una captura bajo el título para que la sección tenga su imagen.
+import { pagina } from '../data/seo';
+import { img } from '../data/sitio';
+interface Props { clave: string; titulo?: string; captura?: string; alt?: string; todas?: boolean }
+const { clave, titulo = 'Preguntas frecuentes', captura = 'producto/caja-tablet.webp', alt = 'La caja de miPOS en una tablet, con la venta y el total a cobrar', todas = true } = Astro.props;
+const faqs = pagina(clave).faqs;
+---
+<section class="section" id="preguntas" style="--hm: 2" aria-labelledby="preguntas-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-5 stack-4">
+        <h2 id="preguntas-h">{titulo}</h2>
+        <p class="muted">Lo que nos preguntan antes de empezar.</p>
+        {todas && <a class="link" href="/preguntas-frecuentes">Ver todas las preguntas</a>}
+        <div class="panel panel--shot panel--faq"><img class="frame__img shot-img" src={img(captura)} alt={alt} loading="lazy"></div>
+      </div>
+      <div class="faq span-6 start-7">
+        {faqs.map((f) => <div class="faq__item"><h3>{f.name}</h3><p>{f.acceptedAnswer.text}</p></div>)}
+      </div>
+    </div>
+  </div>
+</section>
