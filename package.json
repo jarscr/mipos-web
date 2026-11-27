@@ -7,7 +7,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "cdn": "bash scripts/subir-cdn.sh"
+    "cdn": "bash scripts/subir-cdn.sh",
+    "predev": "node scripts/css.mjs",
+    "prebuild": "node scripts/css.mjs",
+    "postbuild": "node scripts/imagenes.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.6",

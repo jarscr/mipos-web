@@ -1,0 +1,107 @@
+{
+ "brand/mipos-icono-2026.png": {
+  "w": 64,
+  "h": 64,
+  "m": false
+ },
+ "brand/mipos-logo-2026-claro.png": {
+  "w": 351,
+  "h": 92,
+  "m": false
+ },
+ "brand/mipos-logo-2026.png": {
+  "w": 408,
+  "h": 104,
+  "m": false
+ },
+ "brand/social.jpg": {
+  "w": 1200,
+  "h": 630,
+  "m": false
+ },
+ "producto/caja-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/caja-movil.webp": {
+  "w": 780,
+  "h": 1688,
+  "m": false
+ },
+ "producto/caja-tablet.webp": {
+  "w": 768,
+  "h": 1024,
+  "m": false
+ },
+ "producto/clientes-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/configuracion-shopify.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/cuentas-por-cobrar-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/cuentas-por-pagar-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/factura-nueva-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/facturacion-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/facturacompra-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/inicio-hero.webp": {
+  "w": 1280,
+  "h": 1100,
+  "m": true
+ },
+ "producto/inicio-movil.webp": {
+  "w": 780,
+  "h": 1688,
+  "m": false
+ },
+ "producto/inventario-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/mesas-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/productos-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/recepcion-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ },
+ "producto/reportes-escritorio.webp": {
+  "w": 1440,
+  "h": 900,
+  "m": true
+ }
+}
