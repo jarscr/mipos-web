@@ -79,3 +79,12 @@ h1 { font-weight: 800; }
 /* Hero centrado: la ventana con la captura */
 .hero--centred .hero__window { background: #ffe7c2; border-radius: var(--r-lg); overflow: hidden; }
 .hero--centred .hero__lead { color: var(--p-ink); }
+
+/* Ventanas anchas pero bajas (una laptop con la ventana a media altura): las secciones crecen con su
+   contenido en vez de quedar fijas a la altura de la pantalla, para que nada se encime (el pie sobre todo). */
+@media (min-width: 1280px) and (max-height: 860px) {
+  main > :is(section, .section):not(.hero), footer.closing { height: auto; min-height: calc(var(--h, 1) * 100svh); }
+  main > .hero { height: auto; min-height: 100svh; }
+}
+/* El nombre grande del cierre nunca más alto que una cuarta parte de la ventana */
+.close__word { font-size: min(14.5vw, 216px, 24vh); }
