@@ -133,3 +133,22 @@ h1 { font-weight: 800; }
 .panel--pasos { --p-h: 260px; margin-top: var(--s-6); }
 @media (max-width: 1023px) { .panel--pasos { --p-h: 220px; } }
 @media (max-width: 639px) { .panel--pasos { --p-h: 160px; } }
+
+/* Ritmo por contenido (guías de Apple: el espacio agrupa y separa, nunca queda vacío). Cada sección mide su
+   contenido más un mismo relleno arriba y abajo; reemplaza la regla del kit de "una sección por pantalla",
+   que en teléfonos y pantallas anchas dejaba huecos grandes. Escala de 8 px: 120 / 96 / 72. */
+:root { --padt: 120px; --padb: 120px; }
+@media (max-width: 1023px) { :root { --padt: 96px; --padb: 96px; } }
+@media (max-width: 639px) { :root { --padt: 72px; --padb: 72px; } }
+main > :is(section, .section):not(.hero, .section--hero), footer.closing { height: auto !important; min-height: 0 !important; }
+main > :is(section, .section) > :is(.wrap, .container), footer.closing > .wrap { height: auto !important; }
+main > :is(section, .section).g2 > :is(.wrap, .container), main > :is(section, .section).g2m > :is(.wrap, .container) { grid-template-rows: auto auto !important; row-gap: var(--s-8) !important; }
+main > :is(section, .section) > .wrap > .fill, .group > .fill { flex: none; }
+.app-shot.fill { aspect-ratio: 16 / 9; }
+@media (max-width: 639px) { .app-shot.fill { aspect-ratio: 4 / 3; } main > :is(section, .section).g2 > :is(.wrap, .container) { row-gap: var(--s-7) !important; } }
+/* la portada: lo que mide su contenido, con un tope de una pantalla; sin franja vacía bajo los botones */
+main > :is(.hero, .section--hero) { height: auto !important; min-height: 0 !important; padding-bottom: calc(var(--padb) + var(--bar)); }
+main > :is(.hero, .section--hero) > .wrap { height: auto; }
+/* dos secciones seguidas sobre el mismo fondo no suman dos rellenos: la segunda arranca más cerca */
+main > :is(section, .section):not(.hero, .ground-inverse, .band) + :is(section, .section):not(.ground-inverse, .band) { padding-top: calc(var(--padt) * .67); }
+footer.closing { padding-top: var(--padt); }
