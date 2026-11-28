@@ -189,6 +189,13 @@
     "template": "marketing/privacidad.html",
     "faqs": []
   },
+  "terminos": {
+    "path": "/terminos",
+    "title": "Términos y condiciones de miPOS",
+    "description": "Condiciones de contratación y uso de miPOS, su facturación electrónica, sus plugins e integraciones, servicios de JARS Costa Rica.",
+    "template": "marketing/terminos.html",
+    "faqs": []
+  },
   "producto": {
     "path": "/producto",
     "title": "El producto miPOS: caja, facturación e inventario",

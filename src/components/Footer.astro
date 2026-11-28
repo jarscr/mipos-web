@@ -5,7 +5,7 @@ const columnas = [
   { titulo: 'Producto', links: [['Punto de venta', '/producto/punto-de-venta'], ['Facturación', '/producto/facturacion-electronica'], ['Inventario', '/producto/inventario'], ['Reportes', '/producto/reportes']] },
   { titulo: 'Negocios', links: [['Soluciones', '/soluciones'], ['Integraciones', '/integraciones'], ['Shopify', '/shopify'], ['Precios', '/precios']] },
   { titulo: 'Ayuda', links: [['Guías', '/ayuda'], ['Preguntas', '/preguntas-frecuentes'], ['Documentación API', 'https://docs.mipos.co.cr/']] },
-  { titulo: 'Empresa', links: [['Contacto', '/contacto'], ['Privacidad', '/privacidad']] },
+  { titulo: 'Empresa', links: [['Contacto', '/contacto'], ['Términos', '/terminos'], ['Privacidad', '/privacidad']] },
 ];
 ---
 <footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
@@ -25,7 +25,7 @@ const columnas = [
         ))}
       </div>
       <div class="footer__legal">
-        <span>&copy; {anio} miPOS &nbsp; <a href="/privacidad">Privacidad</a></span>
+        <span>&copy; {anio} miPOS &nbsp; <a href="/terminos">Términos</a> &nbsp; <a href="/privacidad">Privacidad</a></span>
         <span>Shopify y WooCommerce son marcas de sus dueños.</span>
       </div>
     </div>
