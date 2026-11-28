@@ -6,3 +6,4 @@ dist/
 .DS_Store
 .taste-skill/
 src/styles/todo.css
+salida.out
