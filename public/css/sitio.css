@@ -152,3 +152,14 @@ main > :is(.hero, .section--hero) > .wrap { height: auto; }
 /* dos secciones seguidas sobre el mismo fondo no suman dos rellenos: la segunda arranca más cerca */
 main > :is(section, .section):not(.hero, .ground-inverse, .band) + :is(section, .section):not(.ground-inverse, .band) { padding-top: calc(var(--padt) * .67); }
 footer.closing { padding-top: var(--padt); }
+
+/* legal pages (/terminos, /privacidad): long text with paragraphs, lists and numbered headings */
+.legal__texto { max-width: 68ch; }
+.legal__texto p, .legal__texto ul { margin-block: 0 var(--s-4, 1rem); }
+.legal__texto .t-lead { margin-bottom: var(--s-2, .5rem); }
+.legal__fecha { color: var(--muted, inherit); opacity: .75; }
+.legal__texto ul { padding-left: 1.4em; list-style: disc; }
+.legal__texto li { margin-block: .35em; }
+.legal__texto h2 { margin-block: var(--s-7, 2.5rem) var(--s-3, .75rem); }
+.legal__texto h3 { font-size: 1.15rem; margin-block: var(--s-5, 1.5rem) var(--s-2, .5rem); }
+.legal__texto code { font-size: .92em; }

@@ -184,8 +184,8 @@
   },
   "privacidad": {
     "path": "/privacidad",
-    "title": "Privacidad del sitio de miPOS",
-    "description": "Qué información recibe miPOS cuando usted nos escribe y cómo consultar por ella.",
+    "title": "Política de privacidad de miPOS",
+    "description": "Qué información recibe miPOS, un producto de JARS Costa Rica, para qué la usa y cómo ejercer sus derechos, incluido el plugin de WooCommerce.",
     "template": "marketing/privacidad.html",
     "faqs": []
   },

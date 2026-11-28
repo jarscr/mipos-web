@@ -1,21 +1,125 @@
 ---
-// Privacidad del sitio (texto del sitio anterior, en usted). El sitio no tiene formularios ni cuentas.
+// Privacidad de miPOS: el sitio, el sistema, el plugin de WooCommerce y la política general de JARS (jarscr.com/politica-de-privacidad).
 import Base from '../layouts/Base.astro';
 ---
 <Base clave="privacidad">
 <section class="section legal" id="privacidad" aria-labelledby="hero-h">
   <div class="wrap">
     <div class="legal__texto">
-      <h1 id="hero-h">Privacidad del sitio de miPOS</h1>
-      <p class="t-lead">Información sobre este sitio comercial de miPOS, un producto de JARS Costa Rica.</p>
-      <h2>Contacto por WhatsApp</h2>
-      <p>Este sitio usa enlaces que abren WhatsApp. Al seleccionarlos, usted sale del sitio y la conversación queda sujeta también a las condiciones y la política de privacidad de ese servicio.</p>
-      <h2>Datos que usted comparte</h2>
-      <p>El equipo de miPOS puede recibir la información que usted decida compartir en una consulta, como su nombre, sus datos de contacto, su empresa y las necesidades de su negocio. Esa información se usa para atender su solicitud.</p>
-      <h2>Lo que este sitio no hace</h2>
-      <p>Este sitio no tiene formularios ni cuentas de usuario y no guarda sus datos. Las imágenes se sirven desde cdn.mipos.co.cr y las tipografías desde Google Fonts.</p>
-      <h2>Consultas sobre sus datos</h2>
-      <p>Para preguntar por el tratamiento de la información que compartió con miPOS, escríbanos desde la <a class="link" href="/contacto">página de contacto</a>.</p>
+      <h1 id="hero-h">Política de privacidad de miPOS</h1>
+      <p class="t-lead">Qué información recibe miPOS, un producto de JARS Costa Rica, para qué la usa y cómo ejercer sus derechos.</p>
+      <p class="legal__fecha">Última actualización: 28 de noviembre de 2026</p>
+<h2>miPOS y este sitio</h2>
+<p>miPOS es un producto de JARS Costa Rica. Este sitio comercial no tiene formularios ni cuentas de usuario y no guarda sus datos. Las imágenes se sirven desde cdn.mipos.co.cr y las tipografías desde Google Fonts. Los enlaces de WhatsApp lo llevan fuera del sitio, y esa conversación queda sujeta también a las condiciones y la política de privacidad de WhatsApp.</p>
+<p>El sistema miPOS que usa cada comercio funciona en su propio subdominio (por ejemplo, <code>miempresa.mipos.co.cr</code>). Allí el comercio registra sus productos, clientes y ventas, y miPOS los usa para emitir los comprobantes electrónicos ante el Ministerio de Hacienda. Para esos datos, el comercio es el responsable frente a sus clientes y JARS actúa como proveedor del servicio, según la sección 4.</p>
+<h2>Plugin de miPOS para WooCommerce</h2>
+<p>El plugin «miPOS Factura Electrónica» conecta una tienda WooCommerce con el miPOS del comercio (<code>https://&lt;subdominio&gt;.mipos.co.cr</code>). No envía nada hasta que el comercio escribe su subdominio y el token generado en miPOS. Después envía:</p>
+<ul>
+<li><strong>cuando un pedido queda pagado</strong> (y en los reintentos automáticos): número y fecha del pedido, moneda, totales, líneas de producto (SKU, código de barras, nombre, cantidad, montos antes y después de descuentos, impuesto y CAByS), envío y cargos, nombre del método de pago, y el nombre, empresa, correo y teléfono de facturación del cliente; si el cliente pidió factura, su tipo y número de identificación;</li>
+<li><strong>cada pocos minutos, mientras haya pedidos pendientes:</strong> los identificadores de esos pedidos, para consultar el estado del comprobante;</li>
+<li><strong>cada 5 a 60 minutos y al sincronizar a mano:</strong> los SKU de los productos de la tienda, para recibir su precio y existencias;</li>
+<li><strong>al probar la conexión:</strong> solo la dirección de la tienda.</li>
+</ul>
+<p>Con esos datos miPOS emite el tiquete o la factura electrónica, la envía al Ministerio de Hacienda y la manda al correo del cliente. Los datos no se usan para otro fin, no se venden y se conservan como cualquier otro comprobante de miPOS, según la sección 7.</p>
+<p>La búsqueda de CAByS del plugin envía solo las palabras buscadas a miPOS, que consulta el catálogo público del Ministerio de Hacienda; si miPOS no responde, el plugin consulta ese catálogo directamente en <code>api.hacienda.go.cr</code>. No incluye datos de clientes ni de pedidos.</p>
+<p>El comercio que instala el plugin debe informar a sus compradores, en la política de privacidad de su tienda, que los datos del pedido se envían a miPOS para emitir el comprobante electrónico.</p>
+<h2>Política general de JARS Costa Rica</h2>
+<p>El resto de esta página reproduce la política de privacidad de JARS Costa Rica, que se aplica a miPOS.</p>
+<p>En JARS Costa Rica, en adelante, <strong>“JARS”</strong>, respetamos la privacidad de nuestros clientes, usuarios y personas que se comunican con nosotros.</p>
+<p>Esta política se aplica a miPOS (su sitio web www.mipos.co.cr y el sistema en cada subdominio <code>*.mipos.co.cr</code>), al sitio web de JARS y a los servicios de facturación electrónica, plugins e integraciones de pagos y CRLoyalty.cards.</p>
+<h2>1. Información que recopilamos</h2>
+<p>Podemos recopilar información cuando una persona:</p>
+<ul>
+<li>completa un formulario de contacto o soporte;</li>
+<li>solicita una cotización o la contratación de un servicio;</li>
+<li>utiliza una solución de facturación electrónica;</li>
+<li>configura o utiliza un plugin o una integración de pagos;</li>
+<li>participa en un programa administrado mediante CRLoyalty.cards; o</li>
+<li>se comunica con JARS por correo electrónico, WhatsApp u otro canal autorizado.</li>
+</ul>
+<p>Según el servicio utilizado, la información puede incluir:</p>
+<ul>
+<li>nombre y datos de contacto;</li>
+<li>nombre del comercio o empresa;</li>
+<li>cédula física o jurídica, cuando sea necesaria;</li>
+<li>producto, plan o servicio de interés;</li>
+<li>contenido de consultas, solicitudes y tiquetes de soporte;</li>
+<li>información comercial y tributaria necesaria para emitir comprobantes electrónicos;</li>
+<li>referencias, estado y datos técnicos de operaciones de pago;</li>
+<li>información necesaria para administrar beneficios y participación en programas de lealtad; y</li>
+<li>datos técnicos básicos, como dirección IP, navegador, fecha de acceso y registros de seguridad.</li>
+</ul>
+<p>Los formularios públicos de JARS no deben utilizarse para enviar contraseñas, llaves privadas ni datos completos de tarjetas.</p>
+<h2>2. Para qué utilizamos la información</h2>
+<p>Utilizamos la información únicamente para fines relacionados con nuestros servicios, entre ellos:</p>
+<ul>
+<li>responder consultas y dar seguimiento a solicitudes;</li>
+<li>preparar cotizaciones y gestionar contrataciones;</li>
+<li>activar, configurar y prestar los servicios contratados;</li>
+<li>emitir o procesar comprobantes electrónicos;</li>
+<li>conectar y dar soporte a integraciones de pagos;</li>
+<li>administrar programas de lealtad;</li>
+<li>brindar soporte técnico;</li>
+<li>prevenir fraude, abusos e incidentes de seguridad;</li>
+<li>mantener y mejorar el funcionamiento de nuestras soluciones; y</li>
+<li>cumplir obligaciones legales, tributarias o administrativas.</li>
+</ul>
+<p>Si JARS desea utilizar la información para una finalidad diferente, solicitará la autorización correspondiente cuando sea necesaria.</p>
+<h2>3. Base para el tratamiento</h2>
+<p>JARS trata la información cuando la persona ha dado su consentimiento, cuando es necesaria para atender una solicitud o prestar un servicio, cuando existe una obligación legal o cuando se requiere proteger la seguridad de los servicios dentro de los límites permitidos por la ley.</p>
+<p>La persona puede negarse a proporcionar datos opcionales. Sin embargo, algunos datos son necesarios para responder una solicitud, formalizar una contratación o prestar correctamente el servicio.</p>
+<h2>4. Información administrada por nuestros clientes</h2>
+<p>Cuando una empresa utiliza las soluciones de JARS para gestionar datos de sus propios clientes, empleados o participantes, dicha empresa es responsable de:</p>
+<ul>
+<li>informar a las personas sobre el uso de sus datos;</li>
+<li>obtener los consentimientos que correspondan;</li>
+<li>utilizar la información únicamente para fines legítimos;</li>
+<li>mantener los datos correctos y actualizados; y</li>
+<li>atender los derechos de las personas titulares.</li>
+</ul>
+<p>JARS tratará esa información únicamente para proporcionar el servicio, brindar soporte, mantener la seguridad o cumplir instrucciones legítimas del cliente y obligaciones legales.</p>
+<h2>5. Servicios de terceros</h2>
+<p>Algunas funciones pueden requerir comunicación con terceros, como el Ministerio de Hacienda, entidades financieras, procesadores de pagos, plataformas de comercio electrónico, proveedores de mensajería o servicios tecnológicos. Cuando el pago en línea está habilitado, el procesador recibe directamente los datos del medio de pago y devuelve a JARS referencias y estados técnicos de la operación.</p>
+<p>JARS compartirá únicamente la información necesaria para ejecutar la función solicitada, prestar el servicio o cumplir una obligación legal. Cada tercero puede estar sujeto a sus propias políticas y condiciones de privacidad.</p>
+<p>JARS también podrá comunicar información a una autoridad competente cuando exista una obligación o requerimiento legal válido.</p>
+<h2>6. Venta de información</h2>
+<p>JARS no vende ni alquila datos personales. La información no se utilizará para enviar publicidad de terceros sin autorización.</p>
+<h2>7. Conservación de la información</h2>
+<p>La información se conservará durante el tiempo necesario para atender la finalidad para la cual fue recopilada, mantener la relación comercial, prestar el servicio, resolver consultas o incidentes y cumplir obligaciones legales, contables o tributarias.</p>
+<p>Cuando la información deje de ser necesaria, será eliminada, anonimizada o bloqueada de acuerdo con las posibilidades técnicas y las obligaciones legales aplicables.</p>
+<h2>8. Seguridad</h2>
+<p>JARS aplica medidas administrativas y técnicas razonables para proteger la información contra pérdida, alteración, acceso no autorizado o divulgación indebida.</p>
+<p>Ningún sistema es completamente infalible. Los usuarios también deben proteger sus credenciales, utilizar contraseñas seguras y comunicar cualquier actividad sospechosa.</p>
+<h2>9. Cookies y datos técnicos</h2>
+<p>El sitio puede utilizar cookies o mecanismos similares necesarios para mantener sesiones, proteger formularios y habilitar funciones básicas.</p>
+<p>Si en el futuro se incorporan herramientas de analítica, publicidad o seguimiento que requieran autorización, esta política y los mecanismos de consentimiento deberán actualizarse antes de utilizarlas.</p>
+<h2>10. Derechos de las personas</h2>
+<p>De conformidad con la Ley N.° 8968, Ley de Protección de la Persona frente al Tratamiento de sus Datos Personales, la persona titular puede solicitar:</p>
+<ul>
+<li>conocer si JARS posee información personal sobre ella;</li>
+<li>acceder a sus datos;</li>
+<li>corregir información inexacta o desactualizada;</li>
+<li>solicitar la eliminación de datos cuando corresponda;</li>
+<li>revocar su consentimiento, cuando el tratamiento dependa de este; y</li>
+<li>recibir información sobre el uso y eventual comunicación de sus datos.</li>
+</ul>
+<p>Para proteger a la persona titular, JARS podrá solicitar información razonable que permita verificar su identidad antes de atender la gestión.</p>
+<p>Una solicitud de eliminación puede estar limitada cuando JARS deba conservar información para cumplir una obligación legal, tributaria, contractual o de seguridad.</p>
+<h2>11. Información de menores de edad</h2>
+<p>Los servicios de JARS están dirigidos principalmente a empresas, comercios y personas adultas. No recopilamos intencionalmente datos personales de menores de edad sin la autorización de su representante legal.</p>
+<p>Si una persona considera que un menor proporcionó información sin autorización, puede solicitar su revisión o eliminación.</p>
+<h2>12. Cambios a esta política</h2>
+<p>JARS podrá actualizar esta política para reflejar cambios legales, técnicos o en sus servicios. La versión vigente estará disponible en este sitio e indicará su fecha de actualización.</p>
+<p>Cuando un cambio sea sustancial, JARS procurará comunicarlo por un medio adecuado.</p>
+<h2>13. Responsable y contacto</h2>
+<p>El responsable del tratamiento es <strong>JARS Costa Rica</strong>, con operación en Costa Rica.</p>
+<p>Para realizar una consulta o ejercer un derecho relacionado con datos personales:</p>
+<ul>
+<li><strong>Correo electrónico:</strong> <a class="link" href="mailto:info@jarscr.com">info@jarscr.com</a></li>
+<li><strong>WhatsApp:</strong> <a class="link" href="https://wa.me/50672878285">+506 7287-8285</a></li>
+<li><strong>Sitio web:</strong> <a class="link" href="https://www.jarscr.com/">www.jarscr.com</a></li>
+</ul>
+<p>Las solicitudes deben indicar el nombre de la persona interesada, el derecho que desea ejercer y la información necesaria para localizar los datos relacionados.</p>
     </div>
   </div>
 </section>
