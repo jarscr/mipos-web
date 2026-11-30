@@ -24,7 +24,7 @@ const pasos = [
     <div class="hero__text span-5">
       <h1 id="hero-h">Factura electrónica para su tienda Shopify</h1>
       <p class="hero__lead">Cada pedido pagado en Shopify se emite como tiquete o factura electrónica de Hacienda y llega al correo de su cliente. Sin digitar pedidos. ₡3,950 al mes.</p>
-      <div class="btn-row"><a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pasos">Ver los cuatro pasos</a></div>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_SHOPIFY} data-posthog-event="shopify_connection_requested" data-posthog-placement="hero">Conectar mi tienda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pasos">Ver los cuatro pasos</a></div>
       <p class="hero__proof">Se suma a cualquier plan de miPOS.</p>
     </div>
     <div class="hero__art span-6 start-7" role="img" aria-label="La configuración de Shopify en miPOS y un pedido facturado">
@@ -52,7 +52,7 @@ const pasos = [
     </ol>
     <div class="pasos__precio">
       <p class="price"><span class="t-stat">₡3,950</span><span class="muted">al mes, sobre su plan</span></p>
-      <a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda</a>
+      <a class="btn btn--primary" href={WA_SHOPIFY} data-posthog-event="shopify_connection_requested" data-posthog-placement="pricing">Conectar mi tienda</a>
     </div>
   </div>
 </section>
