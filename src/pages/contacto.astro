@@ -3,10 +3,10 @@
 import Base from '../layouts/Base.astro';
 import { WA_DEMO, img, waTexto } from '../data/sitio';
 const motivos = [
-  { titulo: 'Una demostración', texto: 'Le mostramos miPOS por videollamada o en su local.', url: WA_DEMO, icono: 'ui-store' },
-  { titulo: 'Los planes y precios', texto: 'Le ayudamos a elegir entre Facto, Invoix y Brillio.', url: waTexto('Hola, quiero consultar los planes de miPOS.'), icono: 'ui-receipt' },
-  { titulo: 'Su tienda en línea', texto: 'Shopify, WooCommerce o su propio sistema con la API.', url: waTexto('Hola, quiero conectar mi tienda en línea con miPOS.'), icono: 'ui-plug' },
-  { titulo: 'Soporte de miPOS', texto: 'Si ya usa miPOS y algo no le sale.', url: waTexto('Hola, necesito ayuda con miPOS.'), icono: 'ui-circle-question-mark' },
+  { titulo: 'Una demostración', texto: 'Le mostramos miPOS por videollamada o en su local.', url: WA_DEMO, icono: 'ui-store', analyticsReason: 'demo' },
+  { titulo: 'Los planes y precios', texto: 'Le ayudamos a elegir entre Facto, Invoix y Brillio.', url: waTexto('Hola, quiero consultar los planes de miPOS.'), icono: 'ui-receipt', analyticsReason: 'pricing' },
+  { titulo: 'Su tienda en línea', texto: 'Shopify, WooCommerce o su propio sistema con la API.', url: waTexto('Hola, quiero conectar mi tienda en línea con miPOS.'), icono: 'ui-plug', analyticsReason: 'online_store' },
+  { titulo: 'Soporte de miPOS', texto: 'Si ya usa miPOS y algo no le sale.', url: waTexto('Hola, necesito ayuda con miPOS.'), icono: 'ui-circle-question-mark', analyticsReason: 'support' },
 ];
 ---
 <Base clave="contacto">
@@ -32,7 +32,7 @@ const motivos = [
     <div class="section-head"><h2 id="motivos-h">Contacto por WhatsApp. <span class="muted">Elija el motivo y le respondemos ahí.</span></h2></div>
     <div class="grid fn-grid">
       {motivos.map((m) => (
-        <a class="card fn span-6" href={m.url}>
+        <a class="card fn span-6" href={m.url} data-posthog-event="contact_reason_selected" data-posthog-contact-reason={m.analyticsReason}>
           <img class="fn__icon" data-icon={m.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${m.icono}.svg`} alt="" width="40" height="40">
           <h3>{m.titulo}</h3>
           <p>{m.texto}</p>
