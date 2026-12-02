@@ -4,8 +4,8 @@ import Base from '../layouts/Base.astro';
 import Preguntas from '../components/Preguntas.astro';
 import { WA_DEMO, img, waTexto } from '../data/sitio';
 const tipos = [
-  { id: 'tiendas', titulo: 'Tiendas y ferreterías', texto: 'Caja con escáner, inventario por bodega, apartados y clientes a crédito. Brillio lo trae todo por ₡19,950 al mes.', img: 'producto/productos-escritorio.webp', alt: 'La lista de productos de una ferretería con su existencia y su precio', url: '/producto/inventario' },
-  { id: 'restaurantes', titulo: 'Cafés y restaurantes', texto: 'Mesas por salón, comandas que salen en la impresora de la cocina o la barra, reservas y el cargo de servicio.', img: 'producto/mesas-escritorio.webp', alt: 'Las mesas de un restaurante en miPOS, por salón, terraza y barra', url: '/producto/punto-de-venta' },
+  { id: 'tiendas', titulo: 'Tiendas y retail', texto: 'Caja con escáner, inventario por bodega, apartados y clientes a crédito. Brillio lo trae todo por ₡19,950 al mes.', img: 'producto/productos-escritorio.webp', alt: 'La lista de productos de una tienda con su existencia y su precio', url: '/producto/inventario' },
+  { id: 'cafeterias', titulo: 'Cafeterías', texto: 'Mesas por salón, comandas que salen en la impresora de la barra o la cocina y el cargo de servicio.', img: 'producto/mesas-escritorio.webp', alt: 'Las mesas de una cafetería en miPOS, por salón, terraza y barra', url: '/producto/punto-de-venta' },
   { id: 'profesionales', titulo: 'Profesionales independientes', texto: 'Facturas sin límite y el seguimiento de quién le debe. El plan Facto empieza en ₡3,950 al mes.', img: 'producto/factura-nueva-escritorio.webp', alt: 'La pantalla de nueva factura de miPOS', url: '/producto/facturacion-electronica' },
   { id: 'en-linea', titulo: 'Tiendas en línea', texto: 'Los pedidos pagados de Shopify o WooCommerce se emiten como tiquete o factura y rebajan el inventario.', img: 'producto/configuracion-shopify.webp', alt: 'La configuración de Shopify en miPOS', url: '/shopify' },
 ];
@@ -14,12 +14,12 @@ const tipos = [
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
   <div class="wrap"><div class="hero-text grid hero__grid">
     <div class="hero__text span-5">
-      <h1 id="hero-h">Caja y facturación para cada tipo de comercio</h1>
-      <p class="hero__lead">Tiendas, ferreterías, boutiques, cafés, restaurantes, profesionales y tiendas en línea usan el mismo miPOS, cada uno con las funciones de su negocio.</p>
+      <h1 id="hero-h">Facturación electrónica para tiendas, cafeterías y profesionales</h1>
+      <p class="hero__lead">Tiendas, boutiques, cafeterías, profesionales y tiendas en línea usan el mismo miPOS, cada uno con las funciones de su negocio.</p>
       <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/precios">Ver los precios</a></div>
       <p class="hero__proof">Le ayudamos a elegir el plan según cómo vende.</p>
     </div>
-    <div class="hero__art span-6 start-7" role="img" aria-label="Las mesas de un restaurante en miPOS">
+    <div class="hero__art span-6 start-7" role="img" aria-label="Las mesas de una cafetería en miPOS">
       <div class="ly-piece ly-piece--main shot" aria-hidden="true">
         <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
         <img class="shot__img" src={img('producto/mesas-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">

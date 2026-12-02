@@ -1,7 +1,7 @@
 {
   "home": {
     "path": "/",
-    "title": "miPOS: caja y facturación electrónica para comercios de Costa Rica",
+    "title": "Facturación electrónica y caja en Costa Rica | miPOS",
     "description": "Punto de venta, factura electrónica 4.4 e inventario para comercios de Costa Rica, desde ₡3,950 al mes. Pida una demostración por WhatsApp.",
     "template": "marketing/home.html",
     "faqs": [
@@ -80,16 +80,16 @@
   },
   "soluciones": {
     "path": "/soluciones",
-    "title": "miPOS para tiendas, restaurantes y profesionales en Costa Rica",
-    "description": "Cómo usan miPOS las tiendas y ferreterías, los cafés y restaurantes, los profesionales independientes y las tiendas en línea.",
+    "title": "Facturación electrónica para tiendas y cafeterías en Costa Rica | miPOS",
+    "description": "Cómo facturan y venden con miPOS las tiendas, boutiques y cafeterías, los profesionales independientes y las tiendas en línea.",
     "template": "marketing/soluciones.html",
     "faqs": [
       {
         "@type": "Question",
-        "name": "¿Sirve para restaurantes?",
+        "name": "¿Sirve para cafeterías?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Tiene mesas, comandas que se imprimen en la cocina o la barra, reservas y el cargo de servicio."
+          "text": "Sí. Tiene mesas, comandas que se imprimen en la barra o la cocina y el cargo de servicio."
         }
       },
       {
@@ -169,7 +169,7 @@
         "name": "¿Para qué negocios sirve?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Tiendas, ferreterías, boutiques, cafés, restaurantes, profesionales independientes y tiendas en línea. Le ayudamos a ver qué funciones necesita el suyo."
+          "text": "Tiendas, boutiques, cafeterías, profesionales independientes y tiendas en línea. Le ayudamos a ver qué funciones necesita el suyo."
         }
       },
       {
@@ -198,7 +198,7 @@
   },
   "producto": {
     "path": "/producto",
-    "title": "El producto miPOS: caja, facturación e inventario",
+    "title": "El producto miPOS: facturación electrónica, caja e inventario",
     "description": "Punto de venta, facturación electrónica 4.4, inventario, clientes, compras y reportes para comercios de Costa Rica, en un solo sistema.",
     "template": "marketing/producto.html",
     "faqs": [

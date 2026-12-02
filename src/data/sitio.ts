@@ -12,7 +12,7 @@ export const PLANES = [
     incluye: ['Documentos sin límite', 'Cuentas por cobrar', 'Seguimiento de pagos', 'Soporte por WhatsApp'] },
   { nombre: 'Invoix', para: 'Para empresas con varios usuarios', precio: 9950, icono: 'ui-users',
     incluye: ['Todo lo de Facto', 'Gestión de ventas avanzada', 'Reportes de estado de cuenta', 'Varios usuarios'] },
-  { nombre: 'Brillio', para: 'Para tiendas, cafés y restaurantes', precio: 19950, icono: 'ui-store', destacado: 'Para vender en mostrador',
+  { nombre: 'Brillio', para: 'Para tiendas y cafeterías', precio: 19950, icono: 'ui-store', destacado: 'Para vender en mostrador',
     incluye: ['Todo lo de Invoix', 'Punto de venta', 'Gestión de inventario', 'Impresión de tiquetes', 'Soporte prioritario'] },
 ];
 
