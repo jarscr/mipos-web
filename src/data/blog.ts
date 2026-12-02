@@ -1,4 +1,4 @@
-// Blog de miPOS: un artículo por archivo Markdown en src/blog/<slug>.md (frontmatter: titulo, descripcion, fecha, resumen, faqs).
+// Blog de miPOS: un artículo por archivo Markdown en src/blog/<slug>.md (frontmatter: titulo, descripcion, fecha, resumen, faqs, borrador opcional).
 // Las páginas, el índice, el sitemap, llms.txt y llms-full.txt salen de aquí.
 export type Faq = { p: string; r: string };
 export type Articulo = {
@@ -19,7 +19,7 @@ export const ARTICULOS: Articulo[] = Object.entries(modulos)
     Content: m.Content,
     texto: sinFrontmatter(crudos[ruta] ?? ''),
   }))
-  .filter((a) => a.fecha <= new Date().toISOString().slice(0, 10)) // un artículo con fecha futura queda programado
+  .filter((a) => !(a as any).borrador) // `borrador: true` en el frontmatter lo deja sin publicar
   .sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
 
 export const fechaLarga = (iso: string) =>
