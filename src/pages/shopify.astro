@@ -12,7 +12,7 @@ const funciones = [
   { titulo: 'Inventario y pago al día', texto: 'La venta rebaja el inventario de miPOS y queda pagada. Envío, descuentos, colones y dólares incluidos.', icono: 'ui-package' },
 ];
 const pasos = [
-  ['Contrate el complemento', 'Se suma a su plan de miPOS por ₡3,950 al mes.'],
+  ['Contrate el complemento', 'Se suma a su plan de miPOS por ₡2,950 al mes.'],
   ['Cree la app en Shopify', 'Una app personalizada de su tienda con permiso para leer pedidos, clientes, ubicaciones y productos.'],
   ['Pegue el token en miPOS', 'En Configuración › Shopify elija la empresa que emite y qué hacer con los productos nuevos.'],
   ['Listo', 'Desde ese momento cada pedido pagado se factura solo. Los anteriores no se facturan.'],
@@ -23,7 +23,7 @@ const pasos = [
   <div class="wrap"><div class="hero-text grid hero__grid">
     <div class="hero__text span-5">
       <h1 id="hero-h">Factura electrónica para su tienda Shopify</h1>
-      <p class="hero__lead">Cada pedido pagado en Shopify se emite como tiquete o factura electrónica de Hacienda y llega al correo de su cliente. Sin digitar pedidos. ₡3,950 al mes.</p>
+      <p class="hero__lead">Cada pedido pagado en Shopify se emite como tiquete o factura electrónica de Hacienda y llega al correo de su cliente. Sin digitar pedidos. ₡2,950 al mes.</p>
       <div class="btn-row"><a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pasos">Ver los cuatro pasos</a></div>
       <p class="hero__proof">Se suma a cualquier plan de miPOS.</p>
     </div>
@@ -51,7 +51,7 @@ const pasos = [
       {pasos.map(([t, x]) => <li><h3>{t}</h3><p>{x}</p></li>)}
     </ol>
     <div class="pasos__precio">
-      <p class="price"><span class="t-stat">₡3,950</span><span class="muted">al mes, sobre su plan</span></p>
+      <p class="price"><span class="t-stat">₡2,950</span><span class="muted">al mes, sobre su plan</span></p>
       <a class="btn btn--primary" href={WA_SHOPIFY}>Conectar mi tienda</a>
     </div>
   </div>

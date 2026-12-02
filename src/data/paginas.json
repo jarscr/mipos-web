@@ -58,7 +58,7 @@
         "name": "¿Cuánto cuestan las integraciones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce cuestan ₡3,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.95 por documento."
+          "text": "Shopify y WooCommerce cuestan ₡2,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.95 por documento."
         }
       },
       {
@@ -153,7 +153,7 @@
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Con el complemento de Shopify o de WooCommerce, por ₡3,950 al mes cada uno, los pedidos pagados se emiten como tiquete o factura electrónica."
+          "text": "Sí. Con el complemento de Shopify o de WooCommerce, por ₡2,950 al mes cada uno, los pedidos pagados se emiten como tiquete o factura electrónica."
         }
       },
       {
@@ -262,7 +262,7 @@
         "name": "¿Qué complementos puedo agregar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce por ₡3,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por ₡24,950 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
+          "text": "Shopify y WooCommerce por ₡2,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por ₡24,950 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
         }
       },
       {
@@ -446,7 +446,7 @@
   "shopify": {
     "path": "/shopify",
     "title": "miPOS para Shopify: facture sus pedidos en línea automáticamente",
-    "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡3,950 al mes.",
+    "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡2,950 al mes.",
     "template": "marketing/shopify.html",
     "faqs": [
       {
@@ -454,7 +454,7 @@
         "name": "¿Qué necesito para usar Shopify con miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un plan de miPOS, el complemento Shopify (₡3,950 al mes) y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
+          "text": "Un plan de miPOS, el complemento Shopify (₡2,950 al mes) y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
         }
       },
       {

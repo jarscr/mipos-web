@@ -1,0 +1,104 @@
+// /llms.txt y /llms-full.txt (llmstxt.org): resumen en Markdown para asistentes de IA (ChatGPT, Claude, Perplexity, Gemini).
+// Todo sale de los mismos datos que las páginas: si cambia un precio o una pregunta, estos archivos cambian en el próximo build.
+import paginas from './paginas.json';
+import { PLANES, COMPLEMENTOS, colones } from './sitio';
+import { PRODUCTOS } from './productos';
+import { GUIAS } from './guias';
+
+const ORIGEN = 'https://www.mipos.co.cr';
+type Faq = { name: string; acceptedAnswer: { text: string } };
+const P = paginas as Record<string, { path: string; title: string; description: string; faqs?: Faq[] }>;
+const url = (clave: string) => ORIGEN + P[clave].path;
+const enlace = (clave: string, nombre?: string) => `- [${nombre ?? P[clave].title.split('|')[0].trim()}](${url(clave)}): ${P[clave].description}`;
+const precio = (c: { precio: number; moneda: string }) => (c.moneda === 'USD' ? `$${c.precio}` : colones(c.precio));
+
+const RESUMEN = `# miPOS
+
+> miPOS es un sistema de facturación electrónica, punto de venta (caja) e inventario para comercios de Costa Rica. Emite tiquetes, facturas, notas de crédito y de débito, facturas de compra y de exportación en la versión 4.4 de Hacienda. Funciona en el navegador (computadora, tablet o teléfono). Planes desde ${colones(PLANES[0].precio)} al mes. Lo desarrolla y da soporte JARS Costa Rica.
+
+Datos clave:
+
+- País: Costa Rica. Idioma: español. Moneda de los precios: colones (CRC), mensuales.
+- Pensado para: tiendas y retail (ropa, calzado, boutiques), cafeterías, profesionales independientes y tiendas en línea (Shopify, WooCommerce).
+- Comprobantes electrónicos versión 4.4 de Hacienda, con CAByS y tarifas de IVA.
+- Varias sucursales y bodegas, cada una con su caja, su inventario y su consecutivo.
+- Contacto y demostraciones: WhatsApp +506 7287-8285 (https://wa.me/50672878285). Sitio: ${ORIGEN}
+
+## Planes
+
+${PLANES.map((p) => `- **${p.nombre}** (${p.para.toLowerCase()}): ${colones(p.precio)} al mes. Incluye: ${p.incluye.join(', ')}.`).join('\n')}
+- Complementos mensuales, adicionales al plan: ${COMPLEMENTOS.map((c) => `${c.nombre} ${precio(c)}`).join(', ')}.
+- Flexo API (para conectar un sistema propio): ₡2.95 por documento.
+- Detalle y condiciones: ${url('precios')}
+`;
+
+const SECCIONES = `## Producto
+
+${enlace('producto', 'El producto miPOS')}
+${PRODUCTOS.map((p) => enlace('producto-' + p.slug, p.nombre)).join('\n')}
+
+## Soluciones e integraciones
+
+${enlace('soluciones', 'Soluciones por tipo de negocio')}
+${enlace('integraciones', 'Integraciones')}
+${enlace('shopify', 'miPOS para Shopify')}
+
+## Ayuda
+
+${enlace('preguntas-frecuentes', 'Preguntas frecuentes')}
+${GUIAS.map((g) => enlace('guia-' + g.slug, g.titulo)).join('\n')}
+${enlace('contacto', 'Contacto y demostraciones')}
+
+## Optional
+
+- [Texto completo para IA](${ORIGEN}/llms-full.txt): funciones, preguntas frecuentes y guías en un solo archivo.
+${enlace('terminos', 'Términos y condiciones')}
+${enlace('privacidad', 'Política de privacidad')}
+`;
+
+export const llmsTxt = () => RESUMEN + '\n' + SECCIONES;
+
+
+export function llmsFullTxt() {
+  const vistas = new Set<string>();
+  const todasLasFaqs = Object.keys(P)
+    .flatMap((k) => P[k].faqs ?? [])
+    .filter((f) => (vistas.has(f.name) ? false : (vistas.add(f.name), true)))
+    .map((f) => `**${f.name}**\n${f.acceptedAnswer.text}`)
+    .join('\n\n');
+  const productos = PRODUCTOS.map((p) => `### ${p.nombre}
+
+Fuente: ${url('producto-' + p.slug)}
+
+${p.lead}
+
+${p.funciones.map((f) => `- **${f.titulo}:** ${f.texto}`).join('\n')}
+
+${p.plan}
+`).join('\n');
+  const guias = GUIAS.map((g) => `### ${g.titulo}
+
+Fuente: ${url('guia-' + g.slug)}
+
+${g.resumen}
+
+${g.pasos.map((s, i) => `${i + 1}. **${s.titulo}.** ${s.texto}`).join('\n')}
+`).join('\n');
+  return `${RESUMEN}
+## Funciones
+
+${productos}
+## Preguntas frecuentes
+
+${todasLasFaqs}
+
+## Guías
+
+${guias}
+## Páginas
+
+${SECCIONES.replace(/^## Optional[\s\S]*$/m, '').trim()}
+`;
+}
+
+

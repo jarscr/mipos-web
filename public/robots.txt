@@ -1,4 +1,20 @@
+# miPOS: el sitio está abierto a buscadores y asistentes de IA.
 User-agent: *
 Allow: /
 
+# Asistentes de IA: permitidos de forma explícita (búsqueda, citas y entrenamiento).
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+Allow: /
+
 Sitemap: https://www.mipos.co.cr/sitemap-index.xml
+# Resumen para IA: https://www.mipos.co.cr/llms.txt
