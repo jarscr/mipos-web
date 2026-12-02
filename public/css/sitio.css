@@ -175,3 +175,10 @@ h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
 .articulo .legal__texto th, .articulo .legal__texto td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent); vertical-align: top; }
 .articulo .legal__texto a:not(.btn) { text-decoration: underline; text-underline-offset: .15em; }
 .articulo__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4, 1rem); margin-top: var(--s-7, 2.5rem); }
+
+/* pie: redes sociales en fila al final de la línea legal (.footer ul las pondría en columna) */
+.footer__legal { align-items: center; }
+.footer__legal .socials { display: flex; align-items: center; gap: var(--s-2); }
+.footer .footer__legal .socials a { display: inline-flex; align-items: center; justify-content: center; padding: 0; color: inherit; }
+.footer__legal .socials a:hover { color: var(--ink); border-color: var(--line-strong); }
+.footer__legal .socials svg { width: 16px; height: 16px; }

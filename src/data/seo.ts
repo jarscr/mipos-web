@@ -11,6 +11,7 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
   const grafo: any[] = [
     { '@type': 'Organization', '@id': ORIGEN + '/#organization', name: 'miPOS', url: ORIGEN + '/',
       logo: 'https://cdn.mipos.co.cr/v5-web/img/brand/mipos-logo-2026.png', telephone: '+50672878285',
+      sameAs: ['https://www.facebook.com/mipos.co.cr', 'https://www.tiktok.com/@jars.costa.rica'],
       areaServed: { '@type': 'Country', name: 'Costa Rica' } },
     { '@type': 'WebSite', '@id': ORIGEN + '/#website', name: 'miPOS', url: ORIGEN + '/', inLanguage: 'es-CR', publisher: { '@id': ORIGEN + '/#organization' } },
     { '@type': 'WebPage', '@id': ORIGEN + p.path + '#page', name: p.title, description: p.description, url: ORIGEN + p.path, inLanguage: 'es-CR',
