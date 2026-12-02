@@ -163,3 +163,6 @@ footer.closing { padding-top: var(--padt); }
 .legal__texto h2 { margin-block: var(--s-7, 2.5rem) var(--s-3, .75rem); }
 .legal__texto h3 { font-size: 1.15rem; margin-block: var(--s-5, 1.5rem) var(--s-2, .5rem); }
 .legal__texto code { font-size: .92em; }
+
+/* títulos sin guion de corte: una palabra que no cabe («electrónica») baja completa a la línea siguiente */
+h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
