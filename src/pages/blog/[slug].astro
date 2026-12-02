@@ -1,0 +1,34 @@
+---
+// Un artículo del blog (src/blog/<slug>.md) con su esquema Article y, si trae preguntas, FAQPage.
+import Base from '../../layouts/Base.astro';
+import { ARTICULOS, fechaLarga } from '../../data/blog';
+import { WA_DEMO } from '../../data/sitio';
+export function getStaticPaths() { return ARTICULOS.map((a) => ({ params: { slug: a.slug }, props: { a } })); }
+const { a } = Astro.props;
+const ORIGEN = 'https://www.mipos.co.cr';
+const path = `/blog/${a.slug}`;
+const pagina = { path, title: `${a.titulo} | miPOS`, description: a.descripcion, faqs: a.faqs.map((f) => ({ '@type': 'Question', name: f.p, acceptedAnswer: { '@type': 'Answer', text: f.r } })) };
+const extra = [{ '@type': 'BlogPosting', '@id': ORIGEN + path + '#article', headline: a.titulo, description: a.descripcion, datePublished: a.fecha, dateModified: a.fecha,
+  inLanguage: 'es-CR', mainEntityOfPage: { '@id': ORIGEN + path + '#page' }, author: { '@id': ORIGEN + '/#organization' }, publisher: { '@id': ORIGEN + '/#organization' } }];
+const { Content } = a;
+---
+<Base clave="blog" pagina={pagina} extra={extra} ogTipo="article">
+<article class="section legal articulo" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="legal__texto">
+      <p class="t-small"><a class="link" href="/blog">Blog</a></p>
+      <h1 id="hero-h">{a.titulo}</h1>
+      <p class="t-lead">{a.resumen}</p>
+      <p class="legal__fecha"><time datetime={a.fecha}>{fechaLarga(a.fecha)}</time> · miPOS</p>
+      <Content />
+      {a.faqs.length > 0 && (
+        <section aria-labelledby="faq-h">
+          <h2 id="faq-h">Preguntas frecuentes</h2>
+          {a.faqs.map((f) => (<><h3>{f.p}</h3><p>{f.r}</p></>))}
+        </section>
+      )}
+      <p class="articulo__cta"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración</a> <a class="link" href="/precios">Ver los precios</a></p>
+    </div>
+  </div>
+</article>
+</Base>

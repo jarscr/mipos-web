@@ -166,3 +166,12 @@ footer.closing { padding-top: var(--padt); }
 
 /* títulos sin guion de corte: una palabra que no cabe («electrónica») baja completa a la línea siguiente */
 h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
+
+/* Blog: índice de artículos y artículo (el texto usa .legal__texto). */
+.blog__lista { list-style: none; padding: 0; margin: var(--s-6, 2rem) 0 0; display: grid; gap: var(--s-4, 1rem); max-width: 68ch; }
+.blog__item { display: grid; gap: .35rem; padding: var(--s-5, 1.5rem); text-decoration: none; color: inherit; }
+.articulo .legal__texto ol { padding-left: 1.4em; list-style: decimal; margin-block: 0 var(--s-4, 1rem); }
+.articulo .legal__texto table { width: 100%; border-collapse: collapse; margin-block: 0 var(--s-5, 1.5rem); font-size: .95rem; }
+.articulo .legal__texto th, .articulo .legal__texto td { text-align: left; padding: .55rem .6rem; border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent); vertical-align: top; }
+.articulo .legal__texto a:not(.btn) { text-decoration: underline; text-underline-offset: .15em; }
+.articulo__cta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4, 1rem); margin-top: var(--s-7, 2.5rem); }

@@ -6,8 +6,8 @@ const ORIGEN = 'https://www.mipos.co.cr';
 export type Pagina = { path: string; title: string; description: string; faqs: any[] };
 export const pagina = (clave: string): Pagina => (paginas as Record<string, Pagina>)[clave];
 
-export function esquema(clave: string) {
-  const p = pagina(clave);
+export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
+  const p = propia ?? pagina(clave);
   const grafo: any[] = [
     { '@type': 'Organization', '@id': ORIGEN + '/#organization', name: 'miPOS', url: ORIGEN + '/',
       logo: 'https://cdn.mipos.co.cr/v5-web/img/brand/mipos-logo-2026.png', telephone: '+50672878285',
@@ -33,5 +33,6 @@ export function esquema(clave: string) {
           url: ORIGEN + c.url, description: 'Precio mensual publicado, adicional al plan.' })),
       ] });
   }
+  grafo.push(...extra);
   return { '@context': 'https://schema.org', '@graph': grafo };
 }

@@ -4,16 +4,17 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/todo.css';
-import { pagina, esquema } from '../data/seo';
+import { pagina, esquema, type Pagina } from '../data/seo';
 import { WA_DEMO, img } from '../data/sitio';
 
-interface Props { clave: string; titulo?: string; descripcion?: string; precargar?: string[] }
-const { clave, titulo, descripcion, precargar = [] } = Astro.props;
-const p = pagina(clave);
+// clave: entrada de paginas.json. Las páginas que no están ahí (artículos del blog) pasan su propia `pagina` y su esquema `extra`.
+interface Props { clave: string; titulo?: string; descripcion?: string; precargar?: string[]; pagina?: Pagina; extra?: any[]; ogTipo?: string }
+const { clave, titulo, descripcion, precargar = [], pagina: propia, extra = [], ogTipo = 'website' } = Astro.props;
+const p = propia ?? pagina(clave);
 const title = titulo ?? p.title;
 const description = descripcion ?? p.description;
 const canonical = new URL(p.path, Astro.site).href.replace(/\/$/, p.path === '/' ? '/' : '');
-const ld = JSON.stringify(esquema(clave));
+const ld = JSON.stringify(esquema(clave, propia, extra));
 ---
 <!doctype html>
 <html lang="es-CR" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
@@ -26,7 +27,7 @@ const ld = JSON.stringify(esquema(clave));
   <meta name="site-kind" content="software">
   <meta name="page-type" content="software">
   <meta property="og:locale" content="es_CR">
-  <meta property="og:type" content="website">
+  <meta property="og:type" content={ogTipo}>
   <meta property="og:site_name" content="miPOS">
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>

@@ -1,0 +1,26 @@
+---
+// Índice del blog: artículos más recientes primero. deal: hero centred.
+import Base from '../layouts/Base.astro';
+import { ARTICULOS, fechaLarga } from '../data/blog';
+---
+<Base clave="blog">
+<section class="section legal blog" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="legal__texto">
+      <h1 id="hero-h">Blog de miPOS</h1>
+      <p class="t-lead">Facturación electrónica, Hacienda, caja e inventario para comercios de Costa Rica, explicado sin vueltas.</p>
+    </div>
+    <ul class="blog__lista">
+      {ARTICULOS.map((a) => (
+        <li>
+          <a class="card blog__item" href={`/blog/${a.slug}`}>
+            <time class="t-small muted" datetime={a.fecha}>{fechaLarga(a.fecha)}</time>
+            <span class="t-card">{a.titulo}</span>
+            <span class="t-small muted">{a.resumen}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+</Base>

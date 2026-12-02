@@ -4,6 +4,7 @@ import paginas from './paginas.json';
 import { PLANES, COMPLEMENTOS, colones } from './sitio';
 import { PRODUCTOS } from './productos';
 import { GUIAS } from './guias';
+import { ARTICULOS } from './blog';
 
 const ORIGEN = 'https://www.mipos.co.cr';
 type Faq = { name: string; acceptedAnswer: { text: string } };
@@ -48,6 +49,11 @@ ${enlace('shopify', 'miPOS para Shopify')}
 ${enlace('preguntas-frecuentes', 'Preguntas frecuentes')}
 ${GUIAS.map((g) => enlace('guia-' + g.slug, g.titulo)).join('\n')}
 ${enlace('contacto', 'Contacto y demostraciones')}
+
+## Blog
+
+${enlace('blog', 'Blog de miPOS')}
+${ARTICULOS.map((a) => `- [${a.titulo}](${ORIGEN}/blog/${a.slug}): ${a.descripcion}`).join('\n')}
 
 ## Optional
 
@@ -95,6 +101,9 @@ ${todasLasFaqs}
 ## Guías
 
 ${guias}
+## Artículos
+
+${ARTICULOS.map((a) => `### ${a.titulo}\n\nFuente: ${ORIGEN}/blog/${a.slug} (${a.fecha})\n\n${a.texto.trim()}\n\n${a.faqs.map((f) => `**${f.p}**\n${f.r}`).join('\n\n')}\n`).join('\n')}
 ## Páginas
 
 ${SECCIONES.replace(/^## Optional[\s\S]*$/m, '').trim()}

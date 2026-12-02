@@ -1,0 +1,26 @@
+// Blog de miPOS: un artículo por archivo Markdown en src/blog/<slug>.md (frontmatter: titulo, descripcion, fecha, resumen, faqs).
+// Las páginas, el índice, el sitemap, llms.txt y llms-full.txt salen de aquí.
+export type Faq = { p: string; r: string };
+export type Articulo = {
+  slug: string; titulo: string; descripcion: string; fecha: string; resumen: string; faqs: Faq[];
+  Content: any; texto: string;
+};
+
+const modulos = import.meta.glob<{ frontmatter: Omit<Articulo, 'slug' | 'Content' | 'texto'>; Content: any }>('../blog/*.md', { eager: true });
+const crudos = import.meta.glob<string>('../blog/*.md', { eager: true, query: '?raw', import: 'default' });
+
+const sinFrontmatter = (md: string) => md.replace(/^---[\s\S]*?---\s*/, '');
+
+export const ARTICULOS: Articulo[] = Object.entries(modulos)
+  .map(([ruta, m]) => ({
+    slug: ruta.split('/').pop()!.replace(/\.md$/, ''),
+    ...m.frontmatter,
+    faqs: m.frontmatter.faqs ?? [],
+    Content: m.Content,
+    texto: sinFrontmatter(crudos[ruta] ?? ''),
+  }))
+  .filter((a) => a.fecha <= new Date().toISOString().slice(0, 10)) // un artículo con fecha futura queda programado
+  .sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+
+export const fechaLarga = (iso: string) =>
+  new Date(iso + 'T12:00:00').toLocaleDateString('es-CR', { day: 'numeric', month: 'long', year: 'numeric' });

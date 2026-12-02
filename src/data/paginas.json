@@ -517,5 +517,11 @@
     "description": "Lo que necesita para facturar los pedidos de Shopify o WooCommerce con miPOS.",
     "template": "",
     "faqs": []
+  },
+  "blog": {
+    "path": "/blog",
+    "title": "Blog de miPOS: facturación electrónica y ventas en Costa Rica",
+    "description": "Artículos sobre facturación electrónica 4.4, Hacienda, caja, inventario y tiendas en línea para comercios de Costa Rica.",
+    "faqs": []
   }
 }
