@@ -1,0 +1,14 @@
+// Sitio estático: solo archivos de dist, sin adaptador de Astro.
+// Con este archivo, «wrangler deploy» no corre su autoconfiguración (astro add cloudflare).
+{
+  "name": "mipos-web",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "www.mipos.co.cr", "custom_domain": true },
+    { "pattern": "www.mipuntodeventas.com", "custom_domain": true }
+  ]
+}
