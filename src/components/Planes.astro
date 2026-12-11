@@ -9,6 +9,7 @@ import { PLANES, colones, waPlan } from '../data/sitio';
       <h3>{pl.nombre}{pl.destacado && <span class="badge">{pl.destacado}</span>}</h3>
       <p class="muted">{pl.para}</p>
       <p class="price"><span class="t-stat">{colones(pl.precio)}</span><span class="muted">al mes</span></p>
+      {pl.localAdicional && <p class="plan__extra">+ {colones(pl.localAdicional)} al mes por cada local adicional</p>}
       <a class="btn btn--secondary" href={waPlan(pl.nombre)}>Elegir {pl.nombre}</a>
       <ul class="checks">{pl.incluye.map((i) => <li>{i}</li>)}</ul>
     </article>

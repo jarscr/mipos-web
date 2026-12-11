@@ -30,6 +30,8 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
       offers: [
         ...PLANES.map((pl) => ({ '@type': 'Offer', name: pl.nombre, price: String(pl.precio), priceCurrency: 'CRC', url: ORIGEN + '/precios',
           description: 'Precio mensual publicado. Consulte impuestos y condiciones comerciales.' })),
+        ...PLANES.filter((pl) => pl.localAdicional).map((pl) => ({ '@type': 'Offer', name: pl.nombre + ': local adicional', price: String(pl.localAdicional), priceCurrency: 'CRC',
+          url: ORIGEN + '/precios', description: 'Precio mensual publicado por cada local adicional al primero.' })),
         ...COMPLEMENTOS.map((c) => ({ '@type': 'Offer', name: 'Complemento ' + c.nombre, price: String(c.precio), priceCurrency: c.moneda,
           url: ORIGEN + c.url, description: 'Precio mensual publicado, adicional al plan.' })),
       ] });

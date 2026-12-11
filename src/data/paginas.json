@@ -150,6 +150,14 @@
       },
       {
         "@type": "Question",
+        "name": "¿Cuánto cuesta si tengo varios locales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En Brillio, el primer local está incluido en los ₡19,950 al mes y cada local adicional cuesta ₡12,000 al mes. Por ejemplo, un comercio con 4 locales paga ₡55,950 al mes. Consulte impuestos y condiciones antes de contratar."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -255,6 +263,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Brillio: suma la caja, la gestión de inventario y la impresión de tiquetes a todo lo de Invoix."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta si tengo varios locales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En Brillio, el primer local está incluido en los ₡19,950 al mes y cada local adicional cuesta ₡12,000 al mes. Por ejemplo, un comercio con 4 locales paga ₡55,950 al mes. Consulte impuestos y condiciones antes de contratar."
         }
       },
       {

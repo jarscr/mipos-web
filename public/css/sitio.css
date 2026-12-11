@@ -182,3 +182,4 @@ h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
 .footer .footer__legal .socials a { display: inline-flex; align-items: center; justify-content: center; padding: 0; color: inherit; }
 .footer__legal .socials a:hover { color: var(--ink); border-color: var(--line-strong); }
 .footer__legal .socials svg { width: 16px; height: 16px; }
+.plan__extra { margin: 0; font-size: 14px; font-weight: 600; }

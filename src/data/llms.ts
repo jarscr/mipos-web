@@ -27,7 +27,7 @@ Datos clave:
 
 ## Planes
 
-${PLANES.map((p) => `- **${p.nombre}** (${p.para.toLowerCase()}): ${colones(p.precio)} al mes. Incluye: ${p.incluye.join(', ')}.`).join('\n')}
+${PLANES.map((p) => `- **${p.nombre}** (${p.para.toLowerCase()}): ${colones(p.precio)} al mes. Incluye: ${p.incluye.join(', ')}.${p.localAdicional ? ` Cada local adicional: ${colones(p.localAdicional)} al mes.` : ''}`).join('\n')}
 - Complementos mensuales, adicionales al plan: ${COMPLEMENTOS.map((c) => `${c.nombre} ${precio(c)}`).join(', ')}.
 - Flexo API (para conectar un sistema propio): ₡2.95 por documento.
 - Detalle y condiciones: ${url('precios')}
