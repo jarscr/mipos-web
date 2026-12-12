@@ -1,5 +1,5 @@
 ---
-// Privacidad de miPOS: el sitio, el sistema, el plugin de WooCommerce y la política general de JARS (jarscr.com/politica-de-privacidad).
+// Privacidad de miPOS: el sitio, el sistema, el plugin de WooCommerce, la app Pulso y la política general de JARS (jarscr.com/politica-de-privacidad).
 import Base from '../layouts/Base.astro';
 ---
 <Base clave="privacidad">
@@ -8,7 +8,7 @@ import Base from '../layouts/Base.astro';
     <div class="legal__texto">
       <h1 id="hero-h">Política de privacidad de miPOS</h1>
       <p class="t-lead">Qué información recibe miPOS, un producto de JARS Costa Rica, para qué la usa y cómo ejercer sus derechos.</p>
-      <p class="legal__fecha">Última actualización: 2 de diciembre de 2026</p>
+      <p class="legal__fecha">Última actualización: 11 de diciembre de 2026</p>
 <h2>miPOS y este sitio</h2>
 <p>miPOS es un producto de JARS Costa Rica. Este sitio comercial no tiene formularios ni cuentas de usuario y no guarda sus datos. Las imágenes se sirven desde cdn.mipos.co.cr y las tipografías desde el propio sitio. Para medir las visitas usamos Google Analytics y el píxel de Meta, por medio de Cloudflare Zaraz (vea la sección 9). Los enlaces de WhatsApp lo llevan fuera del sitio, y esa conversación queda sujeta también a las condiciones y la política de privacidad de WhatsApp.</p>
 <p>El sistema miPOS que usa cada comercio funciona en su propio subdominio (por ejemplo, <code>miempresa.mipos.co.cr</code>). Allí el comercio registra sus productos, clientes y ventas, y miPOS los usa para emitir los comprobantes electrónicos ante el Ministerio de Hacienda. Para esos datos, el comercio es el responsable frente a sus clientes y JARS actúa como proveedor del servicio, según la sección 4.</p>
@@ -23,6 +23,16 @@ import Base from '../layouts/Base.astro';
 <p>Con esos datos miPOS emite el tiquete o la factura electrónica, la envía al Ministerio de Hacienda y la manda al correo del cliente. Los datos no se usan para otro fin, no se venden y se conservan como cualquier otro comprobante de miPOS, según la sección 7.</p>
 <p>La búsqueda de CAByS del plugin envía solo las palabras buscadas a miPOS, que consulta el catálogo público del Ministerio de Hacienda; si miPOS no responde, el plugin consulta ese catálogo directamente en <code>api.hacienda.go.cr</code>. No incluye datos de clientes ni de pedidos.</p>
 <p>El comercio que instala el plugin debe informar a sus compradores, en la política de privacidad de su tienda, que los datos del pedido se envían a miPOS para emitir el comprobante electrónico.</p>
+<h2>App miPOS Pulso</h2>
+<p>miPOS Pulso es la app para iPhone y Android con la que el dueño o administrador de un comercio consulta los reportes de su miPOS: ventas, productos, cuentas por cobrar y pagar, y alertas. Solo muestra información: no factura, no cobra y no modifica datos del comercio.</p>
+<ul>
+<li><strong>Al entrar</strong> la app envía a <code>mcp.mipos.co.cr</code> la instalación de miPOS, el usuario y la contraseña de administrador. La contraseña no se guarda en el teléfono; miPOS la verifica y devuelve un permiso de acceso.</li>
+<li><strong>En el teléfono</strong> se guarda, en el llavero cifrado del sistema (Keychain en iPhone, Keystore en Android), el permiso para seguir conectado, el nombre del usuario y del comercio, y si usted activó el ingreso con Face ID o huella.</li>
+<li><strong>Face ID y huella</strong> los verifica el propio teléfono. La app solo recibe si la verificación fue correcta; ni JARS ni miPOS reciben datos biométricos.</li>
+<li><strong>Los reportes</strong> se consultan en el miPOS del comercio cada vez que usted abre una pantalla y no se envían a terceros.</li>
+<li>La app <strong>no tiene publicidad, analítica ni rastreo</strong>, y no pide ubicación, contactos, fotos ni cámara.</li>
+</ul>
+<p>Al cerrar sesión, la app borra del teléfono el permiso de acceso y los datos guardados, y miPOS lo invalida. La app no crea cuentas: los usuarios se administran en el miPOS del comercio, donde el administrador puede desactivarlos o eliminarlos.</p>
 <h2>Política general de JARS Costa Rica</h2>
 <p>El resto de esta página reproduce la política de privacidad de JARS Costa Rica, que se aplica a miPOS.</p>
 <p>En JARS Costa Rica, en adelante, <strong>“JARS”</strong>, respetamos la privacidad de nuestros clientes, usuarios y personas que se comunican con nosotros.</p>
