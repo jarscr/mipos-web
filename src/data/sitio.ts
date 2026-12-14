@@ -7,14 +7,22 @@ export const WA_DEMO = wa('Hola, quiero una demostración de miPOS.');
 export const waPlan = (plan: string) => wa(`Hola, me interesa el plan ${plan} de miPOS.`);
 export const waTexto = wa;
 
+// Precios con IVA incluido, en colones. El anual es 12 meses por el precio de 10.
 export const PLANES = [
-  { nombre: 'Facto', para: 'Para profesionales independientes', precio: 3950, icono: 'ui-receipt',
-    incluye: ['Documentos sin límite', 'Cuentas por cobrar', 'Seguimiento de pagos', 'Soporte por WhatsApp'] },
-  { nombre: 'Invoix', para: 'Para empresas con varios usuarios', precio: 9950, icono: 'ui-users',
-    incluye: ['Todo lo de Facto', 'Gestión de ventas avanzada', 'Reportes de estado de cuenta', 'Varios usuarios'] },
-  { nombre: 'Brillio', para: 'Para tiendas y cafeterías', precio: 19950, localAdicional: 12000, icono: 'ui-store', destacado: 'Para vender en mostrador',
-    incluye: ['Todo lo de Invoix', 'Punto de venta', 'Gestión de inventario', 'Impresión de tiquetes', 'Soporte prioritario'] },
+  { nombre: 'Facto', corto: 'Facturar', para: 'Para profesionales independientes', precio: 3950, anual: 39500, icono: 'ui-receipt',
+    limites: '1 sucursal · 1 usuario · sin caja',
+    incluye: ['Factura electrónica 4.4 sin límite', 'Notas de crédito', 'Cuentas por cobrar', 'Cotizaciones'] },
+  { nombre: 'Invoix', corto: 'Vender', para: 'Para un negocio con una caja', precio: 9950, anual: 99500, icono: 'ui-users',
+    limites: '1 sucursal · hasta 2 cajas · 3 usuarios',
+    nota: '¿Más sucursales? Pase a Brillio. Complemento WooCommerce o Shopify disponible.',
+    incluye: ['Todo lo de Facto', 'Caja (POS) básica', 'Cobro en efectivo, tarjeta y SINPE', 'Cierre de caja por cajero', 'Apartados', 'Reporte D-150'] },
+  { nombre: 'Brillio', corto: 'Administrar', para: 'Para tiendas con inventario, varias sucursales, bares y restaurantes', precio: 19950, anual: 199500,
+    icono: 'ui-store', destacado: 'Recomendado',
+    limites: '3 sucursales (principal + 2) · cajas y usuarios sin límite',
+    sucursalAdicional: 9950, sucursalAdicionalAnual: 99500,
+    incluye: ['Todo lo de Invoix', 'Inventario y variantes (talla y color)', 'Compras por XML', 'Mesas, comandas y reservas', 'Roles de usuario', 'Gastos'] },
 ];
+export const BENEFICIO = 'Instalación y carga de productos incluida';
 
 export const COMPLEMENTOS = [
   { nombre: 'Shopify', precio: 2950, moneda: 'CRC', url: '/shopify' },

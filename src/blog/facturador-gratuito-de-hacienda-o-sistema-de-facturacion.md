@@ -9,7 +9,7 @@ faqs:
   - p: "¿Cuánto tiempo guarda los comprobantes el facturador de Hacienda?"
     r: "Los documentos quedan disponibles por un tiempo limitado, cerca de tres meses. Después debe tenerlos respaldados usted. En miPOS quedan guardados con su XML y la respuesta de Hacienda."
   - p: "¿Cuánto cuesta pasar del facturador gratuito a miPOS?"
-    r: "El plan Facto cuesta ₡3,950 al mes con documentos sin límite. Si además vende en mostrador, Brillio incluye la caja y el inventario por ₡19,950 al mes."
+    r: "El plan Facto cuesta ₡3,950 al mes, IVA incluido, con documentos sin límite. Si además vende en mostrador, Invoix suma la caja por ₡9,950 al mes, y Brillio agrega el inventario por ₡19,950 al mes."
 ---
 
 El facturador gratuito del Ministerio de Hacienda cumple su función: emite comprobantes electrónicos válidos sin pagar nada. Si factura dos o tres veces al mes, puede ser suficiente.
@@ -35,7 +35,7 @@ El problema aparece cuando el negocio crece. Lo que el facturador no hace, lo te
 | Catálogo de productos | No | Sí, con CAByS e IVA |
 | Inventario | No | Sí, por sucursal y bodega |
 | Reportes de ventas e IVA | No | Sí, en Excel |
-| Caja para mostrador | No | Sí (plan Brillio) |
+| Caja para mostrador | No | Sí (desde el plan Invoix) |
 
 ## Cuándo sí le sirve el gratuito
 
@@ -50,4 +50,4 @@ El problema aparece cuando el negocio crece. Lo que el facturador no hace, lo te
 - Su contador le pide reportes de IVA o de compras cada mes.
 - Recibe facturas de proveedores y quiere aceptarlas sin entrar a otra página.
 
-En esos casos, el costo mensual se paga con el tiempo que deja de perder. El plan [Facto](/precios) emite documentos sin límite y lleva las cuentas por cobrar. [Brillio](/producto/punto-de-venta) suma la caja, el inventario y la impresión de tiquetes.
+En esos casos, el costo mensual se paga con el tiempo que deja de perder. El plan [Facto](/precios) emite documentos sin límite y lleva las cuentas por cobrar. [Invoix](/producto/punto-de-venta) suma la caja y [Brillio](/precios) el inventario.

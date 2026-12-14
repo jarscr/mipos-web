@@ -183,3 +183,17 @@ h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
 .footer__legal .socials a:hover { color: var(--ink); border-color: var(--line-strong); }
 .footer__legal .socials svg { width: 16px; height: 16px; }
 .plan__extra { margin: 0; font-size: 14px; font-weight: 600; }
+/* Planes: Mensual / Anual (pestañas del kit), beneficio común, límites y ahorro */
+.plans__bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3) var(--s-4); margin-bottom: var(--s-5); }
+.plans__bar .tabs { flex-wrap: nowrap; }
+.tab__nota { margin-left: var(--s-1); font-weight: 600; color: var(--action); }
+.tab[aria-selected="true"] .tab__nota { color: inherit; opacity: .8; }
+.plans__beneficio { margin: 0; display: inline-flex; align-items: center; gap: var(--s-2); font-size: var(--t-small); font-weight: 500; color: var(--ink); }
+.plans__beneficio::before { content: ""; width: 8px; height: 8px; border-radius: 999px; background: var(--action); flex: none; }
+.plan__precio p { margin: 0; }
+.plan__precio .plan__ahorro { margin-top: var(--s-1); font-size: 14px; font-weight: 600; color: var(--action); }
+.plan__limites { margin: 0; font-size: 14px; font-weight: 500; color: var(--ink); }
+.plan__nota { margin: 0; font-size: 14px; color: var(--muted); }
+.card--plan h3 > .muted { font-weight: 400; }
+.card--plan [hidden] { display: none !important; }
+@media (max-width: 639px) { .plans__bar { flex-direction: column; align-items: flex-start; } }

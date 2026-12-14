@@ -129,7 +129,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.95 por documento. Consulte impuestos y condiciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39,500, ₡99,500 y ₡199,500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2.95 por documento."
         }
       },
       {
@@ -145,7 +145,7 @@
         "name": "¿Qué plan trae punto de venta e inventario?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Brillio: suma la caja, el inventario y la impresión de tiquetes a todo lo de Invoix, por ₡19,950 al mes."
+          "text": "La caja (POS) viene desde Invoix, por ₡9,950 al mes: una sucursal, hasta 2 cajas y 3 usuarios. Brillio, por ₡19,950 al mes, suma el inventario con tallas y colores, las compras por XML, las mesas y comandas y 3 sucursales."
         }
       },
       {
@@ -153,7 +153,7 @@
         "name": "¿Cuánto cuesta si tengo varios locales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "En Brillio, el primer local está incluido en los ₡19,950 al mes y cada local adicional cuesta ₡12,000 al mes. Por ejemplo, un comercio con 4 locales paga ₡55,950 al mes. Consulte impuestos y condiciones antes de contratar."
+          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19,950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9,950 al mes (₡99,500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39,850 al mes. Todo con IVA incluido."
         }
       },
       {
@@ -254,7 +254,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950. Flexo API cuesta ₡2.95 por documento. Consulte impuestos y condiciones antes de contratar."
+          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39,500, ₡99,500 y ₡199,500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2.95 por documento."
         }
       },
       {
@@ -262,7 +262,7 @@
         "name": "¿Qué plan trae punto de venta e inventario?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Brillio: suma la caja, la gestión de inventario y la impresión de tiquetes a todo lo de Invoix."
+          "text": "La caja (POS) viene desde Invoix: una sucursal, hasta 2 cajas y 3 usuarios. Brillio suma el inventario con tallas y colores, las compras por XML, las mesas y comandas y 3 sucursales."
         }
       },
       {
@@ -270,7 +270,7 @@
         "name": "¿Cuánto cuesta si tengo varios locales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "En Brillio, el primer local está incluido en los ₡19,950 al mes y cada local adicional cuesta ₡12,000 al mes. Por ejemplo, un comercio con 4 locales paga ₡55,950 al mes. Consulte impuestos y condiciones antes de contratar."
+          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19,950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9,950 al mes (₡99,500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39,850 al mes. Todo con IVA incluido."
         }
       },
       {
@@ -398,7 +398,7 @@
         "name": "¿Qué plan trae la caja?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Brillio, junto con el inventario y la impresión de tiquetes."
+          "text": "Desde Invoix, con hasta 2 cajas. Brillio da cajas sin límite por sucursal, junto con el inventario, las mesas y las comandas."
         }
       }
     ]

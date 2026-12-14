@@ -1,7 +1,7 @@
 // /llms.txt y /llms-full.txt (llmstxt.org): resumen en Markdown para asistentes de IA (ChatGPT, Claude, Perplexity, Gemini).
 // Todo sale de los mismos datos que las páginas: si cambia un precio o una pregunta, estos archivos cambian en el próximo build.
 import paginas from './paginas.json';
-import { PLANES, COMPLEMENTOS, colones } from './sitio';
+import { PLANES, COMPLEMENTOS, BENEFICIO, colones } from './sitio';
 import { PRODUCTOS } from './productos';
 import { GUIAS } from './guias';
 import { ARTICULOS } from './blog';
@@ -27,7 +27,8 @@ Datos clave:
 
 ## Planes
 
-${PLANES.map((p) => `- **${p.nombre}** (${p.para.toLowerCase()}): ${colones(p.precio)} al mes. Incluye: ${p.incluye.join(', ')}.${p.localAdicional ? ` Cada local adicional: ${colones(p.localAdicional)} al mes.` : ''}`).join('\n')}
+${PLANES.map((p) => `- **${p.nombre}** · ${p.corto} (${p.para.toLowerCase()}): ${colones(p.precio)} al mes o ${colones(p.anual)} al año, IVA incluido. ${p.limites}. Incluye: ${p.incluye.join(', ')}.${p.sucursalAdicional ? ` Sucursal adicional desde la cuarta: ${colones(p.sucursalAdicional)} al mes cada una.` : ''}`).join('\n')}
+- ${BENEFICIO} en todos los planes. Pago anual: 12 meses por el precio de 10.
 - Complementos mensuales, adicionales al plan: ${COMPLEMENTOS.map((c) => `${c.nombre} ${precio(c)}`).join(', ')}.
 - Flexo API (para conectar un sistema propio): ₡2.95 por documento.
 - Detalle y condiciones: ${url('precios')}

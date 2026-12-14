@@ -21,7 +21,7 @@ export const PRODUCTOS: Producto[] = [
       { titulo: 'Apartados y abonos', texto: 'Aparte mercadería con un adelanto y reciba los abonos desde la misma caja.', icono: 'ui-wallet' },
       { titulo: 'Cierre de caja', texto: 'Al final del turno, el efectivo, la tarjeta y el SINPE cuadrados por cajero.', icono: 'ui-lock' },
     ],
-    plan: 'Incluido en Brillio, con la impresión de tiquetes y el inventario.',
+    plan: 'Caja básica desde Invoix; con inventario, mesas y comandas en Brillio.',
     faqImg: 'producto/caja-movil.webp', faqAlt: 'La caja de miPOS en un teléfono',
   },
   {

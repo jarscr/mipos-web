@@ -29,9 +29,11 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
       description: 'Facturación electrónica, punto de venta e inventario para negocios de Costa Rica.',
       offers: [
         ...PLANES.map((pl) => ({ '@type': 'Offer', name: pl.nombre, price: String(pl.precio), priceCurrency: 'CRC', url: ORIGEN + '/precios',
-          description: 'Precio mensual publicado. Consulte impuestos y condiciones comerciales.' })),
-        ...PLANES.filter((pl) => pl.localAdicional).map((pl) => ({ '@type': 'Offer', name: pl.nombre + ': local adicional', price: String(pl.localAdicional), priceCurrency: 'CRC',
-          url: ORIGEN + '/precios', description: 'Precio mensual publicado por cada local adicional al primero.' })),
+          description: 'Precio mensual, IVA incluido.' })),
+        ...PLANES.map((pl) => ({ '@type': 'Offer', name: pl.nombre + ' (anual)', price: String(pl.anual), priceCurrency: 'CRC', url: ORIGEN + '/precios',
+          description: 'Precio anual, IVA incluido: 12 meses por el precio de 10.' })),
+        ...PLANES.filter((pl) => pl.sucursalAdicional).map((pl) => ({ '@type': 'Offer', name: pl.nombre + ': sucursal adicional', price: String(pl.sucursalAdicional), priceCurrency: 'CRC',
+          url: ORIGEN + '/precios', description: 'Precio mensual por cada sucursal desde la cuarta, IVA incluido.' })),
         ...COMPLEMENTOS.map((c) => ({ '@type': 'Offer', name: 'Complemento ' + c.nombre, price: String(c.precio), priceCurrency: c.moneda,
           url: ORIGEN + c.url, description: 'Precio mensual publicado, adicional al plan.' })),
       ] });
