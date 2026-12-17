@@ -1,10 +1,10 @@
 ---
 // Un título de una frase (y un párrafo opcional) y cuatro funciones con su ícono (un card por función, en dos filas de dos).
 import type { Funcion } from '../data/productos';
-interface Props { titulo: string; lead?: string; funciones: Funcion[]; id?: string; hm?: number }
-const { titulo, lead, funciones, id = 'funciones', hm } = Astro.props;
+interface Props { titulo: string; lead?: string; funciones: Funcion[]; id?: string; hm?: number; fondo?: boolean }
+const { titulo, lead, funciones, id = 'funciones', hm, fondo = false } = Astro.props;
 ---
-<section class="section" id={id} style={hm ? `--hm: ${hm}` : undefined} aria-labelledby={`${id}-h`}>
+<section class={`section${fondo ? ' ground-surface' : ''}`} id={id} style={hm ? `--hm: ${hm}` : undefined} aria-labelledby={`${id}-h`}>
   <div class="wrap">
     <div class="section-head"><h2 id={`${id}-h`}>{titulo}</h2>{lead && <p class="section-lead">{lead}</p>}</div>
     <div class="grid fn-grid">

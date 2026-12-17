@@ -150,7 +150,7 @@ main > :is(section, .section) > .wrap > .fill, .group > .fill { flex: none; }
 main > :is(.hero, .section--hero) { height: auto !important; min-height: 0 !important; padding-bottom: calc(var(--padb) + var(--bar)); }
 main > :is(.hero, .section--hero) > .wrap { height: auto; }
 /* dos secciones seguidas sobre el mismo fondo no suman dos rellenos: la segunda arranca más cerca */
-main > :is(section, .section):not(.hero, .ground-inverse, .band) + :is(section, .section):not(.ground-inverse, .band) { padding-top: calc(var(--padt) * .4); }
+main > :is(section, .section):not(.hero, .ground-inverse, .ground-surface, .band) + :is(section, .section):not(.ground-inverse, .ground-surface, .band) { padding-top: calc(var(--padt) * .4); }
 footer.closing { padding-top: var(--padt); }
 
 /* legal pages (/terminos, /privacidad): long text with paragraphs, lists and numbered headings */
