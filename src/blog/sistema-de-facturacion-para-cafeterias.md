@@ -1,7 +1,7 @@
 ---
 titulo: "Sistema de facturación para cafeterías en Costa Rica: qué debe tener"
 descripcion: "Qué buscar en un sistema de caja para una cafetería en Costa Rica: mesas, comandas a cocina, SINPE Móvil, inventario y cierre de caja."
-tituloSeo: "Sistema de facturación para cafeterías en Costa Rica"
+tituloSeo: "Qué debe tener un sistema para cafeterías en Costa Rica"
 fecha: "2026-12-09"
 foto: "clientes/cafetos-local.webp"
 fotoAlt: "El local de Cafetos, cafetería y panadería y cliente de miPOS, visto desde la calle"

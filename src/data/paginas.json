@@ -158,6 +158,14 @@
       },
       {
         "@type": "Question",
+        "name": "¿Puedo seguir vendiendo si se va el internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La caja de miPOS sigue haciendo ventas de contado y las guarda en el equipo. Cuando vuelve la conexión, las envía a Hacienda con la fecha en que se hicieron. Mientras no haya internet no se puede vender a crédito, usar mesas o apartados, reimprimir ni cerrar la caja. La caja viene en Invoix y Brillio."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -399,6 +407,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Desde Invoix, con hasta 2 cajas. Brillio da cajas sin límite por sucursal, junto con el inventario, las mesas y las comandas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo seguir vendiendo si se va el internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La caja de miPOS sigue haciendo ventas de contado y las guarda en el equipo. Cuando vuelve la conexión, las envía a Hacienda con la fecha en que se hicieron. Mientras no haya internet no se puede vender a crédito, usar mesas o apartados, reimprimir ni cerrar la caja. La caja viene en Invoix y Brillio."
         }
       }
     ]

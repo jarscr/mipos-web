@@ -1,6 +1,6 @@
 // Títulos, descripciones y preguntas por página (antes App/Data/marketing.json del sitio PHP) y el JSON-LD.
 import paginas from './paginas.json';
-import { PLANES, COMPLEMENTOS, EMPRESA } from './sitio';
+import { PLANES, COMPLEMENTOS, EMPRESA, PLUGIN_WOO } from './sitio';
 
 const ORIGEN = 'https://www.mipos.co.cr';
 export type Pagina = { path: string; title: string; description: string; faqs: any[] };
@@ -37,7 +37,7 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
   if (p.faqs?.length) grafo.push({ '@type': 'FAQPage', mainEntity: p.faqs });
   if (['home', 'precios', 'shopify', 'woocommerce'].includes(clave)) {
     grafo.push({ '@type': 'SoftwareApplication', '@id': ORIGEN + '/#software', name: 'miPOS', applicationCategory: 'BusinessApplication',
-      operatingSystem: 'Web', url: ORIGEN + '/producto', publisher: { '@id': ORIGEN + '/#organization' },
+      operatingSystem: 'Web', url: ORIGEN + '/producto', sameAs: [PLUGIN_WOO], publisher: { '@id': ORIGEN + '/#organization' },
       description: 'Facturación electrónica, punto de venta e inventario para negocios de Costa Rica.',
       offers: [
         ...PLANES.map((pl) => ({ '@type': 'Offer', name: pl.nombre, price: String(pl.precio), priceCurrency: 'CRC', url: ORIGEN + '/precios',

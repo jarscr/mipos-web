@@ -50,3 +50,6 @@ export const colones = (n: number) => {
 // Muestra los marcadores [así] como una etiqueta visible (.marcador) para que no se publiquen por descuido.
 export const marcar = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\[([^\]]+)\]/g, '<span class="marcador">[$1]</span>');
+
+// Ficha oficial del plugin de WooCommerce.
+export const PLUGIN_WOO = 'https://wordpress.org/plugins/mipos-factura-electronica/';

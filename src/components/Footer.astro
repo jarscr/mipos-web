@@ -1,4 +1,5 @@
 ---
+import InsigniaPlugin from './InsigniaPlugin.astro';
 import { WA_DEMO, EMPRESA, marcar } from '../data/sitio';
 const anio = new Date().getFullYear();
 const columnas = [
@@ -34,6 +35,7 @@ const redes = [
             <span set:html={marcar(EMPRESA.razonSocial)} /><br>
             <span set:html={marcar(`${EMPRESA.provincia}, Costa Rica`)} />
           </address>
+          <InsigniaPlugin />
         </div>
         {columnas.map((c) => (
           <div class="span-2 footer__col"><h3>{c.titulo}</h3><ul>{c.links.map(([t, u]) => <li><a href={u}>{t}</a></li>)}</ul></div>
@@ -41,7 +43,7 @@ const redes = [
       </div>
       <div class="footer__legal">
         <span>&copy; {anio} miPOS &nbsp; <a href="/terminos">Términos</a> &nbsp; <a href="/privacidad">Privacidad</a></span>
-        <span>Shopify y WooCommerce son marcas de sus dueños.</span>
+        <span>Shopify, WooCommerce, WordPress, Cloudflare y Google son marcas de sus dueños.</span>
         <ul class="socials" aria-label="miPOS en redes sociales">
           {redes.map((r) => <li><a href={r.url} rel="me noopener" aria-label={`miPOS en ${r.nombre}`}><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d={r.d}/></svg></a></li>)}
         </ul>

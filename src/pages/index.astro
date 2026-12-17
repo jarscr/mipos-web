@@ -18,6 +18,12 @@ const audiencias = [
   { para: 'Tiendas y cafeterías', plan: plan('Brillio'), texto: 'Inventario con tallas y colores, mesas y comandas, compras por XML y 3 sucursales incluidas.',
     img: 'producto/mesas-escritorio.webp', alt: 'Las mesas de una cafetería en miPOS, por salón, terraza y barra' },
 ];
+const confianza = [
+  { icono: 'ui-landmark', titulo: 'En un centro de datos de Costa Rica', texto: 'miPOS y su base de datos están en <a class="enlinea" href="https://www.navegalo.com/">Navégalo</a>, en San José, un centro de datos con certificación Tier III.' },
+  { icono: 'cloudflare', titulo: 'Con la red de Cloudflare', texto: 'Este sitio y varias cuentas de clientes pasan por su red, que filtra ataques.' },
+  { icono: 'ui-clipboard-check', titulo: 'Con copia cada noche', texto: 'La base de datos se copia todas las noches a un servicio de Google, fuera del centro de datos.' },
+  { icono: 'ui-lock', titulo: 'Con ingreso protegido', texto: 'La conexión va cifrada y cada persona entra con su propio usuario y sus permisos.' },
+];
 const pasos = [
   'Escríbanos por WhatsApp y le mostramos miPOS por videollamada o en su local.',
   'Lo configuramos con Hacienda y cargamos sus productos, sin costo de instalación.',
@@ -134,6 +140,24 @@ const pasos = [
       <div class="span-5 start-8">
         <img class="foto-equipo" src={img('equipo/alfredo-oficina.webp')} alt="Alfredo, de JARS Costa Rica, trabajando en miPOS en su oficina" loading="lazy">
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="sus-datos" aria-labelledby="sus-datos-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="sus-datos-h">Dónde están sus datos</h2>
+      <p class="section-lead">Sus ventas y facturas se guardan en Costa Rica.</p>
+    </div>
+    <div class="grid confianza">
+      {confianza.map((c) => (
+        <div class="span-3 confianza__item">
+          <img src={`/kit/icons/marks/${c.icono}.svg`} alt="" width="32" height="32" loading="lazy">
+          <h3>{c.titulo}</h3>
+          <p set:html={c.texto} />
+        </div>
+      ))}
     </div>
   </div>
 </section>
