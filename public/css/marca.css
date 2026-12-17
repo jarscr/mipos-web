@@ -1,14 +1,17 @@
-/* Tokens de la marca miPOS (start.mjs brand con los colores del sistema de diseño); la tipografía es la de la marca. */
+/* Tokens de la marca miPOS (rediseño 2026-12): blanco cálido de fondo, el naranja de miPOS solo para los botones
+   y un verde montaña propio como segundo color (las franjas oscuras, los detalles), para no parecerse a Toast.
+   Títulos en Poppins 600 (redonda, con espacio normal entre letras; antes 800 y apretada) y texto en Inter. */
 :root {
-  --p-bg: #fff8ee; --p-surface: #ffe7c2; --p-ink: #141210; --p-muted: #5e554d;
+  --p-bg: #fdfbf7; --p-surface: #f3eee5; --p-ink: #1c1a17; --p-muted: #5d564d;
   --p-accent: #fc7a00; --p-accent-ink: #141210; --p-action: #fc7a00; --p-action-ink: #141210;
-  --p-inv-bg: #141210; --p-inv-surface: #211f1c; --p-inv-ink: #fff8ee; --p-inv-muted: #b3a898;
+  --p-inv-bg: #173a2e; --p-inv-surface: #1f4638; --p-inv-ink: #fbf8f2; --p-inv-muted: #b8c8bf;
   --p-inv-accent: #fc7a00; --p-inv-accent-ink: #141210; --p-inv-action: #fc7a00; --p-inv-action-ink: #141210;
+  --verde: #1f5140; --verde-claro: #e6efe9;
   --font-display: "Poppins", system-ui, sans-serif;
   --font-text: "Inter", system-ui, sans-serif;
   --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 700;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
+  --display-weight: 600;
+  --display-tracking: -0.015em;
+  --display-tracking-xl: -0.02em;
   --ly-scale: 0.97;
 }

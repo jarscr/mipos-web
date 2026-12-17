@@ -1,7 +1,9 @@
 ---
 titulo: "Factura electrónica 4.4 en Costa Rica: qué cambió y qué revisar en su negocio"
 descripcion: "Los cambios de la versión 4.4 de comprobantes electrónicos de Hacienda: SINPE Móvil, códigos de descuento, recibo electrónico de pago, factura de compra y combos."
-fecha: "2026-12-02"
+fecha: "2026-11-18"
+foto: "blog/factura-4-4.webp"
+fotoAlt: "Factura electrónica 4.4 en Costa Rica: qué cambió y qué revisar en su negocio. SINPE Móvil, descuentos con código, recibo electrónico de pago y factura de compra, junto al resumen de miPOS en una computadora."
 resumen: "Desde el 1 de septiembre de 2025 Hacienda solo acepta comprobantes 4.4. Estos son los cambios que más afectan a un comercio."
 faqs:
   - p: "¿Desde cuándo es obligatoria la factura electrónica 4.4?"

@@ -1,13 +1,15 @@
 ---
 titulo: "Sistema de facturación para cafeterías en Costa Rica: qué debe tener"
 descripcion: "Qué buscar en un sistema de facturación y caja para una cafetería en Costa Rica: mesas, comandas a cocina, SINPE Móvil, tiquete rápido, inventario y cierre de caja."
-fecha: "2026-12-02"
+fecha: "2026-12-09"
+foto: "clientes/cafetos-local.webp"
+fotoAlt: "El local de Cafetos, cafetería y panadería y cliente de miPOS, visto desde la calle"
 resumen: "Una cafetería vende rápido, en mesa y en mostrador. Esto es lo que su sistema debe resolver sin frenar la fila."
 faqs:
   - p: "¿miPOS sirve para cafeterías?"
     r: "Sí. Tiene mesas, comandas que se imprimen en la barra o la cocina, reservas y el cargo de servicio, además de la caja con tiquete o factura electrónica."
   - p: "¿Qué plan de miPOS necesita una cafetería?"
-    r: "El plan Brillio, por ₡19,950 al mes, que incluye punto de venta, inventario e impresión de tiquetes."
+    r: "El plan Brillio, por ₡19 950 al mes, que incluye punto de venta, inventario e impresión de tiquetes."
   - p: "¿Funciona en tablet?"
     r: "Sí. miPOS funciona en el navegador de la computadora, la tablet o el teléfono. Para imprimir tiquetes y comandas se instala un programa pequeño en la computadora de la caja."
 ---
@@ -48,4 +50,4 @@ Al cerrar, debe ver cuánto entró en efectivo, tarjeta y SINPE, por cajero. As�
 4. ¿Puedo pasar mis productos desde Excel?
 5. ¿Quién me da soporte y por qué medio?
 
-miPOS cubre esto en el plan [Brillio](/precios), por ₡19,950 al mes. [Vea cómo venden las cafeterías con miPOS](/soluciones) o pida una demostración con sus productos.
+miPOS cubre esto en el plan [Brillio](/precios), por ₡19 950 al mes. [Vea cómo venden las cafeterías con miPOS](/soluciones) o pida una demostración con sus productos.

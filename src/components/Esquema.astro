@@ -1,0 +1,15 @@
+---
+// Esquema fijo y simple (sin líneas animadas): columnas de izquierda a derecha unidas por una flecha.
+// Reemplaza los diagramas animados de la portada (Shopify) y de /precios (Flexo API).
+interface Columna { titulo: string; items: string[] }
+interface Props { columnas: Columna[]; etiqueta: string }
+const { columnas, etiqueta } = Astro.props;
+---
+<ol class="esquema" aria-label={etiqueta}>
+  {columnas.map((c, i) => (
+    <li class={`esquema__col${i === Math.floor(columnas.length / 2) ? ' esquema__col--centro' : ''}`}>
+      <p class="esquema__titulo">{c.titulo}</p>
+      <ul>{c.items.map((t) => <li>{t}</li>)}</ul>
+    </li>
+  ))}
+</ol>

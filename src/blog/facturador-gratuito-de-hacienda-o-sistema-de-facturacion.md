@@ -2,6 +2,8 @@
 titulo: "Facturador gratuito de Hacienda o un sistema de facturación: qué le conviene"
 descripcion: "Diferencias entre el facturador gratuito de Hacienda y un sistema como miPOS: correos al cliente, respaldo de comprobantes, compras, inventario y reportes."
 fecha: "2026-12-02"
+foto: "producto/inicio-hero.webp"
+fotoAlt: "El resumen de ventas de miPOS, con las ventas del día y los comprobantes aceptados por Hacienda"
 resumen: "El facturador de Hacienda sirve para emitir de vez en cuando. Cuando vende todos los días, lo que le falta empieza a costarle tiempo."
 faqs:
   - p: "¿El facturador gratuito de Hacienda envía la factura al correo del cliente?"
@@ -9,7 +11,7 @@ faqs:
   - p: "¿Cuánto tiempo guarda los comprobantes el facturador de Hacienda?"
     r: "Los documentos quedan disponibles por un tiempo limitado, cerca de tres meses. Después debe tenerlos respaldados usted. En miPOS quedan guardados con su XML y la respuesta de Hacienda."
   - p: "¿Cuánto cuesta pasar del facturador gratuito a miPOS?"
-    r: "El plan Facto cuesta ₡3,950 al mes, IVA incluido, con documentos sin límite. Si además vende en mostrador, Invoix suma la caja por ₡9,950 al mes, y Brillio agrega el inventario por ₡19,950 al mes."
+    r: "El plan Facto cuesta ₡3 950 al mes, IVA incluido, con documentos sin límite. Si además vende en mostrador, Invoix suma la caja por ₡9 950 al mes, y Brillio agrega el inventario por ₡19 950 al mes."
 ---
 
 El facturador gratuito del Ministerio de Hacienda cumple su función: emite comprobantes electrónicos válidos sin pagar nada. Si factura dos o tres veces al mes, puede ser suficiente.
@@ -28,7 +30,7 @@ El problema aparece cuando el negocio crece. Lo que el facturador no hace, lo te
 
 | | Facturador de Hacienda | miPOS |
 |---|---|---|
-| Costo | Gratis | Desde ₡3,950 al mes |
+| Costo | Gratis | Desde ₡3 950 al mes |
 | Envío al correo del cliente | No | Sí, al quedar aceptado |
 | Respaldo de comprobantes | Cerca de 3 meses | Guardados con XML y respuesta |
 | Facturas de proveedores | Aparte | Buzón que las recibe solas |

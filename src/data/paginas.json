@@ -1,8 +1,8 @@
 {
   "home": {
     "path": "/",
-    "title": "Facturación electrónica y caja en Costa Rica | miPOS",
-    "description": "Punto de venta, factura electrónica 4.4 e inventario para comercios de Costa Rica, desde ₡3,950 al mes. Pida una demostración por WhatsApp.",
+    "title": "miPOS | Factura electrónica y caja en Costa Rica desde ₡3 950",
+    "description": "Facturas y tiquetes 4.4 para profesionales y comercios de Costa Rica. Caja, inventario y cierre del día. IVA incluido, instalación sin costo.",
     "template": "marketing/home.html",
     "faqs": [
       {
@@ -42,7 +42,7 @@
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Con el complemento de Shopify o WooCommerce, por ₡2,950 al mes, cada pedido pagado se emite como tiquete o factura electrónica."
+          "text": "Sí. Con el complemento de Shopify o WooCommerce, por ₡2 950 al mes, cada pedido pagado se emite como tiquete o factura electrónica."
         }
       }
     ]
@@ -58,7 +58,7 @@
         "name": "¿Cuánto cuestan las integraciones?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce cuestan ₡2,950 al mes cada una, CRLoyalty ₡24,950 al mes y Flexo API ₡2.95 por documento."
+          "text": "Shopify y WooCommerce cuestan ₡2 950 al mes cada una, CRLoyalty ₡24 950 al mes y Flexo API ₡2,95 por documento."
         }
       },
       {
@@ -97,7 +97,7 @@
         "name": "¿Sirve si solo facturo servicios?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. El plan Facto, desde ₡3,950 al mes, emite facturas sin límite y lleva las cuentas por cobrar."
+          "text": "Sí. El plan Facto, desde ₡3 950 al mes, emite facturas sin límite y lleva las cuentas por cobrar."
         }
       },
       {
@@ -129,7 +129,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39,500, ₡99,500 y ₡199,500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2.95 por documento."
+          "text": "Facto cuesta ₡3 950 al mes, Invoix ₡9 950 y Brillio ₡19 950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39 500, ₡99 500 y ₡199 500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2,95 por documento."
         }
       },
       {
@@ -145,7 +145,7 @@
         "name": "¿Qué plan trae punto de venta e inventario?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La caja (POS) viene desde Invoix, por ₡9,950 al mes: una sucursal, hasta 2 cajas y 3 usuarios. Brillio, por ₡19,950 al mes, suma el inventario con tallas y colores, las compras por XML, las mesas y comandas y 3 sucursales."
+          "text": "La caja (POS) viene desde Invoix, por ₡9 950 al mes: una sucursal, hasta 2 cajas y 3 usuarios. Brillio, por ₡19 950 al mes, suma el inventario con tallas y colores, las compras por XML, las mesas y comandas y 3 sucursales."
         }
       },
       {
@@ -153,7 +153,7 @@
         "name": "¿Cuánto cuesta si tengo varios locales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19,950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9,950 al mes (₡99,500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39,850 al mes. Todo con IVA incluido."
+          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19 950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9 950 al mes (₡99 500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39 850 al mes. Todo con IVA incluido."
         }
       },
       {
@@ -161,7 +161,7 @@
         "name": "¿Puedo facturar los pedidos de mi tienda en línea?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Con el complemento de Shopify o de WooCommerce, por ₡2,950 al mes cada uno, los pedidos pagados se emiten como tiquete o factura electrónica."
+          "text": "Sí. Con el complemento de Shopify o de WooCommerce, por ₡2 950 al mes cada uno, los pedidos pagados se emiten como tiquete o factura electrónica."
         }
       },
       {
@@ -169,7 +169,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.95 por documento."
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2,95 por documento."
         }
       },
       {
@@ -193,14 +193,14 @@
   "privacidad": {
     "path": "/privacidad",
     "title": "Política de privacidad de miPOS",
-    "description": "Qué información recibe miPOS, un producto de JARS Costa Rica, para qué la usa y cómo ejercer sus derechos, incluido el plugin de WooCommerce.",
+    "description": "Qué información recibe miPOS, para qué la usa y cómo ejercer sus derechos, incluido el plugin de WooCommerce.",
     "template": "marketing/privacidad.html",
     "faqs": []
   },
   "terminos": {
     "path": "/terminos",
     "title": "Términos y condiciones de miPOS",
-    "description": "Condiciones de contratación y uso de miPOS, su facturación electrónica, sus plugins e integraciones, servicios de JARS Costa Rica.",
+    "description": "Condiciones de contratación y uso de miPOS, su facturación electrónica, sus plugins e integraciones, servicios de 3-102-955154 Sociedad de Responsabilidad Limitada.",
     "template": "marketing/terminos.html",
     "faqs": []
   },
@@ -245,8 +245,8 @@
   },
   "precios": {
     "path": "/precios",
-    "title": "Precios de miPOS: planes desde ₡3,950 al mes",
-    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2.95 por documento.",
+    "title": "Precios de miPOS: planes desde ₡3 950 al mes",
+    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2,95 por documento.",
     "template": "marketing/precios.html",
     "faqs": [
       {
@@ -254,7 +254,7 @@
         "name": "¿Cuánto cuesta miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Facto cuesta ₡3,950 al mes, Invoix ₡9,950 y Brillio ₡19,950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39,500, ₡99,500 y ₡199,500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2.95 por documento."
+          "text": "Facto cuesta ₡3 950 al mes, Invoix ₡9 950 y Brillio ₡19 950, con IVA incluido. Si paga el año, son 12 meses por el precio de 10: ₡39 500, ₡99 500 y ₡199 500. La instalación y la carga de productos van incluidas. Flexo API cuesta ₡2,95 por documento."
         }
       },
       {
@@ -270,7 +270,7 @@
         "name": "¿Cuánto cuesta si tengo varios locales?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19,950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9,950 al mes (₡99,500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39,850 al mes. Todo con IVA incluido."
+          "text": "Brillio incluye 3 sucursales (la principal y 2 más) en los ₡19 950 al mes. Desde la cuarta, cada sucursal adicional cuesta ₡9 950 al mes (₡99 500 al año). Por ejemplo, un comercio con 5 sucursales paga ₡39 850 al mes. Todo con IVA incluido."
         }
       },
       {
@@ -278,7 +278,7 @@
         "name": "¿Qué complementos puedo agregar?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Shopify y WooCommerce por ₡2,950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por ₡24,950 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
+          "text": "Shopify y WooCommerce por ₡2 950 al mes cada uno, para facturar los pedidos de su tienda en línea, y CRLoyalty por ₡24 950 al mes, para puntos de lealtad en la caja. Se suman a cualquier plan."
         }
       },
       {
@@ -286,7 +286,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2.95 por documento. El alcance se confirma según los endpoints y permisos disponibles."
+          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2,95 por documento. El alcance se confirma según los endpoints y permisos disponibles."
         }
       }
     ]
@@ -462,7 +462,7 @@
   "shopify": {
     "path": "/shopify",
     "title": "miPOS para Shopify: facture sus pedidos en línea automáticamente",
-    "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡2,950 al mes.",
+    "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡2 950 al mes.",
     "template": "marketing/shopify.html",
     "faqs": [
       {
@@ -470,7 +470,7 @@
         "name": "¿Qué necesito para usar Shopify con miPOS?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Un plan de miPOS, el complemento Shopify (₡2,950 al mes) y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
+          "text": "Un plan de miPOS, el complemento Shopify (₡2 950 al mes) y una app personalizada en su tienda con permiso para leer pedidos, clientes, ubicaciones y productos. Le ayudamos a crearla."
         }
       },
       {

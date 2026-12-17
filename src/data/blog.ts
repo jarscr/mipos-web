@@ -3,6 +3,7 @@
 export type Faq = { p: string; r: string };
 export type Articulo = {
   slug: string; titulo: string; descripcion: string; fecha: string; resumen: string; faqs: Faq[];
+  foto?: string; fotoAlt?: string; // foto real del artículo (ruta en cdn/img); sin ella queda el marcador
   Content: any; texto: string;
 };
 
@@ -21,6 +22,9 @@ export const ARTICULOS: Articulo[] = Object.entries(modulos)
   }))
   .filter((a) => !(a as any).borrador) // `borrador: true` en el frontmatter lo deja sin publicar
   .sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+
+// Autor de todos los artículos por ahora (su foto: marcador en cada artículo).
+export const AUTOR = 'Alfredo';
 
 export const fechaLarga = (iso: string) =>
   new Date(iso + 'T12:00:00').toLocaleDateString('es-CR', { day: 'numeric', month: 'long', year: 'numeric' });

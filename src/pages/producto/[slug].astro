@@ -30,7 +30,7 @@ const { p } = Astro.props;
 <section class="section" id="vista" aria-labelledby="vista-h">
   <div class="wrap">
     <div class="grid">
-      <h2 class="span-5" id="vista-h">{p.vista.h2} <span class="muted">{p.vista.gris}</span></h2>
+      <h2 class="span-5" id="vista-h">{p.vista.h2.replace(/\.$/, '')}</h2>
       <p class="span-6 start-7 muted-lead">{p.vista.texto}</p>
     </div>
     <div class="app-shot fill" role="img" aria-label={p.vista.alt}>
@@ -40,11 +40,11 @@ const { p } = Astro.props;
   </div>
 </section>
 
-<Funciones titulo={`${p.nombre} en miPOS.`} gris="Lo que hace por usted." funciones={p.funciones} />
+<Funciones titulo={`Funciones de ${p.nombre.toLowerCase()}`} lead="Lo que hace por usted cada día." funciones={p.funciones} />
 
 <section class="section" id="producto" aria-labelledby="producto-h">
   <div class="wrap">
-    <div class="section-head"><h2 id="producto-h">Un solo sistema. <span class="muted">Cada parte usa los mismos productos y clientes.</span></h2></div>
+    <div class="section-head"><h2 id="producto-h">Un solo sistema</h2><p class="section-lead">Cada parte usa los mismos productos y clientes.</p></div>
     <OtrosProductos actual={p.slug} titulo="Las otras partes del producto" />
   </div>
 </section>

@@ -2,6 +2,7 @@
 // Los tres planes (precios de src/data/sitio.ts). Va dentro de una sección; la sección pone su título.
 // Mensual / Anual con las pestañas del kit (system.js): cada pestaña muestra sus precios por aria-controls.
 import { PLANES, BENEFICIO, colones, waPlan } from '../data/sitio';
+const pagoAnual = PLANES.map((p) => `${p.nombre} ${colones(p.anual)}`);
 const id = (periodo: 'm' | 'a', pl: { nombre: string }) => `precio-${periodo}-${pl.nombre.toLowerCase()}`;
 const mensual = PLANES.flatMap((pl) => [id('m', pl), ...(pl.sucursalAdicional ? [id('m', pl) + '-suc'] : [])]).join(' ');
 const anual = PLANES.flatMap((pl) => [id('a', pl), ...(pl.sucursalAdicional ? [id('a', pl) + '-suc'] : [])]).join(' ');
@@ -16,7 +17,6 @@ const anual = PLANES.flatMap((pl) => [id('a', pl), ...(pl.sucursalAdicional ? [i
 <div class="grid plans">
   {PLANES.map((pl) => (
     <article class={`card card--plan span-4${pl.destacado ? ' is-featured' : ''}`}>
-      <img class="plan__icon" data-icon={pl.icono.replace('ui-', 'ui:')} src={`/kit/icons/marks/${pl.icono}.svg`} alt="" width="32" height="32">
       <h3>{pl.nombre} <span class="muted">· {pl.corto}</span>{pl.destacado && <span class="badge">{pl.destacado}</span>}</h3>
       <p class="muted">{pl.para}</p>
       <div class="plan__precio">
@@ -39,3 +39,4 @@ const anual = PLANES.flatMap((pl) => [id('a', pl), ...(pl.sucursalAdicional ? [i
     </article>
   ))}
 </div>
+<p class="precios__nota">Todos los precios incluyen IVA. La instalación y la carga de productos van incluidas. Pagando el año: {pagoAnual[0]}, {pagoAnual[1]} y {pagoAnual[2]}.</p>

@@ -1,4 +1,14 @@
 {
+ "blog/factura-4-4.webp": {
+  "w": 1672,
+  "h": 941,
+  "m": true
+ },
+ "blog/tiquete-o-factura.webp": {
+  "w": 1092,
+  "h": 1440,
+  "m": true
+ },
  "brand/mipos-icono-2026.png": {
   "w": 64,
   "h": 64,
@@ -23,6 +33,26 @@
   "w": 1200,
   "h": 630,
   "m": false
+ },
+ "clientes/cafetos-local.webp": {
+  "w": 1600,
+  "h": 900,
+  "m": true
+ },
+ "clientes/dagy-local.webp": {
+  "w": 1000,
+  "h": 1055,
+  "m": true
+ },
+ "clientes/oro-y-mar-local.webp": {
+  "w": 1000,
+  "h": 1372,
+  "m": true
+ },
+ "equipo/alfredo-oficina.webp": {
+  "w": 1448,
+  "h": 1086,
+  "m": true
  },
  "producto/caja-escritorio.webp": {
   "w": 1440,

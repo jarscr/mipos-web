@@ -1,15 +1,15 @@
 /* miPOS sitio 2026-11: lo que va dentro de los visuales (capturas reales de v5) y la marca; el resto es el kit. */
 .nav__logo img.brand-logo { height: 30px; width: auto; }
 .closing .nav__logo img.brand-logo { height: 40px; }
-h1 { font-weight: 800; }
+h1 { font-weight: var(--display-weight); }
 
 /* Ventana con una captura de v5: barra propia y la imagen a su ancho */
 .shot { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 24px 48px -24px rgba(20, 18, 16, .35); border: 1px solid rgba(20, 18, 16, .08); }
-.shot__bar, .app-shot .shot__bar { display: flex; align-items: center; gap: 12px; height: 36px; padding: 0 14px; background: #f3eee6; border-bottom: 1px solid rgba(20, 18, 16, .08); font: 500 13px/1 var(--font-text); color: #5e554d; }
+.shot__bar, .app-shot .shot__bar { display: flex; align-items: center; gap: 12px; height: 36px; padding: 0 14px; background: var(--p-surface); border-bottom: 1px solid rgba(20, 18, 16, .08); font: 500 13px/1 var(--font-text); color: #5e554d; }
 .shot__dots { display: inline-flex; gap: 6px; }
 .shot__dots i { width: 10px; height: 10px; border-radius: 50%; background: #d9cfc1; }
 .shot__img { display: block; width: 100%; height: auto; }
-.hero__art { background: #ffe7c2; }
+.hero__art { background: none; }
 
 /* La tarjeta pequeña del hero: el tiquete aceptado */
 .note { width: 300px; left: var(--s-6); bottom: var(--s-6); background: #fff; color: #141210; border-radius: 12px; padding: 14px 16px; font: 400 14px/1.45 var(--font-text); box-shadow: 0 18px 40px -18px rgba(20, 18, 16, .45); }
@@ -27,9 +27,9 @@ h1 { font-weight: 800; }
 
 /* Tarjetas con captura: el panel muestra la parte de arriba de la pantalla */
 #funciones .panel { --p-h: 300px; }
-.panel--shot { overflow: hidden; background: #f3eee6; }
+.panel--shot { overflow: hidden; background: var(--p-surface); }
 .panel--shot .shot-img { object-fit: cover; object-position: top left; }
-.panel--phone { display: flex; justify-content: center; align-items: flex-start; padding-top: var(--s-6); background: #ffe7c2; }
+.panel--phone { display: flex; justify-content: center; align-items: flex-start; padding-top: var(--s-6); background: var(--p-surface); }
 .shot-phone { width: 220px; height: auto; border-radius: 22px 22px 0 0; box-shadow: 0 18px 40px -18px rgba(20, 18, 16, .45); }
 .menu-card .panel { --p-h: 200px; overflow: hidden; }
 .menu-card .shot-img { object-fit: cover; object-position: top left; }
@@ -46,7 +46,7 @@ h1 { font-weight: 800; }
 
 .footer__lede { font: 400 var(--t-body)/1.6 var(--font-text); letter-spacing: 0; }
 
-/* Poppins 800 es ancha: el h1 del hero baja para quedar en tres líneas como máximo */
+/* El h1 del hero en tres líneas como máximo */
 .hero--collage h1 { font-size: clamp(32px, 3.6vw, 52px); }
 @media (min-width: 640px) and (max-width: 1023px) { .hero--collage h1 { font-size: 44px; } }
 /* La franja oscura: el diagrama ocupa su lugar en la pantalla */
@@ -62,7 +62,7 @@ h1 { font-weight: 800; }
 @media (min-width: 640px) and (max-width: 1023px) { .panel--diagram { height: 560px; } }
 @media (min-width: 800px) and (max-width: 1023px) and (min-height: 1100px) { .panel--diagram { height: 680px; } }
 @media (max-width: 639px) { :is(#precios, #planes) .card--plan { padding: var(--s-5); gap: var(--s-3); } }
-/* Foco: el mango sobre crema queda en 2.5:1; el anillo va en carbón (17:1), igual de grueso */
+/* Foco: el naranja sobre blanco queda bajo; el anillo va en tinta, igual de grueso */
 :focus-visible { outline: 2px solid var(--p-ink); outline-offset: 2px; }
 .ground-inverse :focus-visible, .closing :focus-visible { outline-color: var(--p-inv-ink); }
 .muted-lead { color: var(--p-ink); }
@@ -77,7 +77,7 @@ h1 { font-weight: 800; }
 .addon { gap: var(--s-3); }
 .addon__icon { width: 48px; height: 48px; }
 /* Hero centrado: la ventana con la captura */
-.hero--centred .hero__window { background: #ffe7c2; border-radius: var(--r-lg); overflow: hidden; }
+.hero--centred .hero__window { background: none; border-radius: var(--r-lg); overflow: hidden; }
 .hero--centred .hero__lead { color: var(--p-ink); }
 
 /* Ventanas anchas pero bajas (una laptop con la ventana a media altura): las secciones crecen con su
@@ -136,10 +136,10 @@ h1 { font-weight: 800; }
 
 /* Ritmo por contenido (guías de Apple: el espacio agrupa y separa, nunca queda vacío). Cada sección mide su
    contenido más un mismo relleno arriba y abajo; reemplaza la regla del kit de "una sección por pantalla",
-   que en teléfonos y pantallas anchas dejaba huecos grandes. Escala de 8 px: 120 / 96 / 72. */
-:root { --padt: 120px; --padb: 120px; }
-@media (max-width: 1023px) { :root { --padt: 96px; --padb: 96px; } }
-@media (max-width: 639px) { :root { --padt: 72px; --padb: 72px; } }
+   que en teléfonos y pantallas anchas dejaba huecos grandes. Escala de 8 px; 2026-12-15 el cliente la pidió más junta: 80-72 / 64-56 / 48. */
+:root { --padt: 80px; --padb: 72px; }
+@media (max-width: 1023px) { :root { --padt: 64px; --padb: 56px; } }
+@media (max-width: 639px) { :root { --padt: 48px; --padb: 48px; } }
 main > :is(section, .section):not(.hero, .section--hero), footer.closing { height: auto !important; min-height: 0 !important; }
 main > :is(section, .section) > :is(.wrap, .container), footer.closing > .wrap { height: auto !important; }
 main > :is(section, .section).g2 > :is(.wrap, .container), main > :is(section, .section).g2m > :is(.wrap, .container) { grid-template-rows: auto auto !important; row-gap: var(--s-8) !important; }
@@ -150,7 +150,7 @@ main > :is(section, .section) > .wrap > .fill, .group > .fill { flex: none; }
 main > :is(.hero, .section--hero) { height: auto !important; min-height: 0 !important; padding-bottom: calc(var(--padb) + var(--bar)); }
 main > :is(.hero, .section--hero) > .wrap { height: auto; }
 /* dos secciones seguidas sobre el mismo fondo no suman dos rellenos: la segunda arranca más cerca */
-main > :is(section, .section):not(.hero, .ground-inverse, .band) + :is(section, .section):not(.ground-inverse, .band) { padding-top: calc(var(--padt) * .67); }
+main > :is(section, .section):not(.hero, .ground-inverse, .band) + :is(section, .section):not(.ground-inverse, .band) { padding-top: calc(var(--padt) * .4); }
 footer.closing { padding-top: var(--padt); }
 
 /* legal pages (/terminos, /privacidad): long text with paragraphs, lists and numbered headings */
@@ -197,3 +197,128 @@ h1, h2, h3, h4 { hyphens: manual; -webkit-hyphens: manual; }
 .card--plan h3 > .muted { font-weight: 400; }
 .card--plan [hidden] { display: none !important; }
 @media (max-width: 639px) { .plans__bar { flex-direction: column; align-items: flex-start; } }
+
+/* ===================== Rediseño 2026-12 =====================
+   Empresa costarricense seria: títulos en Poppins 600 de una sola frase con un párrafo debajo, blanco cálido,
+   el naranja solo en los botones y el verde montaña como segundo color. Sin entrada por palabras, sin mallas
+   ni degradados borrosos detrás de las capturas, sin diagramas animados. */
+h1, h2, h3, .t-stat { font-optical-sizing: auto; }
+h2 { letter-spacing: -0.01em; }
+.hero--collage h1 { font-size: clamp(34px, 3.8vw, 54px); line-height: 1.08; }
+.hero--centred h1 { font-size: clamp(34px, 3.8vw, 54px); }
+
+/* Entrada pequeña del hero: el bloque de texto sube 12 px con un fundido (nunca palabra por palabra, nada se corta),
+   la captura se asienta un poco después y la tarjeta del tiquete marca sus pasos (layout.js, data-ly-steps). */
+@media (prefers-reduced-motion: no-preference) {
+  main > .hero :is(.hero__text, .hero__c) { animation: mp-subir .55s cubic-bezier(.2, .7, .2, 1) both; }
+  main > .hero :is(.hero__art, .hero__window) { animation: mp-asentar .7s cubic-bezier(.2, .7, .2, 1) .12s both; }
+}
+@keyframes mp-subir { from { opacity: 0; translate: 0 12px; } to { opacity: 1; translate: 0 0; } }
+@keyframes mp-asentar { from { opacity: 0; scale: .985; } to { opacity: 1; scale: 1; } }
+
+/* Paneles planos: sin la malla de degradados ni la viñeta borrosa del kit (dejan lugar a fotos reales) */
+.panel:not([data-fx], .panel--device),
+:root:has(meta[name="site-kind"]) .panel:not([data-fx], .panel--device) { background: var(--p-surface); background-image: none; }
+.panel::before { display: none; }
+.shot, .app-shot { box-shadow: 0 1px 2px rgba(28, 26, 23, .06), 0 12px 28px -18px rgba(28, 26, 23, .28); }
+
+/* Título de una frase y su párrafo */
+.section-head .section-lead, .section-lead { margin: var(--s-3) 0 0; max-width: 60ch; font-size: var(--t-lead); line-height: 1.5; color: var(--p-muted); }
+.ground-inverse .section-lead { color: var(--p-inv-muted); }
+
+/* Marcadores de material pendiente: visibles a propósito, para no publicarlos por descuido */
+.marcador { display: inline; padding: 1px 6px; border: 1.5px dashed #b4552a; border-radius: 6px; background: #fff3e6; color: #7a3410;
+  font: 500 .85em/1.5 var(--font-mono); letter-spacing: 0; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.marcador--foto { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; aspect-ratio: 4 / 3;
+  padding: var(--s-5); border-radius: var(--r-lg, 16px); font-size: 14px; }
+.marcador--retrato { aspect-ratio: 1; max-width: 120px; border-radius: 999px; font-size: 12px; padding: var(--s-3); }
+.marcador--alta { aspect-ratio: 4 / 5; }
+.foto-equipo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r-md, 12px); }
+
+/* Portada: a quién sirve cada plan */
+.audiencias { row-gap: var(--s-5); }
+.audiencia { display: flex; flex-direction: column; gap: var(--s-2); }
+.audiencia__para { margin: 0; font: 600 13px/1.3 var(--font-text); letter-spacing: .04em; text-transform: uppercase; color: var(--verde); }
+.audiencia h3 { margin: var(--s-2) 0 0; font: var(--display-weight) var(--t-h3)/1.15 var(--font-display); }
+.audiencia__precio { margin: 0 0 var(--s-2); font-weight: 600; color: var(--p-ink); }
+.audiencia .link { margin-top: auto; }
+.audiencia .panel { --p-h: 220px; height: var(--p-h); }
+.audiencia .shot-img { object-fit: cover; object-position: top left; }
+
+/* Cómo se empieza: tres pasos */
+.pasos--tres { grid-template-columns: repeat(3, 1fr); margin-top: var(--s-6); }
+.pasos--claro li { background: #fff; border-color: rgba(28, 26, 23, .1); }
+.pasos--claro li::before { color: var(--verde); font: var(--display-weight) 32px/1 var(--font-display); content: counter(paso); }
+.pasos--claro li p { font-size: var(--t-lead); line-height: 1.45; color: var(--p-ink); }
+@media (max-width: 1023px) { .pasos--tres { grid-template-columns: 1fr; } }
+
+/* Testimonios (marcadores hasta tener los reales) */
+.testimonios { row-gap: var(--s-5); }
+.testimonio { display: flex; flex-direction: column; gap: var(--s-4); margin: 0; }
+.testimonio blockquote { margin: 0; font: var(--display-weight) var(--t-h3)/1.3 var(--font-display); }
+.testimonio blockquote p { margin: 0; }
+.testimonio figcaption { font-size: var(--t-small); color: var(--p-muted); }
+.testimonio figcaption strong { color: var(--p-ink); font-weight: 600; }
+.testimonio__foto { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 20%; border-radius: var(--r-md, 12px); }
+.testimonio blockquote.testimonio__cita { font: 400 16px/1.55 var(--font-text); color: var(--p-ink); }
+.testimonio__antes { display: inline-block; margin-top: var(--s-2); }
+
+/* Esquema fijo (reemplaza los diagramas animados) */
+.esquema { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; gap: 0; }
+.esquema > li { display: flex; flex-direction: column; gap: var(--s-3); padding: var(--s-5); border: 1px solid rgba(251, 248, 242, .18); border-radius: var(--r-lg, 16px); }
+.esquema > li { position: relative; }
+.esquema > li:not(:last-child) { margin-right: 36px; }
+.esquema > li:not(:last-child)::after { content: "→"; position: absolute; right: -28px; top: 50%; translate: 0 -50%; font: 400 22px/1 var(--font-text); opacity: .7; }
+.esquema__col--centro { background: var(--p-inv-surface); border-color: transparent; justify-content: center; }
+.esquema__col--centro .esquema__titulo { font: var(--display-weight) var(--t-h3)/1.1 var(--font-display); }
+.esquema__titulo { margin: 0; font: 600 13px/1.3 var(--font-text); letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+.esquema ul { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-2); }
+.esquema ul li { font-size: 15px; line-height: 1.4; }
+:not(.ground-inverse) > .wrap .esquema > li { border-color: rgba(28, 26, 23, .12); }
+@media (max-width: 1279px) {
+  .esquema { grid-template-columns: 1fr; }
+  .esquema > li:not(:last-child) { margin: 0 0 36px; }
+  .esquema > li:not(:last-child)::after { content: "↓"; right: auto; left: 50%; top: auto; bottom: -30px; translate: -50% 0; }
+}
+
+/* Precios: la nota bajo la tabla */
+.precios__nota { margin: var(--s-6) 0 0; max-width: 70ch; color: var(--p-ink); }
+.addons-line { margin-top: var(--s-3); }
+.card--plan.is-featured { border-color: var(--verde); }
+.card--plan .badge { background: var(--verde-claro); color: var(--verde); }
+
+/* La franja de novedades (antes, la píldora sobre el título de /precios) */
+.franja { background: var(--verde-claro); color: var(--verde); font-size: var(--t-small); }
+.franja p { margin: 0; padding: 10px 0; text-align: center; }
+.franja .link { color: inherit; font-weight: 600; min-height: 0; }
+
+/* Franjas oscuras en verde montaña */
+.ground-inverse .link { color: var(--p-inv-ink); }
+
+/* Contacto: datos de la empresa */
+.datos { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s-5) var(--s-6); margin: var(--s-6) 0 0; }
+.datos dt { font: 600 13px/1.3 var(--font-text); letter-spacing: .04em; text-transform: uppercase; color: var(--verde); margin-bottom: var(--s-1); }
+.datos dd { margin: 0; font-size: var(--t-lead); }
+@media (max-width: 1023px) { .datos { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 639px) { .datos { grid-template-columns: 1fr; } }
+.footer__empresa { font-style: normal; font-size: var(--t-small); line-height: 1.7; opacity: .9; }
+.footer__empresa a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.footer__empresa .marcador { font-size: 12px; }
+.footer__lede { font: 400 var(--t-body)/1.6 var(--font-text); letter-spacing: 0; max-width: 40ch; }
+
+/* Soluciones: bares y restaurantes */
+.bares__plan { margin: 0; font-weight: 600; }
+
+/* Blog: autor, foto y fecha por revisar */
+.articulo__foto { margin: var(--s-4) 0 var(--s-6); aspect-ratio: 16 / 9; }
+.articulo__img { display: block; width: 100%; height: auto; object-fit: cover; object-position: top; border-radius: var(--r-md, 12px); aspect-ratio: auto; }
+.audiencia h3 { margin-top: var(--s-1); }
+.audiencia .link { align-self: flex-start; }
+.esquema__col--centro .esquema__titulo { text-transform: none; letter-spacing: -0.01em; opacity: 1; }
+.testimonio blockquote .marcador { font-size: 15px; }
+main > .hero { padding-bottom: var(--padb); }
+/* La franja va bajo el encabezado fijo; el hero que la sigue no repite ese espacio */
+main > .franja { margin-top: var(--nav); }
+main > .franja + .hero { padding-top: var(--s-8, 64px); }
+/* "2 meses gratis": el naranja sobre blanco no se lee (2.6:1); va en verde (contraste AA) */
+.tab__nota { color: var(--verde); }

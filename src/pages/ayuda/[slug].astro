@@ -27,7 +27,7 @@ const WA_SOPORTE = waTexto(`Hola, necesito ayuda con miPOS: ${g.titulo}.`);
 
 <section class="section" id="pasos" style="--hm: 2" aria-labelledby="pasos-h">
   <div class="wrap">
-    <div class="section-head"><h2 id="pasos-h">Los pasos. <span class="muted">En el orden en que se hacen.</span></h2></div>
+    <div class="section-head"><h2 id="pasos-h">Los pasos</h2><p class="section-lead">En el orden en que se hacen.</p></div>
     <ol class="pasos pasos--claro">
       {g.pasos.map((p) => <li><h3>{p.titulo}</h3><p>{p.texto}</p></li>)}
     </ol>

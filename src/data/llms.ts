@@ -15,7 +15,7 @@ const precio = (c: { precio: number; moneda: string }) => (c.moneda === 'USD' ? 
 
 const RESUMEN = `# miPOS
 
-> miPOS es un sistema de facturación electrónica, punto de venta (caja) e inventario para comercios de Costa Rica. Emite tiquetes, facturas, notas de crédito y de débito, facturas de compra y de exportación en la versión 4.4 de Hacienda. Funciona en el navegador (computadora, tablet o teléfono). Planes desde ${colones(PLANES[0].precio)} al mes. Lo desarrolla y da soporte JARS Costa Rica.
+> miPOS es un sistema de facturación electrónica, punto de venta (caja) e inventario para comercios de Costa Rica. Emite tiquetes, facturas, notas de crédito y de débito, facturas de compra y de exportación en la versión 4.4 de Hacienda. Funciona en el navegador (computadora, tablet o teléfono). Planes desde ${colones(PLANES[0].precio)} al mes. Es un producto de JARS Costa Rica; lo opera 3-102-955154 Sociedad de Responsabilidad Limitada.
 
 Datos clave:
 
@@ -30,7 +30,7 @@ Datos clave:
 ${PLANES.map((p) => `- **${p.nombre}** · ${p.corto} (${p.para.toLowerCase()}): ${colones(p.precio)} al mes o ${colones(p.anual)} al año, IVA incluido. ${p.limites}. Incluye: ${p.incluye.join(', ')}.${p.sucursalAdicional ? ` Sucursal adicional desde la cuarta: ${colones(p.sucursalAdicional)} al mes cada una.` : ''}`).join('\n')}
 - ${BENEFICIO} en todos los planes. Pago anual: 12 meses por el precio de 10.
 - Complementos mensuales, adicionales al plan: ${COMPLEMENTOS.map((c) => `${c.nombre} ${precio(c)}`).join(', ')}.
-- Flexo API (para conectar un sistema propio): ₡2.95 por documento.
+- Flexo API (para conectar un sistema propio): ₡2,95 por documento.
 - Detalle y condiciones: ${url('precios')}
 `;
 
