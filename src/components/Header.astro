@@ -28,7 +28,7 @@ const tarjetas = [
         </div>
       </div>
       <div class="nav__item"><a class="nav__link" href="/soluciones" {...marca('/soluciones')}>Soluciones</a></div>
-      <div class="nav__item"><a class="nav__link" href="/integraciones" {...(actual === '/shopify' ? { 'aria-current': 'page' } : marca('/integraciones'))}>Integraciones</a></div>
+      <div class="nav__item"><a class="nav__link" href="/integraciones" {...(['/shopify', '/woocommerce', '/api-factura-electronica'].includes(actual) ? { 'aria-current': 'page' } : marca('/integraciones'))}>Integraciones</a></div>
       <div class="nav__item"><a class="nav__link" href="/precios" {...marca('/precios')}>Precios</a></div>
       <div class="nav__item"><a class="nav__link" href="/ayuda" {...marca('/ayuda')}>Ayuda</a></div>
     </nav>

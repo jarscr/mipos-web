@@ -5,9 +5,13 @@ import Funciones from '../../components/Funciones.astro';
 import OtrosProductos from '../../components/OtrosProductos.astro';
 import Preguntas from '../../components/Preguntas.astro';
 import { PRODUCTOS } from '../../data/productos';
+import { GUIAS } from '../../data/guias';
 import { WA_DEMO, img } from '../../data/sitio';
 export function getStaticPaths() { return PRODUCTOS.map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props;
+// Guía de ayuda de esta parte del producto, si la hay.
+const GUIA: Record<string, string> = { 'punto-de-venta': 'punto-de-venta', 'facturacion-electronica': 'facturacion-electronica', inventario: 'inventario', 'clientes-y-cuentas-por-cobrar': 'clientes-y-cobros', 'compras-y-proveedores': 'aceptar-facturas-de-proveedores', reportes: 'reportes-e-iva' };
+const guia = GUIAS.find((g) => g.slug === GUIA[p.slug]);
 ---
 <Base clave={`producto-${p.slug}`}>
 <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
@@ -16,7 +20,7 @@ const { p } = Astro.props;
       <h1 id="hero-h">{p.h1}</h1>
       <p class="hero__lead">{p.lead}</p>
       <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="/precios">Ver los precios</a></div>
-      <p class="hero__proof">{p.plan}</p>
+      <p class="hero__proof">{p.plan}{guia && <> <a class="enlinea" href={`/ayuda/${guia.slug}`}>Guía: {guia.titulo.toLowerCase()}</a></>}</p>
     </div>
     <div class="hero__art span-6 start-7" role="img" aria-label={p.heroAlt}>
       <div class="ly-piece ly-piece--main shot" aria-hidden="true">

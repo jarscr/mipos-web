@@ -63,11 +63,11 @@ const precio = (c: { precio: number; moneda: string }) => (c.moneda === 'USD' ? 
     <div class="grid grid--top">
       <div class="span-5 stack-4">
         <h2 id="api-h">Flexo API para su propio sistema</h2>
-        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le avisa por webhook. ₡2,95 por documento.</p>
-        <a class="link" href="https://docs.mipos.co.cr/">Leer la documentación de la API</a>
+        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le devuelve la clave para consultar su estado. ₡2,95 por documento.</p>
+        <a class="link" href="/api-factura-electronica">Ver la API de factura electrónica</a>
       </div>
       <div class="span-6 start-7">
-        <Esquema etiqueta="Su sistema, su tienda web o su app envían la venta a Flexo API, que emite el comprobante ante Hacienda, envía el correo al cliente y avisa por webhook." columnas={[{ titulo: 'Su sistema', items: ['ERP o facturador propio', 'Tienda web', 'App de ventas'] }, { titulo: 'Flexo API', items: ['Emite el comprobante 4.4'] }, { titulo: 'Respuesta', items: ['Comprobante a Hacienda', 'Correo al cliente con PDF y XML', 'Aviso por webhook: aceptado o rechazado'] }]} />
+        <Esquema etiqueta="Su sistema, su tienda web o su app envían la venta a Flexo API, que emite el comprobante ante Hacienda, envía el correo al cliente y responde con la clave para consultar el estado." columnas={[{ titulo: 'Su sistema', items: ['ERP o facturador propio', 'Tienda web', 'App de ventas'] }, { titulo: 'Flexo API', items: ['Emite el comprobante 4.4'] }, { titulo: 'Respuesta', items: ['Comprobante a Hacienda', 'Correo al cliente con PDF y XML', 'Estado por consulta: aceptado o rechazado'] }]} />
       </div>
     </div>
   </div>

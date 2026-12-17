@@ -1,0 +1,59 @@
+---
+// Flexo API. Los datos salen de docs.mipos.co.cr (no hay webhooks: el estado se consulta). deal: hero centred.
+import Base from '../layouts/Base.astro';
+import Funciones from '../components/Funciones.astro';
+import Preguntas from '../components/Preguntas.astro';
+import Esquema from '../components/Esquema.astro';
+import { img, waTexto } from '../data/sitio';
+const DOCS = 'https://docs.mipos.co.cr';
+const WA_API = waTexto('Hola, quiero emitir facturas desde mi sistema con la API de miPOS.');
+const funciones = [
+  { titulo: 'Facturas, tiquetes y notas', texto: 'También facturas con exoneración, facturas de compra y tiquetes para clientes extranjeros.', icono: 'ui-receipt' },
+  { titulo: 'Recibo electrónico de pago', texto: 'Registre el abono de una factura a crédito con IVA diferido y miPOS emite su recibo.', icono: 'ui-wallet' },
+  { titulo: 'Consultas a Hacienda', texto: 'Busque el CAByS de un producto, los datos de un contribuyente o una exoneración.', icono: 'ui-landmark' },
+  { titulo: 'Estado, XML y PDF', texto: 'Con la clave obtiene el estado, el XML firmado, la respuesta de Hacienda y el PDF si fue aceptado.', icono: 'ui-file-text' },
+];
+const pasos = [
+  ['Registre la empresa', 'En miPOS quedan la cédula, la llave criptográfica y las credenciales de Hacienda.'],
+  ['Pida un token', 'Su sistema se autentica y recibe un token que dura 8 horas.'],
+  ['Envíe la venta', 'Mande los datos en JSON. miPOS responde con la clave de 50 dígitos.'],
+  ['Consulte el estado', 'Pregunte por la clave hasta que Hacienda acepte o rechace el comprobante.'],
+];
+---
+<Base clave="api">
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <h1 id="hero-h">API de factura electrónica para Costa Rica</h1>
+      <p class="hero__lead">Su sistema envía la venta en JSON y miPOS arma el comprobante 4.4, lo firma y lo envía a Hacienda. ₡2,95 por documento.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_API}>Pedir acceso<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href={`${DOCS}/api-reference/cliente/overview`}>Leer la documentación</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="La lista de comprobantes de miPOS con su estado ante Hacienda">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/facturacion-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<Funciones id="que-hace" titulo="Lo que puede hacer con la API" funciones={funciones} />
+
+<section class="section ground-inverse" id="pasos" aria-labelledby="pasos-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="pasos-h">Cómo se integra</h2><p class="section-lead">Hay ejemplos completos en <a class="enlinea" href={`${DOCS}/quickstart/facturar-php`}>PHP</a>, <a class="enlinea" href={`${DOCS}/quickstart/facturar-python`}>Python</a> y <a class="enlinea" href={`${DOCS}/quickstart/facturar-nodejs`}>Node.js</a>.</p></div>
+    <ol class="pasos">
+      {pasos.map(([t, x]) => <li><h3>{t}</h3><p>{x}</p></li>)}
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="flujo" aria-labelledby="flujo-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="flujo-h">Usted vende, miPOS habla con Hacienda</h2><p class="section-lead">La primera consulta se hace a los 10 segundos del envío. <a class="enlinea" href={`${DOCS}/guias/estado-documento`}>Ver cada estado y qué hacer</a>.</p></div>
+    <Esquema etiqueta="Su sistema envía la venta a Flexo API, que firma y envía el comprobante a Hacienda; su sistema consulta el estado y recibe los archivos." columnas={[{ titulo: 'Su sistema', items: ['ERP o sistema propio', 'Tienda web', 'App de ventas'] }, { titulo: 'Flexo API', items: ['Arma y firma el comprobante 4.4', 'Lo envía a Hacienda'] }, { titulo: 'Usted recibe', items: ['La clave, de inmediato', 'El estado, al consultarlo', 'XML firmado, respuesta y PDF'] }]} />
+  </div>
+</section>
+
+<Preguntas clave="api" titulo="Preguntas sobre la API" captura="producto/facturacion-escritorio.webp" alt="La lista de facturas aceptadas por Hacienda" />
+</Base>

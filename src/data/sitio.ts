@@ -37,7 +37,7 @@ export const BENEFICIO = 'Instalación y carga de productos incluida';
 
 export const COMPLEMENTOS = [
   { nombre: 'Shopify', precio: 2950, moneda: 'CRC', url: '/shopify' },
-  { nombre: 'WooCommerce', precio: 2950, moneda: 'CRC', url: '/integraciones' },
+  { nombre: 'WooCommerce', precio: 2950, moneda: 'CRC', url: '/woocommerce' },
   { nombre: 'CRLoyalty', precio: 24950, moneda: 'CRC', url: '/precios#complementos' },
 ];
 

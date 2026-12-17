@@ -6,7 +6,7 @@ import Esquema from '../components/Esquema.astro';
 import { WA_DEMO, img, waTexto } from '../data/sitio';
 const items = [
   { nombre: 'Shopify', icono: 'shopify', texto: 'Cada pedido pagado de su tienda se emite como tiquete o factura electrónica, sin digitarlo.', precio: '₡2 950 al mes', url: '/shopify', accion: 'Ver miPOS para Shopify' },
-  { nombre: 'WooCommerce', icono: 'woocommerce', texto: 'Los pedidos de su tienda en WordPress se facturan ante Hacienda con el plugin de miPOS.', precio: '₡2 950 al mes', url: waTexto('Hola, quiero conectar mi tienda WooCommerce con miPOS.'), accion: 'Consultar por WhatsApp' },
+  { nombre: 'WooCommerce', icono: 'woocommerce', texto: 'Los pedidos de su tienda en WordPress se facturan ante Hacienda con el plugin de miPOS.', precio: '₡2 950 al mes', url: '/woocommerce', accion: 'Ver miPOS para WooCommerce' },
   { nombre: 'CRLoyalty', icono: 'ui-star', texto: 'Puntos de lealtad en la caja: el cliente acumula con cada compra y paga con sus puntos.', precio: '₡24 950 al mes', url: waTexto('Hola, me interesa CRLoyalty con miPOS.'), accion: 'Consultar por WhatsApp' },
 ];
 ---
@@ -50,8 +50,8 @@ const items = [
     <div class="grid grid--top">
       <div class="span-5 stack-4">
         <h2 id="api-h">Flexo API para su propio sistema</h2>
-        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le avisa por webhook. ₡2,95 por documento.</p>
-        <a class="link" href="https://docs.mipos.co.cr/">Leer la documentación de la API</a>
+        <p>Su programa envía la venta por una API REST y miPOS emite el comprobante 4.4, lo envía a Hacienda y le devuelve la clave para consultar su estado. ₡2,95 por documento.</p>
+        <a class="link" href="/api-factura-electronica">Ver la API de factura electrónica</a>
       </div>
       <div class="span-6 start-7">
         <Esquema etiqueta="Shopify, WooCommerce y su sistema envían la venta a miPOS, que emite el comprobante ante Hacienda, envía el correo al cliente y rebaja el inventario." columnas={[{ titulo: 'Entra la venta', items: ['Pedido pagado en Shopify', 'Pedido de WooCommerce', 'Su sistema, por Flexo API'] }, { titulo: 'miPOS', items: ['Emite el comprobante 4.4'] }, { titulo: 'Sale solo', items: ['Comprobante a Hacienda', 'Correo al cliente con PDF y XML', 'Rebaja del inventario'] }]} />

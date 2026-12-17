@@ -37,7 +37,7 @@ En la caja, la pregunta se repite todos los días: "¿Le hago factura?". Los dos
 | Cliente compra para él y no pide nada | Tiquete |
 | Cliente pide "factura a nombre de la empresa" | Factura |
 | Venta a crédito | Factura |
-| Profesional que cobra un servicio a una empresa | Factura |
+| [Profesional](/soluciones/profesionales) que cobra un servicio a una empresa | Factura |
 
 ## Lo que debe tener listo para facturar rápido
 

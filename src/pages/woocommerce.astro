@@ -1,0 +1,63 @@
+---
+// miPOS para WooCommerce. Los datos salen del readme del plugin en WordPress.org. deal: hero collage.
+import Base from '../layouts/Base.astro';
+import Funciones from '../components/Funciones.astro';
+import Preguntas from '../components/Preguntas.astro';
+import { COMPLEMENTOS, colones, img, waTexto } from '../data/sitio';
+const PLUGIN = 'https://wordpress.org/plugins/mipos-factura-electronica/';
+const WA_WOO = waTexto('Hola, quiero conectar mi tienda WooCommerce con miPOS.');
+const precio = colones(COMPLEMENTOS.find((c) => c.nombre === 'WooCommerce')!.precio);
+const funciones = [
+  { titulo: 'Tiquete o factura en el checkout', texto: 'El comprador que pide factura escribe su cédula y la recibe a su nombre. Los demás reciben tiquete electrónico.', icono: 'ui-user-check' },
+  { titulo: 'Descuentos, cupones y envío', texto: 'El comprobante lleva cada descuento en su línea, además del envío y los cargos del pedido.', icono: 'ui-tag' },
+  { titulo: 'Precios y existencias desde miPOS', texto: 'La tienda toma el precio y la existencia de miPOS cada 5 a 60 minutos, según lo que usted elija.', icono: 'ui-package' },
+  { titulo: 'Sin facturas repetidas', texto: 'Si se cae la conexión, el pedido queda en cola y se envía después. Nunca se emite dos veces.', icono: 'ui-shield-check' },
+];
+const pasos = [
+  ['Instale el plugin', 'Busque «miPOS Factura Electrónica» en su WordPress. Es gratuito.'],
+  ['Genere el token', 'En miPOS, en Configuración › WooCommerce, elija la empresa que emite y genere el token.'],
+  ['Conecte la tienda', 'En WordPress, en miPOS › Ajustes, escriba su subdominio, pegue el token y pruebe la conexión.'],
+  ['Active la facturación', 'Use en la tienda el mismo código de producto que en miPOS y active «Facturar los pedidos de WooCommerce».'],
+];
+---
+<Base clave="woocommerce">
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Factura electrónica para su tienda WooCommerce</h1>
+      <p class="hero__lead">Cada pedido pagado pasa a miPOS, que emite el tiquete o la factura electrónica 4.4 y se lo envía al comprador por correo. {precio} al mes.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_WOO}>Conectar mi tienda<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href={PLUGIN}>Ver el plugin</a></div>
+      <p class="hero__proof">Plugin oficial de miPOS en WordPress.org. Se suma a cualquier plan.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="Los comprobantes en miPOS y un pedido de WooCommerce facturado">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/facturacion-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+      <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
+        <div class="note__row"><p class="note__t">Pedido #1042 de WooCommerce</p><span class="note__chip" data-step data-step-at="4">Facturado</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Pago recibido en la tienda</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Tiquete enviado a Hacienda</span></div>
+        <div class="note__line" data-step><i>✓</i><span>Enviado al correo del comprador</span></div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<Funciones id="como" hm={2} titulo="Lo que pasa con cada pedido de WooCommerce" funciones={funciones} />
+
+<section class="section ground-inverse" id="pasos" style="--hm: 2" aria-labelledby="pasos-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="pasos-h">Cuatro pasos para conectar su tienda</h2><p class="section-lead">Le acompañamos en todos. <a class="enlinea" href="/ayuda/integraciones">Ver la guía de ayuda</a>.</p></div>
+    <ol class="pasos">
+      {pasos.map(([t, x]) => <li><h3>{t}</h3><p>{x}</p></li>)}
+    </ol>
+    <div class="pasos__precio">
+      <p class="price"><span class="t-stat">{precio}</span><span class="muted">al mes, sobre su plan</span></p>
+      <a class="btn btn--primary" href={WA_WOO}>Conectar mi tienda</a>
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="woocommerce" titulo="Preguntas sobre WooCommerce" captura="producto/productos-escritorio.webp" alt="La lista de productos de miPOS, de donde la tienda toma precios y existencias" todas={false} />
+</Base>

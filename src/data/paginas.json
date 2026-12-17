@@ -1,8 +1,8 @@
 {
   "home": {
     "path": "/",
-    "title": "miPOS | Factura electrónica y caja en Costa Rica desde ₡3 950",
-    "description": "Facturas y tiquetes 4.4 para profesionales y comercios de Costa Rica. Caja, inventario y cierre del día. IVA incluido, instalación sin costo.",
+    "title": "Factura electrónica y punto de venta Costa Rica | miPOS",
+    "description": "Facturas y tiquetes 4.4, caja, inventario y cierre del día desde ₡3 950 al mes, IVA incluido. Instalación sin costo y soporte por WhatsApp.",
     "template": "marketing/home.html",
     "faqs": [
       {
@@ -80,7 +80,7 @@
   },
   "soluciones": {
     "path": "/soluciones",
-    "title": "Facturación electrónica para tiendas y cafeterías en Costa Rica | miPOS",
+    "title": "Facturación para tiendas, cafeterías y profesionales | miPOS",
     "description": "Cómo facturan y venden con miPOS las tiendas, boutiques y cafeterías, los profesionales independientes y las tiendas en línea.",
     "template": "marketing/soluciones.html",
     "faqs": [
@@ -169,7 +169,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2,95 por documento."
+          "text": "Sí. Flexo API es una API REST documentada, a ₡2,95 por documento. Su sistema consulta el estado de cada comprobante con su clave."
         }
       },
       {
@@ -200,7 +200,7 @@
   "terminos": {
     "path": "/terminos",
     "title": "Términos y condiciones de miPOS",
-    "description": "Condiciones de contratación y uso de miPOS, su facturación electrónica, sus plugins e integraciones, servicios de 3-102-955154 Sociedad de Responsabilidad Limitada.",
+    "description": "Condiciones de contratación y uso de miPOS: facturación electrónica, plugins e integraciones de 3-102-955154 Sociedad de Responsabilidad Limitada.",
     "template": "marketing/terminos.html",
     "faqs": []
   },
@@ -246,7 +246,7 @@
   "precios": {
     "path": "/precios",
     "title": "Precios de miPOS: planes desde ₡3 950 al mes",
-    "description": "Planes Facto, Invoix y Brillio para facturación electrónica y punto de venta en Costa Rica; complementos Shopify, WooCommerce y CRLoyalty, y Flexo API por ₡2,95 por documento.",
+    "description": "Planes de factura electrónica y punto de venta: Facto ₡3 950, Invoix ₡9 950 y Brillio ₡19 950 al mes, IVA incluido. API a ₡2,95 por documento.",
     "template": "marketing/precios.html",
     "faqs": [
       {
@@ -286,7 +286,7 @@
         "name": "¿Hay una API para mi propio sistema?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sí. Flexo API es una API REST documentada con webhooks, a ₡2,95 por documento. El alcance se confirma según los endpoints y permisos disponibles."
+          "text": "Sí. Flexo API es una API REST documentada, a ₡2,95 por documento. Su sistema consulta el estado de cada comprobante con su clave. El alcance se confirma según los endpoints y permisos disponibles."
         }
       }
     ]
@@ -461,7 +461,7 @@
   },
   "shopify": {
     "path": "/shopify",
-    "title": "miPOS para Shopify: facture sus pedidos en línea automáticamente",
+    "title": "Factura electrónica para Shopify en Costa Rica | miPOS",
     "description": "Cada pedido pagado en su tienda Shopify se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡2 950 al mes.",
     "template": "marketing/shopify.html",
     "faqs": [
@@ -502,35 +502,35 @@
   "guia-facturacion-electronica": {
     "path": "/ayuda/facturacion-electronica",
     "title": "Emitir su primera factura electrónica | Ayuda de miPOS",
-    "description": "Lo que debe tener listo antes de facturar y cómo saber si Hacienda aceptó el comprobante.",
+    "description": "Cómo emitir una factura electrónica 4.4 en miPOS paso a paso, descargar el PDF y el XML, y entender la respuesta de Hacienda.",
     "template": "",
     "faqs": []
   },
   "guia-punto-de-venta": {
     "path": "/ayuda/punto-de-venta",
     "title": "Vender en la caja | Ayuda de miPOS",
-    "description": "Abrir la caja, cobrar una venta y cerrar el turno con el efectivo cuadrado.",
+    "description": "Cómo abrir la caja, cobrar con efectivo, tarjeta o SINPE y cerrar el turno en miPOS, con las teclas rápidas y qué hacer si no cuadra.",
     "template": "",
     "faqs": []
   },
   "guia-inventario": {
     "path": "/ayuda/inventario",
     "title": "Cargar y mantener el inventario | Ayuda de miPOS",
-    "description": "Importar los productos, contar la mercadería y ajustar las diferencias.",
+    "description": "Cómo importar productos desde Excel, contar la mercadería, hacer ajustes y ver qué se está acabando en el inventario de miPOS.",
     "template": "",
     "faqs": []
   },
   "guia-clientes-y-cobros": {
     "path": "/ayuda/clientes-y-cobros",
     "title": "Clientes y cobros a crédito | Ayuda de miPOS",
-    "description": "Registrar al cliente con su cédula, venderle a crédito y cobrarle los abonos.",
+    "description": "Cómo registrar un cliente con su cédula, venderle a crédito, recibir abonos y enviarle el estado de cuenta en miPOS.",
     "template": "",
     "faqs": []
   },
   "guia-integraciones": {
     "path": "/ayuda/integraciones",
     "title": "Conectar su tienda en línea | Ayuda de miPOS",
-    "description": "Lo que necesita para facturar los pedidos de Shopify o WooCommerce con miPOS.",
+    "description": "Cómo conectar una tienda WooCommerce o Shopify con miPOS para facturar los pedidos ante Hacienda, paso a paso.",
     "template": "",
     "faqs": []
   },
@@ -538,6 +538,253 @@
     "path": "/blog",
     "title": "Blog de miPOS: facturación electrónica y ventas en Costa Rica",
     "description": "Artículos sobre facturación electrónica 4.4, Hacienda, caja, inventario y tiendas en línea para comercios de Costa Rica.",
+    "faqs": []
+  },
+  "woocommerce": {
+    "path": "/woocommerce",
+    "title": "Factura electrónica para WooCommerce en Costa Rica | miPOS",
+    "description": "Cada pedido pagado en su tienda WooCommerce se emite como tiquete o factura electrónica de Hacienda con miPOS. Complemento por ₡2 950 al mes.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué necesito para facturar WooCommerce con miPOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Un plan de miPOS en la versión 5.0.3 o posterior, el complemento WooCommerce (₡2 950 al mes) y el plugin gratuito «miPOS Factura Electrónica», que está en WordPress.org. La tienda debe tener WordPress 6.4 y PHP 7.4 o posteriores."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo pide factura el comprador?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En el checkout marca que quiere factura electrónica y escribe su identificación. Si no la pide, recibe tiquete electrónico. Funciona con el checkout clásico y con el de bloques."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa si un producto de la tienda no existe en miPOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Si el producto tiene CAByS, o usted definió uno por defecto, miPOS lo crea con ese código y factura el pedido. Si no, el pedido queda por asignar: usted escoge el producto una sola vez y los siguientes pedidos ya no preguntan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se emite la nota de crédito si devuelvo un pedido?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No es automática. El plugin deja un aviso en el pedido cancelado o reembolsado y usted emite la nota de crédito desde miPOS."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Se puede facturar dos veces el mismo pedido?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Cada pedido lleva un identificador único. Si se cae la conexión, queda en cola, se envía después y no se emite dos veces."
+        }
+      }
+    ]
+  },
+  "api": {
+    "path": "/api-factura-electronica",
+    "title": "API de factura electrónica en Costa Rica | miPOS",
+    "description": "Emita facturas, tiquetes y notas de crédito 4.4 desde su propio sistema con la API REST de miPOS. ₡2,95 por documento y ejemplos en PHP, Python y Node.js.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Cuánto cuesta la API de factura electrónica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Flexo API cuesta ₡2,95 por documento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿La API avisa cuando Hacienda responde?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No envía avisos. Al emitir, miPOS responde con la clave de 50 dígitos y su sistema consulta el estado con esa clave. La respuesta de Hacienda llega normalmente en segundos, a veces en minutos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué comprobantes puedo emitir?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Factura electrónica, tiquete electrónico, nota de crédito, factura con exoneración, factura de compra y el recibo electrónico de pago de las facturas a crédito con IVA diferido."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Dónde se guarda la llave criptográfica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "La empresa, su llave criptográfica (.p12) y sus credenciales de Hacienda se registran en miPOS. No se envían por la API."
+        }
+      }
+    ]
+  },
+  "solucion-cafeterias": {
+    "path": "/soluciones/cafeterias",
+    "title": "Sistema de facturación para cafeterías | miPOS Costa Rica",
+    "description": "Caja para cafeterías en Costa Rica: mesas, comandas a la barra o la cocina, SINPE Móvil y factura electrónica 4.4. Plan Brillio, ₡19 950 al mes.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué plan necesita una cafetería?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Con mesas, comandas o inventario, Brillio: ₡19 950 al mes con IVA incluido. Si solo vende en mostrador con una o dos cajas, Invoix cuesta ₡9 950 al mes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Las comandas se imprimen solas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí, en la impresora de la barra o la cocina. Para imprimir se instala un programa pequeño en la computadora de la caja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo cobrar en una tablet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. miPOS funciona en el navegador de la computadora, la tablet o el teléfono."
+        }
+      }
+    ]
+  },
+  "solucion-profesionales": {
+    "path": "/soluciones/profesionales",
+    "title": "Factura electrónica para profesionales independientes | miPOS",
+    "description": "Facturas 4.4 sin límite, cotizaciones, notas de crédito y cuentas por cobrar para profesionales independientes en Costa Rica. ₡3 950 al mes.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué plan necesita un profesional independiente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Facto: ₡3 950 al mes con IVA incluido, para una sucursal y un usuario. No trae caja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cuántas facturas puedo hacer al mes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Las que necesite. Facto emite facturas electrónicas 4.4 sin límite."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo facturar desde el teléfono?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. miPOS funciona en el navegador del teléfono, sin instalar nada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Qué pasa con el IVA si me pagan después?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "En las ventas a crédito con IVA diferido, cada abono lleva su recibo electrónico de pago. Consulte con su contador si aplica a su caso."
+        }
+      }
+    ]
+  },
+  "solucion-tiendas": {
+    "path": "/soluciones/tiendas",
+    "title": "Sistema de facturación e inventario para tiendas | miPOS",
+    "description": "Punto de venta para tiendas, ropa y calzado en Costa Rica: escáner, tallas y colores, apartados, inventario por bodega y factura electrónica 4.4.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué plan necesita una tienda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Con inventario, Brillio: ₡19 950 al mes con IVA incluido y 3 sucursales. Si todavía no lleva inventario, Invoix trae la caja y los apartados por ₡9 950 al mes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo maneja tallas y colores?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Como variantes del producto, cada una con su propia existencia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo pasar mis productos desde Excel?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Se importan desde una hoja de Excel con código, nombre, CAByS, impuesto, precio y existencias. La carga inicial de productos va incluida."
+        }
+      }
+    ]
+  },
+  "nosotros": {
+    "path": "/nosotros",
+    "title": "Quiénes somos: la empresa detrás de miPOS en Costa Rica",
+    "description": "miPOS es un sistema costarricense de factura electrónica, caja e inventario, producto de JARS Costa Rica. Conozca quién lo hace y quién le da soporte.",
+    "faqs": []
+  },
+  "guia-anular-factura-electronica": {
+    "path": "/ayuda/anular-factura-electronica",
+    "title": "Cómo anular una factura electrónica en Costa Rica | miPOS",
+    "description": "Cómo anular una factura electrónica con nota de crédito en miPOS, hacer una devolución parcial y qué motivo de Hacienda elegir: 01, 06 o 13.",
+    "faqs": []
+  },
+  "guia-factura-rechazada-por-hacienda": {
+    "path": "/ayuda/factura-rechazada-por-hacienda",
+    "title": "Factura rechazada por Hacienda: qué hacer | Ayuda de miPOS",
+    "description": "Por qué Hacienda rechaza una factura electrónica en Costa Rica, dónde ver el motivo y cómo corregirla y emitirla de nuevo en miPOS.",
+    "faqs": []
+  },
+  "guia-cliente-no-recibio-la-factura": {
+    "path": "/ayuda/cliente-no-recibio-la-factura",
+    "title": "El cliente no recibió la factura electrónica | Ayuda de miPOS",
+    "description": "Qué revisar cuando a un cliente no le llega su factura electrónica al correo y cómo reenviarla o descargar el PDF y el XML en miPOS.",
+    "faqs": []
+  },
+  "guia-productos-y-cabys": {
+    "path": "/ayuda/productos-y-cabys",
+    "title": "Código CAByS: cómo buscarlo y crear productos | Ayuda de miPOS",
+    "description": "Qué es el código CAByS, cómo buscarlo por nombre y cómo crear productos con su impuesto y precio para facturar en Costa Rica con miPOS.",
+    "faqs": []
+  },
+  "guia-factura-electronica-de-compra": {
+    "path": "/ayuda/factura-electronica-de-compra",
+    "title": "Factura electrónica de compra en Costa Rica | Ayuda de miPOS",
+    "description": "Cuándo se usa la factura electrónica de compra en Costa Rica y cómo emitirla en miPOS a un proveedor del régimen simplificado.",
+    "faqs": []
+  },
+  "guia-aceptar-facturas-de-proveedores": {
+    "path": "/ayuda/aceptar-facturas-de-proveedores",
+    "title": "Aceptar facturas electrónicas de proveedores | Ayuda de miPOS",
+    "description": "Cómo aceptar, aceptar parcialmente o rechazar ante Hacienda las facturas de sus proveedores y pasarlas al inventario con miPOS.",
+    "faqs": []
+  },
+  "guia-impresora-de-tiquetes": {
+    "path": "/ayuda/impresora-de-tiquetes",
+    "title": "Configurar la impresora de tiquetes 80 mm y 58 mm | miPOS",
+    "description": "Ajustes de Chrome para imprimir tiquetes en papel de 80 mm o 58 mm, y qué revisar si la impresora de la caja no imprime o corta el tiquete.",
+    "faqs": []
+  },
+  "guia-usuarios-y-permisos": {
+    "path": "/ayuda/usuarios-y-permisos",
+    "title": "Crear usuarios y dar permisos en miPOS | Ayuda",
+    "description": "Cómo crear un cajero o vendedor en miPOS, limitar sus opciones y descuentos, quitarle el acceso y recuperar una contraseña olvidada.",
+    "faqs": []
+  },
+  "guia-reportes-e-iva": {
+    "path": "/ayuda/reportes-e-iva",
+    "title": "Reporte de ventas, IVA y D-150 en Excel | Ayuda de miPOS",
+    "description": "Cómo pedir en miPOS el reporte de ventas del mes, el de IVA y el de la declaración D-150, y recibirlos en Excel por correo.",
     "faqs": []
   }
 }

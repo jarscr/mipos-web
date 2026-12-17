@@ -1,0 +1,46 @@
+---
+// Quiénes somos: la empresa, quién da soporte y qué dicen los clientes. Solo datos ya publicados en el sitio.
+import Base from '../layouts/Base.astro';
+import Testimonio from '../components/Testimonio.astro';
+import { EMPRESA, WA_DEMO, img } from '../data/sitio';
+import { TESTIMONIOS } from '../data/testimonios';
+---
+<Base clave="nosotros">
+<section class="section nosotros" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="grid grid--top">
+      <div class="span-6 stack-4">
+        <h1 id="hero-h">La empresa detrás de miPOS</h1>
+        <p class="t-lead">miPOS es un sistema de factura electrónica, punto de venta e inventario para negocios de Costa Rica. Es un producto de JARS Costa Rica.</p>
+        <p>Lo creamos porque los sistemas de facturación suelen ser complicados. Queríamos uno sencillo, a un precio que cualquier emprendedor o pyme pueda pagar. Hoy más de 120 negocios y profesionales facturan con miPOS.</p>
+        <p>Alfredo trabaja en miPOS desde su oficina en Costa Rica y escribe los artículos del <a class="enlinea" href="/blog">blog</a>. Si tiene una duda con Hacienda o con su caja, nos escribe por WhatsApp y le respondemos.</p>
+        <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración</a><a class="btn btn--secondary" href="/producto">Ver el producto</a></div>
+      </div>
+      <div class="span-5 start-8">
+        <img class="foto-equipo" src={img('equipo/alfredo-oficina.webp')} alt="Alfredo, de JARS Costa Rica, trabajando en miPOS en su oficina" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="clientes" aria-labelledby="clientes-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="clientes-h">Negocios que facturan con miPOS</h2></div>
+    <div class="grid testimonios">{TESTIMONIOS.map((t) => <Testimonio t={t} />)}</div>
+  </div>
+</section>
+
+<section class="section" id="empresa" aria-labelledby="empresa-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="empresa-h">Datos de la empresa</h2></div>
+    <dl class="datos">
+      <div><dt>Razón social</dt><dd>{EMPRESA.razonSocial}</dd></div>
+      <div><dt>Cédula jurídica</dt><dd>{EMPRESA.cedula}</dd></div>
+      <div><dt>Provincia</dt><dd>{EMPRESA.provincia}, Costa Rica</dd></div>
+      <div><dt>Correo</dt><dd><a class="link" href={`mailto:${EMPRESA.correo}`}>{EMPRESA.correo}</a></dd></div>
+      <div><dt>WhatsApp</dt><dd><a class="link" href="https://wa.me/50672878285">{EMPRESA.whatsapp}</a></dd></div>
+      <div><dt>Horario de atención</dt><dd>{EMPRESA.horario}</dd></div>
+    </dl>
+  </div>
+</section>
+</Base>

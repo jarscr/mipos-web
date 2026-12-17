@@ -1,0 +1,12 @@
+---
+// Un testimonio real con la foto del local (src/data/testimonios.ts).
+import { img } from '../data/sitio';
+import type { TESTIMONIOS } from '../data/testimonios';
+interface Props { t: (typeof TESTIMONIOS)[number]; clase?: string }
+const { t, clase = 'span-4' } = Astro.props;
+---
+<figure class={`card testimonio ${clase}`}>
+  <img class="testimonio__foto" src={img(t.foto)} alt={t.alt} loading="lazy">
+  <blockquote class="testimonio__cita"><p>«{t.cita}»</p></blockquote>
+  <figcaption><strong>{t.nombre}</strong><br>{t.negocio}<br><span class="testimonio__antes">{t.antes}</span></figcaption>
+</figure>

@@ -1,6 +1,7 @@
 ---
 titulo: "Facturador gratuito de Hacienda o un sistema de facturación: qué le conviene"
 descripcion: "Diferencias entre el facturador gratuito de Hacienda y un sistema como miPOS: correos al cliente, respaldo de comprobantes, compras, inventario y reportes."
+tituloSeo: "Facturador gratuito de Hacienda o un sistema: qué le conviene"
 fecha: "2026-12-02"
 foto: "producto/inicio-hero.webp"
 fotoAlt: "El resumen de ventas de miPOS, con las ventas del día y los comprobantes aceptados por Hacienda"
@@ -22,7 +23,7 @@ El problema aparece cuando el negocio crece. Lo que el facturador no hace, lo te
 
 - **No envía el comprobante al cliente.** Usted descarga el PDF y el XML y los manda por correo o WhatsApp, uno por uno.
 - **No guarda los documentos para siempre.** Quedan disponibles cerca de tres meses. Si no los respaldó, después no los tiene cuando el contador o una fiscalización los pide.
-- **No recibe las facturas de sus proveedores.** Las compras que le llegan por correo hay que aceptarlas o rechazarlas aparte.
+- **No recibe las [facturas de sus proveedores](/producto/compras-y-proveedores).** Las compras que le llegan por correo hay que aceptarlas o rechazarlas aparte.
 - **No lleva productos ni inventario.** Cada factura se escribe desde cero: descripción, CAByS, precio e impuesto.
 - **No da reportes.** Para saber cuánto vendió por tarifa de IVA, o preparar la declaración, tiene que sumar a mano.
 
@@ -48,7 +49,7 @@ El problema aparece cuando el negocio crece. Lo que el facturador no hace, lo te
 ## Cuándo conviene un sistema
 
 - Factura todos los días o tiene varias personas facturando.
-- Vende en mostrador y necesita tiquete rápido.
+- Vende en mostrador y necesita tiquete rápido. Vea [la diferencia entre tiquete y factura](/blog/tiquete-o-factura-electronica).
 - Su contador le pide reportes de IVA o de compras cada mes.
 - Recibe facturas de proveedores y quiere aceptarlas sin entrar a otra página.
 

@@ -4,6 +4,7 @@ import paginas from './paginas.json';
 import { PLANES, COMPLEMENTOS, BENEFICIO, colones } from './sitio';
 import { PRODUCTOS } from './productos';
 import { GUIAS } from './guias';
+import { SOLUCIONES } from './soluciones';
 import { ARTICULOS } from './blog';
 
 const ORIGEN = 'https://www.mipos.co.cr';
@@ -43,13 +44,17 @@ ${PRODUCTOS.map((p) => enlace('producto-' + p.slug, p.nombre)).join('\n')}
 
 ${enlace('soluciones', 'Soluciones por tipo de negocio')}
 ${enlace('integraciones', 'Integraciones')}
+${SOLUCIONES.map((s) => enlace('solucion-' + s.slug, s.nombre)).join('\n')}
 ${enlace('shopify', 'miPOS para Shopify')}
+${enlace('woocommerce', 'miPOS para WooCommerce')}
+${enlace('api', 'API de factura electrónica')}
 
 ## Ayuda
 
 ${enlace('preguntas-frecuentes', 'Preguntas frecuentes')}
 ${GUIAS.map((g) => enlace('guia-' + g.slug, g.titulo)).join('\n')}
 ${enlace('contacto', 'Contacto y demostraciones')}
+${enlace('nosotros', 'Quiénes somos')}
 
 ## Blog
 
@@ -90,6 +95,7 @@ Fuente: ${url('guia-' + g.slug)}
 ${g.resumen}
 
 ${g.pasos.map((s, i) => `${i + 1}. **${s.titulo}.** ${s.texto}`).join('\n')}
+${(g.secciones ?? []).map((s) => `\n**${s.titulo}**\n${[s.texto, ...(s.pasos ?? []).map((t, i) => `${i + 1}. ${t}`), ...(s.lista ?? []).map((t) => `- ${t}`)].filter(Boolean).join('\n')}\n`).join('')}${(g.errores ?? []).map(([m, q]) => `- «${m}» ${q}`).join('\n')}
 `).join('\n');
   return `${RESUMEN}
 ## Funciones

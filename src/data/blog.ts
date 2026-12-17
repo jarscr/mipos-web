@@ -3,6 +3,8 @@
 export type Faq = { p: string; r: string };
 export type Articulo = {
   slug: string; titulo: string; descripcion: string; fecha: string; resumen: string; faqs: Faq[];
+  tituloSeo?: string; // <title> corto cuando el título pasa de 60 caracteres
+  actualizado?: string; // fecha de la última revisión de fondo
   foto?: string; fotoAlt?: string; // foto real del artículo (ruta en cdn/img); sin ella queda el marcador
   Content: any; texto: string;
 };

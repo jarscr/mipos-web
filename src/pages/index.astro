@@ -6,6 +6,7 @@ import Planes from '../components/Planes.astro';
 import Preguntas from '../components/Preguntas.astro';
 import Esquema from '../components/Esquema.astro';
 import { WA_DEMO, PLANES, COMPLEMENTOS, colones, img, marcar } from '../data/sitio';
+import { TESTIMONIOS as testimonios } from '../data/testimonios';
 
 const plan = (n: string) => PLANES.find((p) => p.nombre === n)!;
 const complemento = (n: string) => colones(COMPLEMENTOS.find((c) => c.nombre === n)!.precio);
@@ -21,20 +22,6 @@ const pasos = [
   'Escríbanos por WhatsApp y le mostramos miPOS por videollamada o en su local.',
   'Lo configuramos con Hacienda y cargamos sus productos, sin costo de instalación.',
   'Empiece a facturar con su propio usuario.',
-];
-// Testimonios reales, con permiso del cliente. Los que faltan quedan como marcador.
-const testimonios = [
-  { foto: 'clientes/cafetos-local.webp', alt: 'El local de Cafetos, cafetería y panadería, visto desde la calle',
-    cita: 'La factura electrónica llega muy rápido y, cuando surge algún error, el servicio técnico es muy ágil para evacuar dudas y solucionar el problema.',
-    nombre: 'Luis Zamora', negocio: 'Propietario de Cafetos, cafetería y panadería · Poás, Alajuela', antes: 'Antes usaba un programa sin factura electrónica.' },
-  { foto: 'clientes/oro-y-mar-local.webp', alt: 'El mostrador de Pescadería Oro y Mar, con el pescado fresco en hielo',
-    cita: 'Es muy fácil de utilizar, lee el código de las romanas del negocio y, si se va el internet, seguimos funcionando. El servicio técnico es muy rápido en resolver cualquier problema.',
-    nombre: 'Rafael Ángel Rodríguez Arrieta', negocio: 'Propietario de Pescadería Oro y Mar · Mercado Central de Alajuela',
-    antes: 'Empezaron con miPOS cuando la factura electrónica se hizo obligatoria.' },
-  { foto: 'clientes/dagy-local.webp', alt: 'La vitrina de Tienda Dagy, con ropa y camisetas de fútbol',
-    cita: 'Es muy fácil de usar: en nuestro negocio cualquiera puede facturar sin ninguna complicación. El soporte me gusta porque siempre nos ayudan en un plazo muy corto, de minutos.',
-    nombre: 'Cindy Barquero Vargas', negocio: 'Propietaria de Tienda Dagy · Carrillos, Alajuela',
-    antes: 'Antes usaban un programa que no les permitía cumplir con la factura electrónica.' },
 ];
 ---
 <Base clave="home">
@@ -52,7 +39,7 @@ const testimonios = [
         <img class="shot__img" src={img('producto/inicio-hero.webp')} alt="" width="1280" height="1100" fetchpriority="high">
       </div>
       <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
-        <div class="note__row"><h5>Tiquete 0000000017</h5><span class="note__chip" data-step data-step-at="4">Aceptado</span></div>
+        <div class="note__row"><p class="note__t">Tiquete 0000000017</p><span class="note__chip" data-step data-step-at="4">Aceptado</span></div>
         <div class="note__line" data-step><i>✓</i><span>Venta de <b>{colones(29216.15)}</b> cobrada</span></div>
         <div class="note__line" data-step><i>✓</i><span>Enviado a Hacienda</span></div>
         <div class="note__line" data-step><i>✓</i><span>Enviado al correo del cliente</span></div>
@@ -123,7 +110,7 @@ const testimonios = [
       <div class="span-5 stack-4">
         <h2 id="tienda-h">Pedidos de Shopify y WooCommerce, facturados solos</h2>
         <p>Cada pedido pagado en Shopify o WooCommerce se emite como tiquete o factura electrónica, rebaja el inventario y llega al correo de su cliente. Complemento por {complemento('Shopify')} al mes.</p>
-        <a class="link" href="/shopify">Ver miPOS para Shopify</a>
+        <p><a class="link" href="/shopify">Ver miPOS para Shopify</a><br><a class="link" href="/woocommerce">Ver miPOS para WooCommerce</a></p>
       </div>
       <div class="span-6 start-7">
         <Esquema etiqueta="Los pedidos de Shopify, WooCommerce y la caja pasan por miPOS, que envía el comprobante a Hacienda, el correo al cliente y rebaja el inventario." columnas={[
@@ -142,6 +129,7 @@ const testimonios = [
       <div class="span-6 stack-4">
         <h2 id="costa-rica-h">Hecho en Costa Rica, con soporte que sí responde.</h2>
         <p class="t-lead" set:html={'miPOS es un producto de JARS Costa Rica. Creamos miPOS porque los sistemas de facturación suelen ser complicados. Queríamos uno sencillo, a un precio que cualquier emprendedor o pyme pueda pagar.' + ' Si tiene una duda con Hacienda, nos escribe por <a class="link" href="https://wa.me/50672878285">WhatsApp</a>.'} />
+        <a class="link" href="/nosotros">Conocer la empresa</a>
       </div>
       <div class="span-5 start-8">
         <img class="foto-equipo" src={img('equipo/alfredo-oficina.webp')} alt="Alfredo, de JARS Costa Rica, trabajando en miPOS en su oficina" loading="lazy">

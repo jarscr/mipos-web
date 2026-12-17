@@ -33,7 +33,7 @@ const pasos = [
         <img class="shot__img" src={img('producto/configuracion-shopify.webp')} alt="" width="1440" height="900" fetchpriority="high">
       </div>
       <div class="ly-piece ly-piece--note note" aria-hidden="true" data-ly-steps="700">
-        <div class="note__row"><h5>Pedido #1042 de Shopify</h5><span class="note__chip" data-step data-step-at="4">Facturado</span></div>
+        <div class="note__row"><p class="note__t">Pedido #1042 de Shopify</p><span class="note__chip" data-step data-step-at="4">Facturado</span></div>
         <div class="note__line" data-step><i>✓</i><span>Pago recibido en Shopify</span></div>
         <div class="note__line" data-step><i>✓</i><span>Tiquete enviado a Hacienda</span></div>
         <div class="note__line" data-step><i>✓</i><span>Inventario rebajado en miPOS</span></div>
@@ -46,7 +46,7 @@ const pasos = [
 
 <section class="section ground-inverse" id="pasos" style="--hm: 2" aria-labelledby="pasos-h">
   <div class="wrap">
-    <div class="section-head"><h2 id="pasos-h">Cuatro pasos para conectar su tienda</h2><p class="section-lead">Le acompañamos en todos.</p></div>
+    <div class="section-head"><h2 id="pasos-h">Cuatro pasos para conectar su tienda</h2><p class="section-lead">Le acompañamos en todos. <a class="enlinea" href="/ayuda/integraciones">Ver la guía de ayuda</a>.</p></div>
     <ol class="pasos">
       {pasos.map(([t, x]) => <li><h3>{t}</h3><p>{x}</p></li>)}
     </ol>

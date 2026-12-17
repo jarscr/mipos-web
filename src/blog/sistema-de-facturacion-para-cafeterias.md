@@ -1,6 +1,7 @@
 ---
 titulo: "Sistema de facturación para cafeterías en Costa Rica: qué debe tener"
-descripcion: "Qué buscar en un sistema de facturación y caja para una cafetería en Costa Rica: mesas, comandas a cocina, SINPE Móvil, tiquete rápido, inventario y cierre de caja."
+descripcion: "Qué buscar en un sistema de caja para una cafetería en Costa Rica: mesas, comandas a cocina, SINPE Móvil, inventario y cierre de caja."
+tituloSeo: "Sistema de facturación para cafeterías en Costa Rica"
 fecha: "2026-12-09"
 foto: "clientes/cafetos-local.webp"
 fotoAlt: "El local de Cafetos, cafetería y panadería y cliente de miPOS, visto desde la calle"
@@ -28,7 +29,7 @@ Si tiene mesas, el pedido debe quedar abierto por mesa y la **comanda debe impri
 
 ### SINPE Móvil bien registrado
 
-Gran parte de los pagos en cafeterías entra por SINPE Móvil. Desde la versión 4.4, Hacienda tiene un código propio para SINPE. Su sistema debe registrarlo así, y su cierre de caja debe separarlo del efectivo.
+Gran parte de los pagos en cafeterías entra por SINPE Móvil. Desde la [versión 4.4](/blog/factura-electronica-4-4-que-cambio), Hacienda tiene un código propio para SINPE. Su sistema debe registrarlo así, y su cierre de caja debe separarlo del efectivo.
 
 ### Cierre de caja por turno
 
@@ -50,4 +51,4 @@ Al cerrar, debe ver cuánto entró en efectivo, tarjeta y SINPE, por cajero. As�
 4. ¿Puedo pasar mis productos desde Excel?
 5. ¿Quién me da soporte y por qué medio?
 
-miPOS cubre esto en el plan [Brillio](/precios), por ₡19 950 al mes. [Vea cómo venden las cafeterías con miPOS](/soluciones) o pida una demostración con sus productos.
+miPOS cubre esto en el plan [Brillio](/precios), por ₡19 950 al mes. [Vea cómo venden las cafeterías con miPOS](/soluciones/cafeterias) o pida una demostración con sus productos.
