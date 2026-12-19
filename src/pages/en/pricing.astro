@@ -1,0 +1,59 @@
+---
+// Precios en inglés: mismos planes de sitio.ts.
+import Base from '../../layouts/Base.astro';
+import PlanesEn from '../../components/PlanesEn.astro';
+import Preguntas from '../../components/Preguntas.astro';
+import { WA_DEMO_EN, COMPLEMENTOS, colones, img } from '../../data/sitio';
+const texto: Record<string, string> = {
+  Shopify: 'Every paid order in your Shopify store is issued as a receipt or invoice and lowers the inventory.',
+  WooCommerce: 'Orders from your WordPress store are invoiced with Hacienda and reach the buyer by email.',
+  CRLoyalty: 'The register shows the customer\'s points, takes payment in points and adds each sale to their wallet card.',
+};
+const icono: Record<string, string> = { Shopify: 'shopify', WooCommerce: 'woocommerce', CRLoyalty: 'ui-star' };
+---
+<Base clave="en-pricing">
+<section class="hero hero--centred" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text">
+    <div class="hero__c">
+      <h1 id="hero-h">Invoicing and POS from ₡3 950 a month</h1>
+      <p class="hero__lead">Prices in colones with VAT included, paid monthly or yearly (12 months for the price of 10). Choose by how you work: invoice only, sell at a register, or manage inventory and several branches. Setup and product loading are included.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO_EN}>Book a demo<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#plans">Compare the plans</a></div>
+    </div>
+    <div class="hero__window" role="img" aria-label="The miPOS list of invoices and receipts, all accepted by Hacienda">
+      <div class="ly-piece shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/facturacion-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="plans" style="--hm: 2" aria-labelledby="plans-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="plans-h">Three plans</h2><p class="section-lead">VAT included; pay monthly or yearly.</p>
+    </div>
+    <PlanesEn />
+  </div>
+</section>
+
+<section class="section ground-surface" id="addons" aria-labelledby="addons-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="addons-h">Monthly add-ons</h2><p class="section-lead">They work with any plan.</p>
+    </div>
+    <div class="grid">
+      {COMPLEMENTOS.map((c) => (
+        <div class="card card--row addon span-4">
+          <img class="addon__icon" src={`/kit/icons/marks/${icono[c.nombre]}.svg`} alt="" width="48" height="48">
+          <h3>{c.nombre}</h3>
+          <p>{texto[c.nombre]}</p>
+          <p class="price"><span class="t-stat">{colones(c.precio)}</span><span class="muted">a month</span></p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="en-pricing" en titulo="Pricing questions" captura="producto/productos-escritorio.webp" alt="The miPOS product list with category, stock and price" />
+</Base>

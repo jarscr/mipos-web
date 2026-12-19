@@ -5,7 +5,10 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/todo.css';
 import { pagina, esquema, type Pagina } from '../data/seo';
-import { WA_DEMO, img } from '../data/sitio';
+import { WA_DEMO, WA_DEMO_EN, img } from '../data/sitio';
+
+// Páginas que existen en los dos idiomas (hreflang).
+const PARES: [string, string][] = [['/', '/en'], ['/soluciones/restaurantes', '/en/restaurants'], ['/precios', '/en/pricing']];
 
 // clave: entrada de paginas.json. Las páginas que no están ahí (artículos del blog) pasan su propia `pagina` y su esquema `extra`.
 interface Props { clave: string; titulo?: string; descripcion?: string; precargar?: string[]; pagina?: Pagina; extra?: any[]; ogTipo?: string }
@@ -15,9 +18,12 @@ const title = titulo ?? p.title;
 const description = descripcion ?? p.description;
 const canonical = new URL(p.path, Astro.site).href.replace(/\/$/, p.path === '/' ? '/' : '');
 const ld = JSON.stringify(esquema(clave, propia, extra));
+const en = p.path === '/en' || p.path.startsWith('/en/');
+const par = PARES.find(([es, ing]) => es === p.path || ing === p.path);
+const abs = (ruta: string) => new URL(ruta, Astro.site).href.replace(/\/$/, ruta === '/' ? '/' : '');
 ---
 <!doctype html>
-<html lang="es-CR" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
+<html lang={en ? 'en' : 'es-CR'} data-type="software" data-radius="soft" data-buttons="pill" data-motion>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -26,7 +32,10 @@ const ld = JSON.stringify(esquema(clave, propia, extra));
   <link rel="canonical" href={canonical}>
   <meta name="site-kind" content="software">
   <meta name="page-type" content="software">
-  <meta property="og:locale" content="es_CR">
+  <meta property="og:locale" content={en ? 'en_US' : 'es_CR'}>
+  {par && <link rel="alternate" hreflang="es-CR" href={abs(par[0])}>}
+  {par && <link rel="alternate" hreflang="en" href={abs(par[1])}>}
+  {par && <link rel="alternate" hreflang="x-default" href={abs(par[0])}>}
   <meta property="og:type" content={ogTipo}>
   <meta property="og:site_name" content="miPOS">
   <meta property="og:title" content={title}>
@@ -44,10 +53,10 @@ const ld = JSON.stringify(esquema(clave, propia, extra));
   <script type="application/ld+json" set:html={ld} />
 </head>
 <body>
-  <Header actual={p.path} />
+  <Header actual={p.path} en={en} otro={par ? (en ? par[0] : par[1]) : undefined} />
   <main id="top"><slot /></main>
-  <Footer />
-  <nav class="actionbar" aria-label="Acciones rápidas"><a class="btn btn--primary" href={WA_DEMO}>Pedir una demostración</a></nav>
+  <Footer en={en} />
+  <nav class="actionbar" aria-label={en ? 'Quick actions' : 'Acciones rápidas'}><a class="btn btn--primary" href={en ? WA_DEMO_EN : WA_DEMO}>{en ? 'Book a demo' : 'Pedir una demostración'}</a></nav>
   <script type="module" src="/kit/system.js" is:inline></script>
   <script type="module" src="/kit/motion/motion.js" is:inline></script>
   <script type="module" src="/kit/layout/layout.js" is:inline></script>

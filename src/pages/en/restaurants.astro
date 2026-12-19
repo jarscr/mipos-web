@@ -1,0 +1,55 @@
+---
+// Restaurantes en inglés: mismo modelo que /soluciones/restaurantes.
+import Base from '../../layouts/Base.astro';
+import Funciones from '../../components/Funciones.astro';
+import Preguntas from '../../components/Preguntas.astro';
+import { WA_DEMO_EN, PLANES, colones, img, waPlanEn } from '../../data/sitio';
+const plan = PLANES.find((p) => p.nombre === 'Brillio')!;
+const funciones = [
+  { titulo: 'Orders from the phone', texto: 'The waiter opens the table on their phone or tablet, takes the order with its notes and sends it to the kitchen without walking to the register.', icono: 'ui-smartphone' },
+  { titulo: 'Kitchen tickets by station', texto: 'Each dish prints at its station\'s printer or shows on its screen: kitchen, grill or bar.', icono: 'ui-receipt' },
+  { titulo: '10% service and split bills', texto: 'The service charge goes on the receipt the way Hacienda asks for it, and the bill splits between the guests at the table.', icono: 'ui-users' },
+  { titulo: 'Takeout and reservations', texto: 'Takeout orders work just like a table, and reservations stay on the day\'s agenda.', icono: 'ui-calendar' },
+];
+const dia = [
+  { titulo: 'Open the register', texto: 'The cashier starts with the cash float.' },
+  { titulo: 'Take the orders', texto: 'Each waiter from their phone; the ticket reaches the kitchen by itself.' },
+  { titulo: 'Charge the table', texto: 'Whole or split, with service, in cash, card or SINPE.' },
+  { titulo: 'Close the shift', texto: 'Sales by payment method and what is in the drawer.' },
+];
+---
+<Base clave="en-restaurants">
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Restaurant POS with electronic invoicing in Costa Rica</h1>
+      <p class="hero__lead">The waiter takes the order on the phone, the ticket prints in the kitchen and the bill is charged with the 10% service. The receipt or invoice goes to Hacienda.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO_EN}>Book a demo<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#plan">See the plan</a></div>
+      <p class="hero__proof">For restaurants and cafés, with a dining room or takeout. Screens in English.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="The tables of a restaurant in miPOS, by dining room, terrace and bar">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/mesas-escritorio.webp')} alt="" width="1440" height="900" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<Funciones titulo="What a restaurant uses every shift" funciones={funciones} />
+
+<section class="section ground-inverse" id="plan" aria-labelledby="plan-h">
+  <div class="wrap">
+    <div class="section-head"><h2 id="plan-h">A shift at the restaurant with miPOS</h2></div>
+    <ol class="pasos">
+      {dia.map((d) => <li><h3>{d.titulo}</h3><p>{d.texto}</p></li>)}
+    </ol>
+    <div class="pasos__precio">
+      <p class="price"><span class="t-stat">{colones(plan.precio)}</span><span class="muted">a month with Brillio, VAT included. Tables, the waiter app, kitchen tickets, reservations and inventory.</span></p>
+      <a class="btn btn--primary" href={waPlanEn('Brillio')}>Choose Brillio</a>
+    </div>
+  </div>
+</section>
+
+<Preguntas clave="en-restaurants" en titulo="Restaurant questions" captura="producto/caja-tablet.webp" alt="The miPOS register on a tablet" />
+</Base>

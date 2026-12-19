@@ -80,8 +80,8 @@
   },
   "soluciones": {
     "path": "/soluciones",
-    "title": "Facturación para tiendas, cafeterías y profesionales | miPOS",
-    "description": "Cómo facturan y venden con miPOS las tiendas, boutiques y cafeterías, los profesionales independientes y las tiendas en línea.",
+    "title": "Facturación electrónica por tipo de negocio | miPOS Costa Rica",
+    "description": "Cómo facturan y venden con miPOS los restaurantes, sodas, cafeterías, pulperías, tiendas, profesionales y tiendas en línea de Costa Rica.",
     "template": "marketing/soluciones.html",
     "faqs": [
       {
@@ -802,5 +802,200 @@
     "title": "Reporte de ventas, IVA y D-150 en Excel | Ayuda de miPOS",
     "description": "Cómo pedir en miPOS el reporte de ventas del mes, el de IVA y el de la declaración D-150, y recibirlos en Excel por correo.",
     "faqs": []
+  },
+  "solucion-restaurantes": {
+    "path": "/soluciones/restaurantes",
+    "title": "Sistema para restaurantes y sodas | miPOS Costa Rica",
+    "description": "Mesas, pedido desde el teléfono del mesero, comandas a cocina, 10 % de servicio y factura electrónica 4.4 para restaurantes y sodas. Plan Brillio, ₡19 950 al mes.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué plan necesita un restaurante o una soda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Brillio: ₡19 950 al mes con IVA incluido. Trae mesas, modo mesero, comandas, reservas e inventario, con cajas y usuarios sin límite en 3 sucursales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Los meseros necesitan un equipo especial?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. El modo mesero funciona en el navegador del teléfono o la tablet que ya tienen. Cada mesero entra con su propio usuario."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo va el 10 % de servicio en la factura?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "miPOS lo calcula sobre el consumo sin IVA y lo pone en el comprobante como otro cargo de servicio, aparte de los productos. No lleva ningún impuesto: va completo para el personal. Se activa o se quita en la configuración."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Las comandas se imprimen solas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. Cada producto sale en la impresora de su estación, o en la pantalla de cocina si usa una tablet o un televisor. Para imprimir se instala un programa pequeño en la computadora de la caja."
+        }
+      }
+    ]
+  },
+  "solucion-pulperias-y-minisuper": {
+    "path": "/soluciones/pulperias-y-minisuper",
+    "title": "Sistema de facturación para pulperías y minisúper | miPOS",
+    "description": "Caja con escáner y romana, fiado con estado de cuenta, inventario y factura electrónica 4.4 para pulperías y minisúper de Costa Rica. Sigue vendiendo sin internet.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "¿Qué plan necesita una pulpería?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Con inventario y compras por XML, Brillio: ₡19 950 al mes con IVA incluido. Si solo necesita la caja, sin inventario, Invoix cuesta ₡9 950 al mes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Lee las etiquetas de la romana?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La caja lee el código que imprime la romana con el producto y el peso, y cobra el monto que corresponde."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Puedo seguir vendiendo si se va el internet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sí. La caja sigue haciendo ventas de contado y las guarda en el equipo. Cuando vuelve la conexión, las envía a Hacienda con la fecha en que se hicieron. Mientras no haya internet no se puede vender a crédito, reimprimir ni cerrar la caja."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "¿Cómo llevo el fiado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Venda a crédito en la caja: la venta queda en la cuenta del cliente. Ahí ve lo que debe, registra los abonos y saca su estado de cuenta."
+        }
+      }
+    ]
+  },
+  "en-home": {
+    "path": "/en",
+    "title": "Electronic invoicing and POS in Costa Rica | miPOS",
+    "description": "Hacienda 4.4 invoices and receipts, a point of sale, tables and inventory for businesses in Costa Rica, with the register screens in English. From ₡3 950 a month, VAT included.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "Does miPOS issue Costa Rica's 4.4 electronic invoices?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. miPOS issues invoices, receipts (tiquetes) and credit notes in Hacienda's 4.4 format, sends them to Hacienda and emails them to your customer with the PDF and XML."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can my staff use miPOS in English?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The register, tables, the waiter app, reservations, layaways and cash closings can be used in English. Each device can switch between Spanish, English and Chinese."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need a Costa Rican company to use miPOS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You need to be registered with Hacienda as a taxpayer, as a person or a company, with your digital signature (llave criptográfica). We set up miPOS with Hacienda for you."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does setup cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nothing. Setup with Hacienda and loading your products are included in every plan."
+        }
+      }
+    ]
+  },
+  "en-restaurants": {
+    "path": "/en/restaurants",
+    "title": "Restaurant POS with electronic invoicing in Costa Rica | miPOS",
+    "description": "Tables, a waiter app on the phone, kitchen tickets, the 10% service charge and Hacienda 4.4 invoices for restaurants in Costa Rica. Screens in English. Brillio plan, ₡19 950 a month.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "Which plan does a restaurant need?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Brillio: ₡19 950 a month, VAT included. It includes tables, the waiter app, kitchen tickets, reservations and inventory, with unlimited registers and users in 3 branches."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do waiters need special devices?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The waiter app runs in the browser of the phone or tablet they already have. Each waiter signs in with their own user."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How is the 10% service charge handled?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "miPOS adds it to the bill on the consumption before VAT and puts it on the receipt as a separate service charge, the way Hacienda asks for it. No tax is added to it: it goes in full to the staff. You can turn it off in the settings."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do kitchen tickets print by themselves?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Each item prints at its station's printer, or shows on the kitchen screen if you use a tablet or a TV. Printing needs a small program on the register's computer."
+        }
+      }
+    ]
+  },
+  "en-pricing": {
+    "path": "/en/pricing",
+    "title": "miPOS pricing: electronic invoicing and POS in Costa Rica",
+    "description": "Three plans with VAT included, paid monthly or yearly (12 months for the price of 10): Facto ₡3 950, Invoix ₡9 950 and Brillio ₡19 950. Setup included.",
+    "faqs": [
+      {
+        "@type": "Question",
+        "name": "Are prices in colones?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Prices are in Costa Rican colones and include VAT (IVA)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a yearly discount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Paying the year costs 12 months for the price of 10."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I change plans later?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Start with what you need today and move to another plan when your business grows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is included in every plan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Unlimited 4.4 electronic invoices, credit notes, accounts receivable, quotes, setup with Hacienda and loading your products."
+        }
+      }
+    ]
   }
 }

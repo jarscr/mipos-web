@@ -4,6 +4,8 @@ export const img = (ruta: string) => `${CDN}/img/${ruta}`;
 
 const wa = (texto: string) => `https://wa.me/50672878285?text=${encodeURIComponent(texto)}`;
 export const WA_DEMO = wa('Hola, quiero una demostración de miPOS.');
+export const WA_DEMO_EN = wa('Hi, I would like a demo of miPOS.');
+export const waPlanEn = (plan: string) => wa(`Hi, I am interested in the miPOS ${plan} plan.`);
 export const waPlan = (plan: string) => wa(`Hola, me interesa el plan ${plan} de miPOS.`);
 export const waTexto = wa;
 

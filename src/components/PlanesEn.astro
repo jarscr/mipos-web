@@ -1,0 +1,50 @@
+---
+// Los tres planes en inglés (precios de src/data/sitio.ts, textos traducidos aquí). Igual que Planes.astro.
+import { PLANES, colones, waPlanEn } from '../data/sitio';
+const EN: Record<string, { corto: string; para: string; limites: string; incluye: string[]; nota?: string; destacado?: string }> = {
+  Facto: { corto: 'Invoice', para: 'For independent professionals', limites: '1 branch · 1 user · no register',
+    incluye: ['Unlimited 4.4 electronic invoices', 'Credit notes', 'Accounts receivable', 'Quotes'] },
+  Invoix: { corto: 'Sell', para: 'For a business with one register', limites: '1 branch · up to 2 registers · 3 users',
+    incluye: ['Everything in Facto', 'Basic register (POS)', 'Cash, card and SINPE payments', 'Register closing per cashier', 'Layaways', 'D-150 report'],
+    nota: 'More branches? Move to Brillio. Shopify or WooCommerce add-on available.' },
+  Brillio: { corto: 'Manage', para: 'For restaurants, shops with inventory and several branches', limites: '3 branches (main + 2) · unlimited registers and users',
+    incluye: ['Everything in Invoix', 'Inventory and variants (size and color)', 'Purchases from XML', 'Tables, kitchen tickets and reservations', 'User roles', 'Expenses'],
+    destacado: 'Recommended' },
+};
+const id = (periodo: 'm' | 'a', pl: { nombre: string }) => `en-precio-${periodo}-${pl.nombre.toLowerCase()}`;
+const mensual = PLANES.flatMap((pl) => [id('m', pl), ...(pl.sucursalAdicional ? [id('m', pl) + '-suc'] : [])]).join(' ');
+const anual = PLANES.flatMap((pl) => [id('a', pl), ...(pl.sucursalAdicional ? [id('a', pl) + '-suc'] : [])]).join(' ');
+---
+<div class="plans__bar">
+  <div class="tabs" role="tablist" aria-label="Billing">
+    <button class="tab" type="button" role="tab" aria-selected="true" aria-controls={mensual}>Monthly</button>
+    <button class="tab" type="button" role="tab" aria-selected="false" aria-controls={anual}>Yearly <span class="tab__nota">2 months free</span></button>
+  </div>
+  <p class="plans__beneficio">Setup and product loading included</p>
+</div>
+<div class="grid plans">
+  {PLANES.map((pl) => { const t = EN[pl.nombre]; return (
+    <article class={`card card--plan span-4${t.destacado ? ' is-featured' : ''}`}>
+      <h3>{pl.nombre} <span class="muted">· {t.corto}</span>{t.destacado && <span class="badge">{t.destacado}</span>}</h3>
+      <p class="muted">{t.para}</p>
+      <div class="plan__precio">
+        <p class="price" id={id('m', pl)}><span class="t-stat">{colones(pl.precio)}</span><span class="muted">a month · VAT included</span></p>
+        <div id={id('a', pl)} hidden>
+          <p class="price"><span class="t-stat">{colones(pl.anual)}</span><span class="muted">a year · VAT included</span></p>
+          <p class="plan__ahorro">12 months for the price of 10</p>
+        </div>
+      </div>
+      <p class="plan__limites">{t.limites}</p>
+      {pl.sucursalAdicional && (
+        <>
+          <p class="plan__extra" id={id('m', pl) + '-suc'}>Additional branch, from the fourth: {colones(pl.sucursalAdicional)} a month each</p>
+          <p class="plan__extra" id={id('a', pl) + '-suc'} hidden>Additional branch, from the fourth: {colones(pl.sucursalAdicionalAnual!)} a year each</p>
+        </>
+      )}
+      <a class="btn btn--secondary" href={waPlanEn(pl.nombre)}>Choose {pl.nombre}</a>
+      <ul class="checks">{t.incluye.map((i) => <li>{i}</li>)}</ul>
+      {t.nota && <p class="plan__nota">{t.nota}</p>}
+    </article>
+  ); })}
+</div>
+<p class="precios__nota">Prices in Costa Rican colones, VAT included. Setup and product loading are included.</p>

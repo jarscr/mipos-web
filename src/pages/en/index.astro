@@ -1,0 +1,108 @@
+---
+// Portada en inglés (2026-12-19): para dueños que hablan inglés. Mismas piezas que la portada en español.
+import Base from '../../layouts/Base.astro';
+import PlanesEn from '../../components/PlanesEn.astro';
+import Preguntas from '../../components/Preguntas.astro';
+import { WA_DEMO_EN, PLANES, colones, img } from '../../data/sitio';
+
+const plan = (n: string) => PLANES.find((p) => p.nombre === n)!;
+const audiencias = [
+  { para: 'Independent professionals', plan: plan('Facto'), texto: 'Invoice from your phone and keep track of who owes you. Unlimited 4.4 invoices, credit notes, quotes and accounts receivable.',
+    img: 'producto/factura-nueva-escritorio.webp', alt: 'The new invoice screen in miPOS, with the customer, the products and the payment' },
+  { para: 'Businesses with one register', plan: plan('Invoix'), texto: 'Take cash, card or SINPE, close each cashier\'s register and have the D-150 report ready. One branch and up to 2 registers.',
+    img: 'producto/caja-tablet.webp', alt: 'The miPOS register on a tablet, with the sale and the total to charge' },
+  { para: 'Restaurants and shops', plan: plan('Brillio'), texto: 'Tables, the waiter app and kitchen tickets, inventory with sizes and colors, purchases from XML and 3 branches included.',
+    img: 'producto/mesas-escritorio.webp', alt: 'The tables of a restaurant in miPOS, by dining room, terrace and bar' },
+];
+const ingles = [
+  { icono: 'ui-store', titulo: 'The register', texto: 'Scan, charge and hand over the receipt, with every button in English.' },
+  { icono: 'ui-smartphone', titulo: 'Tables and the waiter app', texto: 'Open a table, send the order to the kitchen and split the bill.' },
+  { icono: 'ui-calendar', titulo: 'Reservations and layaways', texto: 'The day\'s bookings and the payments on each layaway.' },
+  { icono: 'ui-clipboard-check', titulo: 'Cash closings', texto: 'What each cashier sold by payment method, against what is in the drawer.' },
+];
+const pasos = [
+  'Message us on WhatsApp and we show you miPOS by video call or at your business.',
+  'We set it up with Hacienda and load your products, at no setup cost.',
+  'Start invoicing with your own user.',
+];
+---
+<Base clave="en-home">
+<section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+  <div class="wrap"><div class="hero-text grid hero__grid">
+    <div class="hero__text span-5">
+      <h1 id="hero-h">Electronic invoicing and POS for businesses in Costa Rica</h1>
+      <p class="hero__lead">Issue Hacienda 4.4 invoices and receipts, run the register, the tables and the inventory, with the screens in English. From {colones(PLANES[0].precio)} a month, VAT included.</p>
+      <div class="btn-row"><a class="btn btn--primary" href={WA_DEMO_EN}>Book a demo<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#pricing">See the plans</a></div>
+      <p class="hero__proof">Made in Costa Rica. Support by WhatsApp.</p>
+    </div>
+    <div class="hero__art span-6 start-7" role="img" aria-label="The miPOS sales summary">
+      <div class="ly-piece ly-piece--main shot" aria-hidden="true">
+        <div class="shot__bar"><span class="shot__dots"><i></i><i></i><i></i></span></div>
+        <img class="shot__img" src={img('producto/inicio-hero.webp')} alt="" width="1280" height="1100" fetchpriority="high">
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="section" id="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="who-h">A plan for each way of working</h2>
+      <p class="section-lead">Start with what you need today and change plans as your business grows.</p>
+    </div>
+    <div class="grid audiencias">
+      {audiencias.map((a) => (
+        <article class="card card--row audiencia span-4">
+          <p class="audiencia__para">{a.para}</p>
+          <h3>{a.plan.nombre}</h3>
+          <p class="audiencia__precio">{colones(a.plan.precio)} a month</p>
+          <p>{a.texto}</p>
+          <a class="link" href="#pricing">See the {a.plan.nombre} plan</a>
+          <div class="panel panel--shot"><img class="frame__img shot-img" src={img(a.img)} alt={a.alt} loading="lazy"></div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section ground-surface" id="english" aria-labelledby="english-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="english-h">Your team works in English</h2>
+      <p class="section-lead">Each device switches between Spanish, English and Chinese. The receipts keep Hacienda's format.</p>
+    </div>
+    <div class="grid confianza">
+      {ingles.map((c) => (
+        <div class="span-3 confianza__item">
+          <img src={`/kit/icons/marks/${c.icono}.svg`} alt="" width="32" height="32" loading="lazy">
+          <h3>{c.titulo}</h3>
+          <p>{c.texto}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="start-h">How to get started</h2>
+      <p class="section-lead">Three steps, and you install nothing.</p>
+    </div>
+    <ol class="pasos pasos--claro pasos--tres">
+      {pasos.map((p) => <li><p>{p}</p></li>)}
+    </ol>
+  </div>
+</section>
+
+<section class="section ground-surface" id="pricing" aria-labelledby="pricing-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pricing-h">Pay the year and get 2 months free</h2>
+    </div>
+    <PlanesEn />
+  </div>
+</section>
+
+<Preguntas clave="en-home" en titulo="Questions before you start" captura="producto/caja-escritorio.webp" alt="The miPOS register with a sale of four products and the total to charge" />
+</Base>

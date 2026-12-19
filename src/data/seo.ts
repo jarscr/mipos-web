@@ -17,6 +17,7 @@ const seccion = (path: string) => (DE_INTEGRACIONES.includes(path) ? '/integraci
 
 export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
   const p = propia ?? pagina(clave);
+  const en = p.path === '/en' || p.path.startsWith('/en/');
   const grafo: any[] = [
     { '@type': 'Organization', '@id': ORIGEN + '/#organization', name: 'miPOS', legalName: EMPRESA.razonSocial, taxID: EMPRESA.cedula, url: ORIGEN + '/',
       description: 'Sistema de factura electrónica, punto de venta e inventario para negocios de Costa Rica.',
@@ -26,12 +27,12 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
       sameAs: ['https://www.facebook.com/mipos.co.cr', 'https://www.instagram.com/mipos.co.cr/', 'https://www.tiktok.com/@jars.costa.rica'],
       areaServed: { '@type': 'Country', name: 'Costa Rica' } },
     { '@type': 'WebSite', '@id': ORIGEN + '/#website', name: 'miPOS', url: ORIGEN + '/', inLanguage: 'es-CR', publisher: { '@id': ORIGEN + '/#organization' } },
-    { '@type': 'WebPage', '@id': ORIGEN + p.path + '#page', name: p.title, description: p.description, url: ORIGEN + p.path, inLanguage: 'es-CR',
+    { '@type': 'WebPage', '@id': ORIGEN + p.path + '#page', name: p.title, description: p.description, url: ORIGEN + p.path, inLanguage: en ? 'en' : 'es-CR',
       isPartOf: { '@id': ORIGEN + '/#website' } },
   ];
-  if (p.path !== '/') {
-    const s = seccion(p.path);
-    const ruta = [['Inicio', '/'], ...(s ? [[SECCIONES[s], s]] : []), [p.title.split('|')[0].trim(), p.path]];
+  if (p.path !== '/' && p.path !== '/en') {
+    const s = en ? undefined : seccion(p.path);
+    const ruta = [en ? ['Home', '/en'] : ['Inicio', '/'], ...(s ? [[SECCIONES[s], s]] : []), [p.title.split('|')[0].trim(), p.path]];
     grafo.push({ '@type': 'BreadcrumbList', itemListElement: ruta.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: ORIGEN + url })) });
   }
   if (p.faqs?.length) grafo.push({ '@type': 'FAQPage', mainEntity: p.faqs });
