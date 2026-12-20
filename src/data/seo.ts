@@ -24,7 +24,7 @@ export function esquema(clave: string, propia?: Pagina, extra: any[] = []) {
       email: EMPRESA.correo, address: { '@type': 'PostalAddress', addressRegion: EMPRESA.provincia, addressCountry: 'CR' },
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', telephone: '+50672878285', email: EMPRESA.correo, areaServed: 'CR', availableLanguage: 'es' },
       logo: 'https://cdn.mipos.co.cr/v5-web/img/brand/mipos-logo-2026.png', telephone: '+50672878285',
-      sameAs: ['https://www.facebook.com/mipos.co.cr', 'https://www.instagram.com/mipos.co.cr/', 'https://www.tiktok.com/@jars.costa.rica'],
+      sameAs: ['https://www.facebook.com/mipos.co.cr', 'https://www.instagram.com/mipos.co.cr/', 'https://www.tiktok.com/@mipos.co.cr'],
       areaServed: { '@type': 'Country', name: 'Costa Rica' } },
     { '@type': 'WebSite', '@id': ORIGEN + '/#website', name: 'miPOS', url: ORIGEN + '/', inLanguage: 'es-CR', publisher: { '@id': ORIGEN + '/#organization' } },
     { '@type': 'WebPage', '@id': ORIGEN + p.path + '#page', name: p.title, description: p.description, url: ORIGEN + p.path, inLanguage: en ? 'en' : 'es-CR',
