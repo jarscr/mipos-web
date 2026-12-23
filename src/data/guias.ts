@@ -39,13 +39,13 @@ export const GUIAS: Guia[] = [
     pasos: [
       { titulo: 'Abra la caja', texto: 'Al entrar a Caja escriba el dinero con el que inicia el turno y presione Abrir caja.' },
       { titulo: 'Agregue los productos', texto: 'Escanee el código de barras o presione F10 para buscar por nombre. Cambie la cantidad, el precio o el descuento en la línea.' },
-      { titulo: 'Cobre', texto: 'Elija tiquete o factura, presione F9 y registre efectivo, tarjeta o SINPE. El comprobante sale para Hacienda.' },
+      { titulo: 'Cobre', texto: 'Elija tiquete o factura, presione F9 y elija Efectivo, Tarjeta, SINPE o Combinado. El comprobante sale para Hacienda.' },
       { titulo: 'Cierre el turno', texto: 'Con F7 cierre la caja: miPOS muestra lo esperado por medio de pago para que cuadre el efectivo.' },
     ],
-    video: "https://www.youtube.com/watch?v=Ac0lVXBje5w",
+    video: "https://www.youtube.com/watch?v=ncxXF82fxBA",
     secciones: [
-      {"titulo": "Cobrar con varias formas de pago", "texto": "Al presionar «Cobrar», escriba un monto en cada medio: efectivo, tarjeta y SINPE o transferencia. «Exacto» pone el monto completo. El vuelto solo sale del efectivo, así que la tarjeta y el SINPE no pueden pasar del total."},
-      {"titulo": "Teclas rápidas de la caja", "lista": ["F3: deja la venta en espera para atender a otro cliente.", "F4: registra un retiro o un ingreso de efectivo.", "F5: limpia la venta.", "F7: abre el cierre de caja.", "F8: reimprime.", "F9: cobra.", "F10: busca un producto por nombre."]},
+      {"titulo": "Cobrar con varias formas de pago", "texto": "Al presionar «Cobrar», elija «Combinado» y escriba el monto de cada medio: efectivo, dólares, tarjeta y SINPE o transferencia. «Resto» pone lo que falta. El vuelto solo sale del efectivo, así que la tarjeta y el SINPE no pueden pasar del total."},
+      {"titulo": "Teclas rápidas de la caja", "lista": ["F3: deja la venta en espera para atender a otro cliente.", "F4: registra un retiro o un ingreso de efectivo.", "F5: limpia la venta.", "F7: abre el cierre de caja.", "F8: reimprime.", "F9: abre el cobro y lo confirma.", "F10: busca un producto por nombre."]},
       {"titulo": "Si el cierre no cuadra", "pasos": ["Vuelva a contar el efectivo de la gaveta.", "Revise si hubo retiros o ingresos sin registrar (F4).", "Revise si algún cobro se marcó en efectivo y era tarjeta o SINPE.", "Si sigue sin cuadrar, escriba la explicación en «Observaciones» y cierre la caja."]},
     ],
     errores: [
