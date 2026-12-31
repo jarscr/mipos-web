@@ -1,6 +1,7 @@
 ---
 titulo: "¿Tiquete o factura electrónica? Cuándo usar cada uno"
-descripcion: "Diferencia entre tiquete electrónico y factura electrónica en Costa Rica: quién los pide, qué datos llevan y cuál sirve para deducir gastos."
+descripcion: "El tiquete es para el consumidor final y no sirve para deducir gastos. La factura va a nombre del cliente. Vea cuál emitir en cada venta."
+tituloSeo: "Tiquete o factura electrónica en Costa Rica: diferencias"
 fecha: "2026-11-25"
 foto: "blog/tiquete-o-factura.webp"
 fotoAlt: "Tiquete o factura electrónica: el tiquete es para el consumidor final y no lleva cédula ni nombre; la factura va a nombre del cliente, sirve para deducir el gasto, puede ser de contado o a crédito y llega por correo con el PDF y el XML. Abajo, la caja de miPOS en una computadora portátil."

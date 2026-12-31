@@ -1,7 +1,7 @@
 ---
 titulo: "Facturador gratuito de Hacienda o un sistema de facturación: qué le conviene"
-descripcion: "Diferencias entre el facturador gratuito de Hacienda y un sistema como miPOS: correos al cliente, respaldo de comprobantes, compras, inventario y reportes."
-tituloSeo: "Facturador gratuito de Hacienda o un sistema: qué le conviene"
+descripcion: "El facturador de Hacienda no envía la factura al correo del cliente y guarda los comprobantes por tiempo limitado. Vea cuándo le alcanza y cuándo no."
+tituloSeo: "Facturador gratuito de Hacienda: qué hace y qué le falta"
 fecha: "2026-12-02"
 foto: "producto/inicio-hero.webp"
 fotoAlt: "El resumen de ventas de miPOS, con las ventas del día y los comprobantes aceptados por Hacienda"

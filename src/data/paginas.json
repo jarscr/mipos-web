@@ -381,8 +381,8 @@
   },
   "producto-punto-de-venta": {
     "path": "/producto/punto-de-venta",
-    "title": "Punto de venta para comercios de Costa Rica | miPOS",
-    "description": "Caja con escáner, tiquete o factura electrónica, apartados y cierre de caja, en la computadora, la tablet o el teléfono.",
+    "title": "Punto de venta con facturación electrónica en Costa Rica",
+    "description": "Cobre con escáner y emita tiquete o factura electrónica desde la caja, en la computadora, la tablet o el teléfono. Desde ₡9 950 al mes, IVA incluido.",
     "template": "marketing/producto-punto-de-venta.html",
     "faqs": [
       {
